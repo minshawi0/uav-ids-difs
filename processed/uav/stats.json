@@ -1,0 +1,120 @@
+{
+  "key": "uav",
+  "title": "Scenario 1 - UAV",
+  "rows_raw": 885384,
+  "rows_unlabeled_dropped": 24732,
+  "rows_dedup": 849061,
+  "n_features": 44,
+  "raw_class_counts": {
+    "DDoS": 193180,
+    "Brute-Force": 175925,
+    "UDP Flooding": 152775,
+    "MITM": 151586,
+    "ICMP Flooding": 47544,
+    "GPS Jamming": 41600,
+    "Replay": 25977,
+    "Fake Landing": 24050,
+    "Normal": 17949,
+    "De-authentication": 14606,
+    "Scanning": 9030,
+    "DoS": 6424,
+    "Reconnaissance": 6
+  },
+  "dedup_class_counts": {
+    "DDoS": 193180,
+    "Brute-Force": 175925,
+    "UDP Flooding": 152775,
+    "MITM": 151586,
+    "ICMP Flooding": 47544,
+    "GPS Jamming": 41600,
+    "Replay": 25977,
+    "Fake Landing": 24050,
+    "De-authentication": 14606,
+    "Scanning": 9030,
+    "DoS": 6424,
+    "Normal": 6358,
+    "Reconnaissance": 6
+  },
+  "split_sizes": {
+    "train": 594342,
+    "val": 127359,
+    "test": 127360
+  },
+  "split_class_counts": {
+    "train": {
+      "Brute-Force": 123147,
+      "DDoS": 135226,
+      "De-authentication": 10224,
+      "DoS": 4497,
+      "Fake Landing": 16835,
+      "GPS Jamming": 29120,
+      "ICMP Flooding": 33281,
+      "MITM": 106110,
+      "Normal": 4451,
+      "Reconnaissance": 4,
+      "Replay": 18184,
+      "Scanning": 6321,
+      "UDP Flooding": 106942
+    },
+    "val": {
+      "Brute-Force": 26389,
+      "DDoS": 28977,
+      "De-authentication": 2191,
+      "DoS": 964,
+      "Fake Landing": 3607,
+      "GPS Jamming": 6240,
+      "ICMP Flooding": 7131,
+      "MITM": 22738,
+      "Normal": 954,
+      "Reconnaissance": 1,
+      "Replay": 3896,
+      "Scanning": 1355,
+      "UDP Flooding": 22916
+    },
+    "test": {
+      "Brute-Force": 26389,
+      "DDoS": 28977,
+      "De-authentication": 2191,
+      "DoS": 963,
+      "Fake Landing": 3608,
+      "GPS Jamming": 6240,
+      "ICMP Flooding": 7132,
+      "MITM": 22738,
+      "Normal": 953,
+      "Reconnaissance": 1,
+      "Replay": 3897,
+      "Scanning": 1354,
+      "UDP Flooding": 22917
+    }
+  },
+  "n_numeric": 40,
+  "n_categorical": 4,
+  "categorical_columns": [
+    "arp.hw.type",
+    "ip.dst",
+    "ip.proto",
+    "ip.ttl"
+  ],
+  "text_columns_read_as_numeric": [
+    "frame.encap_type",
+    "frame.len",
+    "frame.number",
+    "frame.time_delta_displayed",
+    "frame.time_epoch",
+    "radiotap.timestamp.ts",
+    "wlan.duration",
+    "wlan.seq",
+    "wlan.tag",
+    "arp",
+    "arp.proto.type",
+    "ip.src"
+  ],
+  "nan_cells_before_imputation": 57818,
+  "columns_with_nan": {
+    "wlan.seq": 27801,
+    "wlan.tag": 27801,
+    "arp": 2,
+    "arp.proto.type": 2029,
+    "ip.src": 185
+  }
+}

@@ -1,0 +1,81 @@
+{
+  "key": "gcs",
+  "title": "Scenario 3 - GCS",
+  "rows_raw": 149434,
+  "rows_unlabeled_dropped": 0,
+  "rows_dedup": 36806,
+  "n_features": 44,
+  "raw_class_counts": {
+    "Scanning": 50135,
+    "Reconnaissance": 50135,
+    "DDoS": 14292,
+    "DoS": 14121,
+    "Normal": 13444,
+    "Brute-Force": 5103,
+    "MITM": 1164,
+    "Replay": 792,
+    "Fake Landing": 200,
+    "Evil Twin": 48
+  },
+  "dedup_class_counts": {
+    "DDoS": 14292,
+    "DoS": 14121,
+    "Brute-Force": 5097,
+    "Scanning": 1152,
+    "Reconnaissance": 1152,
+    "Normal": 503,
+    "MITM": 208,
+    "Replay": 202,
+    "Fake Landing": 69,
+    "Evil Twin": 10
+  },
+  "split_sizes": {
+    "train": 25764,
+    "val": 5521,
+    "test": 5521
+  },
+  "split_class_counts": {
+    "train": {
+      "Brute-Force": 3568,
+      "DDoS": 10004,
+      "DoS": 9885,
+      "Evil Twin": 7,
+      "Fake Landing": 48,
+      "MITM": 146,
+      "Normal": 352,
+      "Reconnaissance": 806,
+      "Replay": 142,
+      "Scanning": 806
+    },
+    "val": {
+      "Brute-Force": 764,
+      "DDoS": 2144,
+      "DoS": 2118,
+      "Evil Twin": 2,
+      "Fake Landing": 11,
+      "MITM": 31,
+      "Normal": 75,
+      "Reconnaissance": 173,
+      "Replay": 30,
+      "Scanning": 173
+    },
+    "test": {
+      "Brute-Force": 765,
+      "DDoS": 2144,
+      "DoS": 2118,
+      "Evil Twin": 1,
+      "Fake Landing": 10,
+      "MITM": 31,
+      "Normal": 76,
+      "Reconnaissance": 173,
+      "Replay": 30,
+      "Scanning": 173
+    }
+  },
+  "n_numeric": 44,
+  "n_categorical": 0,
+  "categorical_columns": [],
+  "text_columns_read_as_numeric": [],
+  "nan_cells_before_imputation": 0,
+  "columns_with_nan": {}
+}
