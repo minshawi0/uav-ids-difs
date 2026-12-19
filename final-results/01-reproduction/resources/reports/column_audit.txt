@@ -1,0 +1,69 @@
+uav 860652 labelled rows
+'DDoS' 193180 -> DDoS
+'BruteForce' 175925 -> Brute-Force
+'UDP Flooding' 152775 -> UDP Flooding
+'MITM' 151586 -> MITM
+'ICMP Flooding' 47544 -> ICMP Flooding
+'Jamming' 41600 -> GPS Jamming
+'replay' 25977 -> Replay
+'FakeLanding' 24050 -> Fake Landing
+'Normal' 17949 -> Normal
+'De-authentication' 14606 -> De-authentication
+'Scanning' 9030 -> Scanning
+'DoS' 6424 -> DoS
+'Reconnassiance' 6 -> Reconnaissance
+header width 45 labelled widths {45: 860652}
+ip.ttl                             54.515%   391464 drop   {'192.168.241.208': 96584, '192.168.241.124': 96580, '192.168.10.152': 89953, '192.168.10.149': 85067}
+ip.proto                           54.818%   388860 drop   {'192.168.241.124': 96580, '192.168.241.208': 96580, '192.168.10.149': 90038, '192.168.10.152': 84978}
+arp.hw.type                        79.969%   172395 drop   {'Address Resolution Protocol (request)': 169103, 'Address Resolution Protocol (reply)': 3292}
+ip.dst                             79.969%   172395 drop   {'192.168.21.132': 1665, '192.168.21.131': 1606, '192.168.21.12': 672, '192.168.21.4': 672}
+wlan.seq                           95.379%    39773 drop   {'a8:9d:d2:e0:d2:e8': 14781, '44:80:eb:00:0b:41': 8576, '90:03:b7:38:f5:b8': 8576, '60:60:1f:58:79:38': 3463}
+wlan.tag                           95.379%    39773 drop   {'a8:9d:d2:e0:d2:ea': 14823, '90:03:b7:38:f5:b8': 8576, '44:80:eb:00:0b:41': 8576, '60:60:1f:58:79:38': 3463}
+arp.proto.type                     99.659%     2939 impute {'llc': 2939}
+ip.src                             99.962%      328 drop   {'192.168.21.131': 254, '192.168.1.3': 74}
+arp                               100.000%        3 drop   {'llc': 3}
+ap 631356 labelled rows
+'Brute-Force' 172509 -> Brute-Force
+'De-authentication' 155564 -> De-authentication
+'Normal' 129541 -> Normal
+'Scanning' 70319 -> Scanning
+'DDoS' 31612 -> DDoS
+'Fake Landing' 24584 -> Fake Landing
+'DoS' 23612 -> DoS
+'Ewil Twin' 10034 -> Evil Twin
+'Replay' 8525 -> Replay
+'MITM' 5016 -> MITM
+'Reconnaissance' 40 -> Reconnaissance
+header width 51 labelled widths {51: 631356}
+ip.proto                           45.540%   343837 drop   {'192.168.21.131': 89984, '192.168.10.149': 88288, '192.168.10.152': 83325, '192.168.21.132': 80012}
+ip.ttl                             45.710%   342761 drop   {'192.168.21.132': 90372, '192.168.10.152': 88203, '192.168.10.149': 83414, '192.168.21.131': 80237}
+wlan.seq                           89.513%    66211 drop   {'42:f5:20:10:59:67': 46254, '2c:3b:70:74:1c:ab': 14272, '20:50:e7:46:25:12': 5241, '0c:84:dc:d5:5f:4d': 297}
+ip.dst                             91.449%    53988 drop   {'192.168.10.2': 366, '192.168.21.6': 213, '192.168.21.5': 213, '192.168.21.3': 213}
+data.len                           94.455%    35008 drop   {'192.168.21.132': 7141, '192.168.21.131': 7070, '9c1a602f3561b8077739fba137e030a70a0004641f787df7719cc3282d7421faefdf0344dcdc35954afcd9fd': 21, '78c75524256d8a
+ip.src                             97.738%    14281 drop   {'192.168.21.131': 7137, '192.168.21.132': 7063, '192.168.21.1': 11, '0.0.0.0': 2}
+nbss.continuation_data             99.956%      280 impute {'nbns': 280}
+http.last_modified                 99.957%      269 drop   {'239.255.255.250:1900': 248, 'connectivity-check.ubuntu.com': 21}
+http.connection                    99.961%      248 impute {'ssdp': 248}
+dns                                99.972%      177 impute {'Multicast Domain Name System (query)': 162, 'Multicast Domain Name System (response)': 15}
+wlan_radio.data_rate               99.991%       55 drop   {'0c:84:dc:d5:5f:4d': 55}
+wlan_radio.end_tsf                 99.991%       55 drop   {'0c:84:dc:d5:5f:4d': 55}
+http.content_length                99.995%       31 impute {'close': 20, 'connectivity-check.ubuntu.com': 10, 'ntp.ubuntu.com': 1}
+http.file_data                     99.997%       22 drop   {'connectivity-check.ubuntu.com': 11, 'Sat': 10, 'ntp.ubuntu.com': 1}
+http.host                          99.997%       21 drop   {'connectivity-check.ubuntu.com': 11, ' 02 Mar 2024 08:53:46 GMT': 1, ' 02 Mar 2024 08:58:46 GMT': 1, ' 02 Mar 2024 09:03:46 GMT': 1}
+http.content_type                  99.998%       12 impute {'connectivity-check.ubuntu.com': 11, 'ntp.ubuntu.com': 1}
+http.date                          99.998%       12 drop   {'connectivity-check.ubuntu.com': 11, 'ntp.ubuntu.com': 1}
+http.location                      99.998%       11 drop   {'connectivity-check.ubuntu.com': 11}
+icmpv6.mldr.nb_mcast_records      100.000%        2 drop   {'192.168.21.132': 2}
+gcs 149434 labelled rows
+'Scanning' 50135 -> Scanning
+'Reco' 50135 -> Reconnaissance
+'DDoS' 14292 -> DDoS
+'DoS' 14121 -> DoS
+'Normal' 13444 -> Normal
+'Bruteforce' 5103 -> Brute-Force
+'MITM' 1164 -> MITM
+'Reply' 792 -> Replay
+'FakeLanding' 200 -> Fake Landing
+'Evil' 48 -> Evil Twin
+header width 45 labelled widths {45: 149434}
+GCS quarantined 44 features 1152 Scanning 1152 Reconnaissance 1152 shared

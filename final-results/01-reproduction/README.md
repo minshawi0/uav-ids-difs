@@ -1,0 +1,34 @@
+# Part A · Reproduce the original paper
+
+We started with the clean CNN baseline from [Alsaraireh, Al-Fayoumi and Alnabhan, Drones 2026, 10, 503](https://doi.org/10.3390/drones10070503). The original work also covers dual-impact feature selection (DIFS) and robustness. Those stages remain open.
+
+| Scenario | Evidence | Decision |
+|---|---|---|
+| [Access Point · UAV2](01-access-point/README.md) | Three rounds, six saved models | Round 2 selected for the clean baseline comparison |
+| [UAV · UAV1](02-uav/README.md) | Preliminary data checks | Dedicated reproduction rounds pending |
+| [Ground Control Station · UAV3](03-gcs/README.md) | Source and label audit | Training paused |
+
+[AP presentation](01-access-point/AP-Final-Report.pdf) · [Source data, code and verification](resources/README.md) · [Project index](../README.md)
+
+## What the reference means
+
+We used the same basic cleaning steps as section 4.2.1, including median and mode imputation, label encoding and standardization. We fitted transforms on training rows. Hex conversion, duplicate removal and the treatment of misplaced values were project decisions. The authors’ exact row assignments and implementation are unavailable.
+
+Table 8 specifies a batch of 2,048, a maximum of 20 initial epochs and early-stopping patience of five. We used those settings, with a learning rate of 0.001 and dropout of 0.3. The narrative discusses patience of ten and Figure 8 discusses 25 epochs. The [CNN walkthrough](resources/docs/CNN-EXPLAINED.md) explains our implementation.
+
+## From the dataset to the final comparison
+
+```mermaid
+flowchart TD
+    A["UAV-NIDD data audit"] --> B["AP and UAV preprocessing"]
+    A --> C["GCS source check pending"]
+    B --> D["AP clean CNN baseline"]
+    B --> E["UAV reproduction pending"]
+    D --> F["Round 1 · 15% test"]
+    D --> G["Round 2 · 20% test"]
+    G --> H["Round 3 · repeat training"]
+    F --> I["AP comparison"]
+    G --> I
+    H --> I
+    I --> J["Remaining work · DIFS and robustness"]
+```

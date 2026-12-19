@@ -1,5 +1,7 @@
 # UAV-NIDD preprocessing and DIFS checks
 
+**[Final results and presentation](final-results/README.md)** · [Selected AP Round 2 implementation](final-results/01-reproduction/01-access-point/round-2/README.md) · [Professor report](final-results/01-reproduction/01-access-point/AP-Final-Report.pdf)
+
 This branch audits the [UAV-NIDD CSV exports](https://github.com/CyberSaR-KAUST/UAV-Intrusion-Detection-Dataset) and checks the UAV and Access Point pipeline against [Alsaraireh et al., Drones 10, 503](https://doi.org/10.3390/drones10070503). The source repository contained preprocessing only. The CNN, DIFS and audit tools here are new implementations.
 
 [Column audit](reports/column_audit.txt) · [Counts, splits, one-epoch metrics and top tens](reports/preprocessing_report.md)

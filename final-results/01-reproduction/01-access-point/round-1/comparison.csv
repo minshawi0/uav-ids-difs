@@ -1,0 +1,4 @@
+source,test_rows,accuracy,macro_f1
+Paper (different support),126248,0.96,0.97
+Previous one epoch,94686,0.9622753099719071,0.8828818699158819
+table8 (best epoch 5),94686,0.96851699300847,0.969900174548426
