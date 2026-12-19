@@ -1,4 +1,12 @@
-# Access Point · Model prediction impact
+# Access Point · DIFS
+
+## Phase 2 · [Open the automatic Colab notebook](https://colab.research.google.com/github/minshawi0/uav-ids-difs/blob/main/final-results/01-reproduction/04-difs/01-access-point/AP-DIFS-2.ipynb)
+
+Use a CPU and run sections 1–5 in order. The notebook downloads the source and saved model and includes the verified Phase 1 scores and sample IDs. No uploads or CNN training. Save AP-DIFS-2.zip for review.
+
+We measure macro F1 changes on the same validation sample and use training-only cluster estimates. This differs from scoring the test set. Equal weights and the 2–5 cluster search are project choices. Results measure sensitivity of this classifier. Report the raw changes alongside the combined ranking, especially when many fields tie at zero.
+
+## Phase 1 · Model prediction impact
 
 [Colab verification](colab/README.md) · All 27 eligible features matched the reference order on the same 642 validation examples.
 
