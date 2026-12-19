@@ -1,5 +1,11 @@
 # Ground Control Station · UAV3
 
+## GCS Round 2 · [Open in Colab](https://colab.research.google.com/github/minshawi0/uav-ids-difs/blob/main/part1/GCS-Round-2.ipynb)
+
+Keep the 261,743 Round 1 training rows and Table 8 settings. Move 18,727 validation records to testing while keeping identical inputs together. This leaves 37,369 validation rows and 74,779 test rows (20% rounded up). All ten test class sizes match Table 11 by design. The original paper's exact records remain unknown. The comparison is exploratory because some test rows helped select the Round 1 checkpoint.
+
+Section 3 downloads the source and checks the split. Training starts in section 4. Save the results ZIP in section 5.
+
 ## GCS Round 1 · [Open in Colab](https://colab.research.google.com/github/minshawi0/uav-ids-difs/blob/main/part1/GCS-Round-1.ipynb)
 
 Use a GPU. Section 3 downloads and verifies the workbook. Section 4 starts training. The written 70/15/15 target yields 261,743 training, 56,096 validation and 56,052 test rows in our check. Table 11 reports 74,779 test rows. All ten classes are present in each split. Equal model inputs stay together across the split. Headers appear misaligned, so the baseline uses 84 positional fields, with A and C treated as addresses. This notebook is specific to the original workbook. The smaller GitHub export remains excluded.
