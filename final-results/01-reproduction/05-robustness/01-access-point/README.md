@@ -10,7 +10,7 @@ We chose 1%, 5% and 10% additional missing cells across all inputs, with three r
 
 ## Local CPU check
 
-The local run used saved copies of the input archive and checkpoint. The [reference scores](reference-summary.csv) are averages over masks for each rate. Live Colab download verification is pending.
+The local run used saved copies of the input archive and checkpoint. The [reference scores](reference-summary.csv) are averages over masks for each rate. [Colab results](colab/README.md) matched every local trial and all 110 per-class records.
 
 | Missing cells | Accuracy | Macro F1 |
 |---|---:|---:|

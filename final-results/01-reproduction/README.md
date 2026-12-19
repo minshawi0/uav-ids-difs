@@ -1,6 +1,6 @@
 # Part A · Reproduce the original paper
 
-We completed all three scenarios for the clean CNN baseline from [Alsaraireh, Al-Fayoumi and Alnabhan, Drones 2026, 10, 503](https://doi.org/10.3390/drones10070503). The original work also covers dual-impact feature selection (DIFS) and robustness. [AP model importance and LIME checks](04-difs/01-access-point/README.md) are complete. [AP Phase 2](04-difs/01-access-point/phase-2/README.md) is verified. Five features passed both checks. [UAV DIFS](04-difs/02-uav/colab/README.md) verified both phases. Three features passed both checks. [GCS DIFS](04-difs/03-gcs/colab/README.md) verified both phases. Four fields passed both checks. Rankings are complete for all three scenarios. [AP random missing-data check](05-robustness/01-access-point/README.md) is ready. The paper’s adversarial evaluation remains open.
+We completed all three scenarios for the clean CNN baseline from [Alsaraireh, Al-Fayoumi and Alnabhan, Drones 2026, 10, 503](https://doi.org/10.3390/drones10070503). The original work also covers dual-impact feature selection (DIFS) and robustness. [AP model importance and LIME checks](04-difs/01-access-point/README.md) are complete. [AP Phase 2](04-difs/01-access-point/phase-2/README.md) is verified. Five features passed both checks. [UAV DIFS](04-difs/02-uav/colab/README.md) verified both phases. Three features passed both checks. [GCS DIFS](04-difs/03-gcs/colab/README.md) verified both phases. Four fields passed both checks. Rankings are complete for all three scenarios. [AP random missing-data check](05-robustness/01-access-point/colab/README.md) is verified. The paper’s adversarial evaluation remains open.
 
 | Scenario | Evidence | Decision |
 |---|---|---|
@@ -31,5 +31,5 @@ flowchart TD
     G --> I
     H --> I
     I --> J["AP combined ranking verified"]
-    J --> K["GCS ranking verified · AP missing-data check ready"]
+    J --> K["GCS ranking verified · AP missing-data check verified"]
 ```

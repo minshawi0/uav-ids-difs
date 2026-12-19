@@ -1,6 +1,6 @@
 # Part 1 · Clean CNN baseline
 
-[AP robustness · Random missing readings in Colab](https://colab.research.google.com/github/minshawi0/uav-ids-difs/blob/main/final-results/01-reproduction/05-robustness/01-access-point/AP-Robustness.ipynb)
+[Verified AP missing-data results](../final-results/01-reproduction/05-robustness/01-access-point/colab/README.md) · [AP robustness · Random missing readings in Colab](https://colab.research.google.com/github/minshawi0/uav-ids-difs/blob/main/final-results/01-reproduction/05-robustness/01-access-point/AP-Robustness.ipynb)
 
 [Verified GCS DIFS results](../final-results/01-reproduction/04-difs/03-gcs/colab/README.md) · [GCS DIFS · Run both phases in Colab](https://colab.research.google.com/github/minshawi0/uav-ids-difs/blob/main/final-results/01-reproduction/04-difs/03-gcs/GCS-DIFS.ipynb)
 

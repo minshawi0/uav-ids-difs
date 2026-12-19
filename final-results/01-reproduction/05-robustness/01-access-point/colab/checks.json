@@ -1,0 +1,48 @@
+{
+  "scenario": "ap",
+  "round": 2,
+  "profile": "keep-ids",
+  "split": "test",
+  "sizes": {
+    "train": 441867,
+    "val": 63124,
+    "test": 126248
+  },
+  "checkpoint": "7c1d4744e366c2020522d56178c0b0548c98d972835e13cba6b657b38e593a2b",
+  "source": "0bb302fc1aeea8b0087adfbd8b11f4d1a7b58ff32da1a9e0df6ca9b93f89f603",
+  "hashes": {
+    "test_rows.npy": "7326f385a6a6791401dd698cc84b716152ec24ee3afe63e398c5e8b7dcc14247",
+    "train_rows.npy": "b8513bc57dcf86d396252ba64f7257c1c7f6f4b40999eaec3d12e09f71de52ef",
+    "feature_names.json": "75e5dd4851f4dddfcf2af5d2936d2d41743e63da9c786049d166a88f1cdecba2",
+    "label_classes.json": "75091845e94ca8f1ad963ed2567951a25614a3478e0c53d9c7faef5aa4426b6b",
+    "val_rows.npy": "f747d56abd31a93c0f2da534f90728abaf1185f40c7d838a2af0762634c4bfe5"
+  },
+  "overlap": {
+    "same_xy": 0,
+    "different_label": 3681,
+    "different_label_share": 0.029156897535010457,
+    "test_ceiling": 0.9956197325898232
+  },
+  "baseline": {
+    "missing_pct": 0,
+    "seed": 0,
+    "accuracy": 0.9599280780685635,
+    "macro_f1": 0.9463262531786014
+  },
+  "device": "cpu",
+  "torch": "2.14.1+cpu",
+  "numpy": "2.4.6",
+  "pandas": "2.2.3",
+  "sklearn": "1.6.1",
+  "seeds": [
+    42,
+    43,
+    44
+  ],
+  "rates_pct": [
+    1,
+    5,
+    10
+  ],
+  "protocol": "Uniform independent missing cells across all 50 inputs, nested by rate within seed. Training medians and modes. No retraining."
+}
