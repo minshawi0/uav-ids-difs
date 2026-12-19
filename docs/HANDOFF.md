@@ -65,6 +65,8 @@ User-reported machine has 16 GB RAM and is accessed on the local network as `qle
 
 **Offline evaluator setup (user reported done):** ART installed/imported in the Linux virtual environment; version not supplied. The next experiment is the AP full-width initial frozen-model tensor-space pilot (Table 13 family), with a predeclared standardized-space radius of 0.1 as an independent assumption, not a verified paper setting. No operational packet generation, semantic validity claims or feature-specific evasion constraints; retain only paired correctness flags and opaque provenance. The paper itself distinguishes its all-feature baseline from valid traffic. No results yet.
 
+**ART model adapter milestone (user reported done):** initialized the CPU ART classifier around the frozen AP CNN with the local 126,248 × 50 cohort and 11 classes. No evaluated outcomes yet.
+
 **Next step:** run the authorized offline AP tensor-space evaluation and export paired correctness records for the same frozen model and cohort. Score the resulting file with the existing scorer; report the protocol difference explicitly. The project's 36 independent conditions remain unmeasured until actual valid paired outcomes exist. CPU scoring can use the existing code once valid authorized paired evaluation outcomes exist. Do not substitute clean records or missing-data results for adversarial measurements.
 
 After robustness is resolved, finish the presentation and remaining paper comparisons, retaining documented limitations. Do not start Parts B or C without explicit authorization.
