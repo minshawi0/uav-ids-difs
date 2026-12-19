@@ -1,0 +1,12 @@
+class,validation,sample
+Brute-Force,17251,64
+DDoS,3159,64
+De-authentication,15549,64
+DoS,2361,64
+Evil Twin,1003,64
+Fake Landing,2458,64
+MITM,502,64
+Normal,12954,64
+Reconnaissance,2,2
+Replay,853,64
+Scanning,7032,64

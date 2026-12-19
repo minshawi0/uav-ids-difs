@@ -1,8 +1,10 @@
 # Part A · Reproduce the original paper
 
+**[Current independent comparison and paired Figures 9–11](independent/README.md)** · The earlier audit and roadmap are historical. Original results below are retained for provenance.
+
 [Audit](../../docs/REPRODUCTION-AUDIT.md) · [Roadmap](../../docs/REPRODUCTION-ROADMAP.md) · [Paper](https://doi.org/10.3390/drones10070503)
 
-**Partial reproduction.** Clean CNN comparisons exist for all scenarios. [UAV](04-difs/02-uav/colab/README.md), [AP](04-difs/01-access-point/phase-2/README.md) and [GCS](04-difs/03-gcs/colab/README.md) rankings verify our IG-based calculations only. Local joint flags are supplementary. The LIME ranking branch and published robustness comparisons remain open. The 05-robustness directory is an excluded archive.
+**Partial reproduction.** Clean CNN comparisons exist for all scenarios. [UAV](04-difs/02-uav/colab/README.md), [AP](04-difs/01-access-point/phase-2/README.md) and [GCS](04-difs/03-gcs/colab/README.md) rankings verify our IG-based calculations only. Local joint flags are supplementary. The independent report adds global LIME rankings. Published robustness comparisons remain open. The 05-robustness directory is an excluded archive.
 
 | Scenario | Evidence | Decision |
 |---|---|---|

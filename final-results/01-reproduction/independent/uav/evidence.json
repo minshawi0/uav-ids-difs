@@ -1,0 +1,35 @@
+{
+  "case": "uav",
+  "device": "cpu",
+  "checkpoint": "eb9c2017e96da74a6bc0706215fbe156d2ead994557daa5191635bef8a442ee9",
+  "validation": {
+    "rows": 83661,
+    "accuracy": 0.9632923345405864,
+    "macro_f1": 0.9391135400641468
+  },
+  "sample": {
+    "rows": 769,
+    "accuracy": 0.9622886866059818,
+    "macro_f1": 0.9648397912766333
+  },
+  "eligible": 25,
+  "seed": 42,
+  "draws_per_row": 1024,
+  "median_local_r2": 0.1972523331870314,
+  "mean_local_r2": 0.21836469170072806,
+  "fraction_r2_below_half": 0.9752925877763329,
+  "paired_overlap": 8,
+  "versions": {
+    "torch": "2.10.0+cpu",
+    "numpy": "2.3.5",
+    "pandas": "2.2.3",
+    "scikit-learn": "1.8.0",
+    "lime": "0.2.0.1"
+  },
+  "files": {
+    "sample.csv": "e70ffcc785f5d926fba2fec17a5a8b93f55e7677c664199f90b230bc58d1fa01",
+    "ranking.csv": "74cdcc8389920c962c643f492da6d9fce4b876d69607e8f02b289c41af80788c",
+    "val_rows.npy": "85a857ef76909a23431fe3c91316a11f80dc9a7b20b1edddfcb0bebf234b476f",
+    "train_rows.npy": "b8bb24b903f45508a172d243b2de0e13cc6e10c05e406eb313ba8ff861509a1a"
+  }
+}

@@ -1,5 +1,7 @@
 # Part 1 · Clean CNN baseline
 
+**[Current independent comparison and paired Figures 9–11](../final-results/01-reproduction/independent/README.md)** · The earlier audit and roadmap are historical. Original results below are retained for provenance.
+
 [Audit](../docs/REPRODUCTION-AUDIT.md) · [Roadmap](../docs/REPRODUCTION-ROADMAP.md)
 
 These are historical comparisons. DIFS verification means local consistency only. Supplementary runs remain outside the paper reproduction.
@@ -103,7 +105,7 @@ The source inputs remain unchanged. A new run checks the file hashes and split o
 - [ ] Save the matching audited runs and compare per-class support and macro F1.
 - [ ] Resolve the discrepancies in settings, splits, shifted fields and GCS source.
 - [x] Verify the arithmetic of the three local IG-based rankings.
-- [ ] Reconcile the two published ranking branches and evaluation populations.
+- [x] Compare independent IG and LIME rankings on the same within-case samples.
 - [ ] Complete the paper’s adversarial evaluation separately from random missing-data checks.
 
 ## Local alternative

@@ -1,0 +1,37 @@
+table,scenario,family,method,state,published_clean_pct,published_robust_pct,published_asr_pct,local_clean_paired_pct,local_robust_pct,local_asr_pct,delta_robust_pp,status
+12,UAV,BIM,all,Initial,96.31,95.45,4.55,,,,,reference only
+12,UAV,FGSM,all,Initial,96.34,95.50,4.50,,,,,reference only
+12,UAV,BIM,all,Retrained,95.24,99.93,0.07,,,,,reference only
+12,UAV,FGSM,all,Retrained,95.82,99.71,0.29,,,,,reference only
+13,AP,FGSM,all,Initial,95.23,95.64,4.36,,,,,reference only
+13,AP,BIM,all,Initial,96.17,94.51,5.49,,,,,reference only
+13,AP,BIM,all,Retrained,95.44,99.91,0.09,,,,,reference only
+13,AP,FGSM,all,Retrained,93.97,99.63,0.37,,,,,reference only
+14,GCS,FGSM,all,Initial,69.54,94.88,5.12,,,,,reference only
+14,GCS,BIM,all,Initial,78.93,86.32,13.68,,,,,reference only
+14,GCS,BIM,all,Retrained,93.65,99.97,0.03,,,,,reference only
+14,GCS,FGSM,all,Retrained,91.78,99.96,0.04,,,,,reference only
+15,UAV,FGSM,IG + FPC,Initial,96.26,96.91,3.09,,,,,reference only
+15,UAV,FGSM,IG + FPC,Retrained,91.05,99.36,0.64,,,,,reference only
+15,UAV,FGSM,LIME + FPC,Initial,96.30,95.75,4.25,,,,,reference only
+15,UAV,FGSM,LIME + FPC,Retrained,95.80,99.91,0.09,,,,,reference only
+15,UAV,BIM,IG + FPC,Initial,96.49,96.49,3.51,,,,,reference only
+15,UAV,BIM,IG + FPC,Retrained,95.65,99.93,0.07,,,,,reference only
+15,UAV,BIM,LIME + FPC,Initial,96.49,95.32,4.68,,,,,reference only
+15,UAV,BIM,LIME + FPC,Retrained,96.19,99.99,0.01,,,,,reference only
+16,AP,FGSM,IG + FPC,Initial,95.27,98.75,1.25,,,,,reference only
+16,AP,FGSM,IG + FPC,Retrained,70.69,93.14,6.86,,,,,reference only
+16,AP,FGSM,LIME + FPC,Initial,95.95,96.47,3.53,,,,,reference only
+16,AP,FGSM,LIME + FPC,Retrained,96.66,99.83,0.17,,,,,reference only
+16,AP,BIM,IG + FPC,Initial,96.02,97.46,2.54,,,,,reference only
+16,AP,BIM,IG + FPC,Retrained,95.07,99.93,0.07,,,,,reference only
+16,AP,BIM,LIME + FPC,Initial,95.91,98.47,1.53,,,,,reference only
+16,AP,BIM,LIME + FPC,Retrained,95.08,99.66,0.34,,,,,reference only
+17,GCS,FGSM,IG + FPC,Initial,66.87,99.76,0.24,,,,,reference only
+17,GCS,FGSM,IG + FPC,Retrained,93.90,99.91,0.09,,,,,reference only
+17,GCS,FGSM,LIME + FPC,Initial,64.82,97.80,2.20,,,,,reference only
+17,GCS,FGSM,LIME + FPC,Retrained,73.54,99.44,0.56,,,,,reference only
+17,GCS,BIM,IG + FPC,Initial,79.26,95.57,4.43,,,,,reference only
+17,GCS,BIM,IG + FPC,Retrained,77.52,99.97,0.03,,,,,reference only
+17,GCS,BIM,LIME + FPC,Initial,77.11,96.46,3.54,,,,,reference only
+17,GCS,BIM,LIME + FPC,Retrained,82.29,99.97,0.03,,,,,reference only

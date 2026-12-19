@@ -1,0 +1,11 @@
+class,validation,sample
+Benign,10,10
+Bruteforce,1016,64
+DDoS,9386,64
+De-authentication,132,64
+DoS,20663,64
+Evil Twin,1,1
+Fake Landing,39,39
+MITM,247,64
+Reconnaissance,1429,64
+Scanning,4446,64

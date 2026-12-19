@@ -1,0 +1,35 @@
+{
+  "case": "gcs",
+  "device": "cpu",
+  "checkpoint": "334a402d7b59b2bb26282801934497b9e3c12d944d4389ac7e06c626a84dc21b",
+  "validation": {
+    "rows": 37369,
+    "accuracy": 0.9066606010329418,
+    "macro_f1": 0.6662971445454368
+  },
+  "sample": {
+    "rows": 498,
+    "accuracy": 0.8012048192771084,
+    "macro_f1": 0.7322050456473043
+  },
+  "eligible": 76,
+  "seed": 42,
+  "draws_per_row": 1024,
+  "median_local_r2": 0.22406302725676325,
+  "mean_local_r2": 0.19853870525354897,
+  "fraction_r2_below_half": 0.9959839357429718,
+  "paired_overlap": 3,
+  "versions": {
+    "torch": "2.10.0+cpu",
+    "numpy": "2.3.5",
+    "pandas": "2.2.3",
+    "scikit-learn": "1.8.0",
+    "lime": "0.2.0.1"
+  },
+  "files": {
+    "sample.csv": "7206e2ad35c09261102800222b0fca41272de0a047d858bdf95bf483534896f5",
+    "ranking.csv": "ea9167b052f14c5f07da891cb36dcad36470f82ef0b66d3f59393174c52de17a",
+    "val_rows.npy": "663edc20a6828a15ade15e322b69b9b1e7730516646855cf92cce3254d1ae9e3",
+    "train_rows.npy": "5312e6249bc06833f60f015e221a7897f3a40cbeda61751ddcb49d8a03510c05"
+  }
+}

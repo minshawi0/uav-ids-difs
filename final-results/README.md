@@ -1,5 +1,7 @@
 # UAV intrusion detection · Final results
 
+**[Current independent comparison and paired Figures 9–11](01-reproduction/independent/README.md)** · The earlier audit and roadmap are historical. Original results below are retained for provenance.
+
 [Reproduction audit](../docs/REPRODUCTION-AUDIT.md) · [Roadmap](../docs/REPRODUCTION-ROADMAP.md)
 
 ## Clean CNN comparisons · Partial reproduction
@@ -10,7 +12,7 @@
 | UAV | [Round 2](01-reproduction/02-uav/round-2/) | 96.28% | 85.97% |
 | Ground Control Station | [Round 4 · 42a](01-reproduction/03-gcs/round-4/42a/A/) | 90.33% | 67.36% |
 
-We chose these comparisons after reviewing test scores. GCS 42a is the best observed run. The [DIFS files](01-reproduction/04-difs/) document a partial IG-based analysis. Tables 12–17 remain unreproduced. Supplementary experiments are excluded.
+We chose these comparisons after reviewing test scores. GCS 42a is the best observed run. The [original DIFS files](01-reproduction/04-difs/) document the IG branch. The independent comparison adds paired LIME rankings. Tables 12–17 remain unreproduced. Supplementary experiments are excluded.
 
 **Start with the [four-page Access Point report](01-reproduction/01-access-point/AP-Final-Report.pdf).** Round 2 is the primary comparison. It reached 95.99% accuracy against the paper’s 96.00%, but class-level performance was lower and repeated runs did not sustain that accuracy.
 

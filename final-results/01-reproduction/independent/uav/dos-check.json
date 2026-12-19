@@ -1,0 +1,26 @@
+{
+  "train": {
+    "before": 4496,
+    "earlier": 0,
+    "repeats": 1560,
+    "remaining": 2936
+  },
+  "val": {
+    "before": 186,
+    "earlier": 4,
+    "repeats": 48,
+    "remaining": 134
+  },
+  "test": {
+    "before": 246,
+    "earlier": 8,
+    "repeats": 95,
+    "remaining": 143
+  },
+  "removed_test_correct": 103,
+  "sensitivity_only": {
+    "test": 169410,
+    "accuracy": 0.9628121126261732,
+    "macro_f1": 0.855853446191938
+  }
+}

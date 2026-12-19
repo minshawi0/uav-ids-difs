@@ -1,0 +1,14 @@
+class,validation,sample
+Brute-Force,17439,64
+DDoS,19149,64
+De-authentication,1448,64
+DoS,134,64
+Fake Landing,2384,64
+GPS Jamming,4123,64
+ICMP Flooding,4713,64
+MITM,15026,64
+Normal,630,64
+Reconnaissance,1,1
+Replay,2575,64
+Scanning,895,64
+UDP Flooding,15144,64
