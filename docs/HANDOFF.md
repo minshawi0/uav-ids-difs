@@ -53,6 +53,8 @@ User-reported machine has 16 GB RAM and is accessed on the local network as `qle
 
 **Dependency check completed (user supplied terminal output):** torch, numpy, pandas, sklearn and joblib are all unavailable in the Linux Python 3.14.4 environment.
 
-**Next step:** create and activate an isolated virtual environment outside the repository (`python3 -m venv ~/uav-ids-venv && source ~/uav-ids-venv/bin/activate`), then verify the resulting Python executable. Package compatibility and installation are not yet verified. CPU scoring can use the existing code once valid authorized paired evaluation outcomes exist. Do not substitute clean records or missing-data results for adversarial measurements.
+**Environment setup milestone (user reported successful):** isolated environment `~/uav-ids-venv`, CPU PyTorch and required dependencies installed and imported using the supplied commands. Exact package versions and thread count have not been supplied.
+
+**Next step:** prepare the local AP source archive outside the repository and verify the original CSV SHA-256 from `part1/AP-Round-2.ipynb` (0bb302fc1aeea8b0087adfbd8b11f4d1a7b58ff32da1a9e0df6ca9b93f89f603), plus the selected checkpoint and test row file Git blob IDs (571ddf2f3adbb7ceb238fae55ef662164504497a and 7f6f544511b2cb1bc6f9e03f7347addcbe18756b). No retraining or clean inference is needed for these integrity checks. CPU scoring can use the existing code once valid authorized paired evaluation outcomes exist. Do not substitute clean records or missing-data results for adversarial measurements.
 
 After robustness is resolved, finish the presentation and remaining paper comparisons, retaining documented limitations. Do not start Parts B or C without explicit authorization.
