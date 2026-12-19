@@ -1,5 +1,10 @@
 # Ground Control Station · UAV3
 
+## GCS Round 1 · [Open in Colab](https://colab.research.google.com/github/minshawi0/uav-ids-difs/blob/main/part1/GCS-Round-1.ipynb)
+
+Use a GPU. Section 3 downloads and verifies the workbook. Section 4 starts training. The written 70/15/15 target yields 261,743 training, 56,096 validation and 56,052 test rows in our check. Table 11 reports 74,779 test rows. All ten classes are present in each split. Equal model inputs stay together across the split. Headers appear misaligned, so the baseline uses 84 positional fields, with A and C treated as addresses. This notebook is specific to the original workbook. The smaller GitHub export remains excluded.
+
+
 **All 10 class counts match [Table 6](https://doi.org/10.3390/drones10070503).** We identified a matching source and cleaning order. The authors’ exact file and split remain unconfirmed. No model has been trained.
 
 [Run the source check in Colab](https://colab.research.google.com/github/minshawi0/uav-ids-difs/blob/main/part1/GCS-Source-Check.ipynb) · [Notebook](GCS-Source-Check.ipynb) · [Input fields, counts and SHA-256](GCS-source-check.json)
