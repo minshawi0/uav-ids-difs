@@ -1,5 +1,7 @@
 # Access Point · Model prediction impact
 
+[Colab verification](colab/README.md) · All 27 eligible features matched the reference order on the same 642 validation examples.
+
 [Open the notebook in Colab](https://colab.research.google.com/github/minshawi0/uav-ids-difs/blob/main/final-results/01-reproduction/04-difs/01-access-point/AP-DIFS-1.ipynb) · [Selected checkpoint](../../01-access-point/round-2/) · [Paper, Eq. 6](https://doi.org/10.3390/drones10070503)
 
 **The strongest eligible signals were the bad-checksum flag, channel frequency and frame encapsulation type.** These are associations learned by this CNN. Capture settings may influence them. This is the model-importance stage of DIFS. It does not establish the final combined feature list.
