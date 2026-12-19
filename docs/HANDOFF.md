@@ -47,6 +47,8 @@ User-reported machine has 16 GB RAM and is accessed on the local network as `qle
 
 **Completed (user reported):** transferred and unzipped `Clean-outcomes.zip` on Linux, downloaded the repository, checked Python (3.14.4), and confirmed there is no NVIDIA GPU. The uploaded ZIP was independently verified before transfer; all six files matched the reference and all three CSV digests matched. No remote filesystem or execution was independently inspected. CPU scoring is feasible; dependencies have not been checked.
 
-**Next step:** establish whether authorized offline paired evaluation records (matching the clean sample IDs and frozen checkpoints) and hardened checkpoints are available. If available, obtain their file paths and provenance, then use the existing CPU scorer. If unavailable, record the blocker; do not treat clean records or supplementary missing-data results as adversarial measurements. No attack-generation instructions are needed for the scoring workflow.
+**Blocker confirmed (user reported):** only the existing CNN models and `Clean-outcomes.zip` are available; no paired adversarial evaluation records or hardened checkpoints. The 36 independent robustness conditions remain unmeasured.
+
+**Next step:** obtain authorized offline paired evaluation records and corresponding hardened checkpoints, or explicitly defer robustness as incomplete and continue with the remaining Part A comparisons and presentation. Use the existing CPU scorer once valid outcomes exist; do not substitute clean records or missing-data results for adversarial measurements.
 
 After robustness is resolved, finish the presentation and remaining paper comparisons, retaining documented limitations. Do not start Parts B or C without explicit authorization.
