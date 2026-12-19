@@ -6,7 +6,7 @@
 
 Use a T4 GPU. Section 3 downloads and checks the UAV data automatically. The 70/15/15 split uses seed 42, 44 inputs including identifiers and 13 classes. All three partitions match the saved data exactly after filtering duplicates. Training starts in section 4 with Table 8 settings. Save the ZIP in section 5.
 
-The test set has 126,548 rows. Table 9 reports 169,482. Round 1 follows the written split. Training and results are pending.
+The test set has 126,548 rows. Table 9 reports 169,482. Round 1 follows the written split. [Round 1 results](round-1/README.md) reached **96.63% accuracy and 95.27% macro F1**.
 
 ## Data checks
 

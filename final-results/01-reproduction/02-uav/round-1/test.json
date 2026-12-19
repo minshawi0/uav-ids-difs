@@ -1,0 +1,93 @@
+{
+  "Brute-Force": {
+    "precision": 1.0,
+    "recall": 0.9996210542271401,
+    "f1-score": 0.999810491206792,
+    "support": 26389.0
+  },
+  "DDoS": {
+    "precision": 1.0,
+    "recall": 0.9999654898712772,
+    "f1-score": 0.9999827446378963,
+    "support": 28977.0
+  },
+  "De-authentication": {
+    "precision": 0.8225558121632025,
+    "recall": 0.9753537197626655,
+    "f1-score": 0.8924618918354562,
+    "support": 2191.0
+  },
+  "DoS": {
+    "precision": 0.9869281045751634,
+    "recall": 1.0,
+    "f1-score": 0.993421052631579,
+    "support": 151.0
+  },
+  "Fake Landing": {
+    "precision": 0.49028400597907323,
+    "recall": 1.0,
+    "f1-score": 0.6579739217652959,
+    "support": 3608.0
+  },
+  "GPS Jamming": {
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1-score": 1.0,
+    "support": 6240.0
+  },
+  "ICMP Flooding": {
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1-score": 1.0,
+    "support": 7132.0
+  },
+  "MITM": {
+    "precision": 0.9999473628803032,
+    "recall": 0.835473656434163,
+    "f1-score": 0.9103411922560859,
+    "support": 22738.0
+  },
+  "Normal": {
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1-score": 1.0,
+    "support": 954.0
+  },
+  "Reconnaissance": {
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1-score": 1.0,
+    "support": 1.0
+  },
+  "Replay": {
+    "precision": 0.9850917431192661,
+    "recall": 0.8817038747754683,
+    "f1-score": 0.9305348679756262,
+    "support": 3897.0
+  },
+  "Scanning": {
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1-score": 1.0,
+    "support": 1354.0
+  },
+  "UDP Flooding": {
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1-score": 1.0,
+    "support": 22916.0
+  },
+  "accuracy": 0.9662815690488984,
+  "macro avg": {
+    "precision": 0.9449851560551544,
+    "recall": 0.9763167534669781,
+    "f1-score": 0.9526558586391332,
+    "support": 126548.0
+  },
+  "weighted avg": {
+    "precision": 0.9819111821753091,
+    "recall": 0.9662815690488984,
+    "f1-score": 0.9700863857788057,
+    "support": 126548.0
+  }
+}

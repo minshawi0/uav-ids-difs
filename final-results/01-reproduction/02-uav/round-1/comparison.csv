@@ -1,0 +1,4 @@
+source,test_rows,accuracy,macro_f1
+"Paper (Table 9, different size)",169482,0.96,0.86
+UAV pilot (1 epoch),126548,0.9458308309890319,0.78166389706206
+UAV Round 1 (best epoch 17),126548,0.9662815690488984,0.9526558586391332

@@ -1,0 +1,14 @@
+actual,Brute-Force,DDoS,De-authentication,DoS,Fake Landing,GPS Jamming,ICMP Flooding,MITM,Normal,Reconnaissance,Replay,Scanning,UDP Flooding
+Brute-Force,26379,0,0,0,9,0,0,1,0,0,0,0,0
+DDoS,0,28976,0,0,1,0,0,0,0,0,0,0,0
+De-authentication,0,0,2137,2,0,0,0,0,0,0,52,0,0
+DoS,0,0,0,151,0,0,0,0,0,0,0,0,0
+Fake Landing,0,0,0,0,3608,0,0,0,0,0,0,0,0
+GPS Jamming,0,0,0,0,0,6240,0,0,0,0,0,0,0
+ICMP Flooding,0,0,0,0,0,0,7132,0,0,0,0,0,0
+MITM,0,0,0,0,3741,0,0,18997,0,0,0,0,0
+Normal,0,0,0,0,0,0,0,0,954,0,0,0,0
+Reconnaissance,0,0,0,0,0,0,0,0,0,1,0,0,0
+Replay,0,0,461,0,0,0,0,0,0,0,3436,0,0
+Scanning,0,0,0,0,0,0,0,0,0,0,0,1354,0
+UDP Flooding,0,0,0,0,0,0,0,0,0,0,0,0,22916
