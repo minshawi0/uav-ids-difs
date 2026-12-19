@@ -36,7 +36,7 @@ The source inputs remain unchanged. A new run checks the file hashes and split o
 
 ## Team checklist
 
-- [ ] AP Round 3 · Record three repeats and summarize the clean CNN baseline.
+- [x] [AP Round 3 · Three repeats verified](runs/ap-round3-b5de5048/README.md) — mean accuracy 94.13%, macro F1 89.59%. Clean CNN baseline closed as a partial reproduction. [One-page report](runs/ap-round3-b5de5048/AP-Baseline-Rounds-1-3.pdf)
 
 - [x] Verify the AP and UAV inputs against the original manifests.
 - [x] Preserve earlier one-epoch results and record published support and macro F1.
