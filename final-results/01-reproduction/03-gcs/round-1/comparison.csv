@@ -1,0 +1,3 @@
+source,test_rows,accuracy,macro_f1
+"Paper (Table 11, different size)",74779,0.94,0.62
+GCS Round 1 (best epoch 8),56052,0.7850032113037894,0.6459399203648857

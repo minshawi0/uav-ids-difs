@@ -2,7 +2,9 @@
 
 **Start with the [four-page Access Point report](01-reproduction/01-access-point/AP-Final-Report.pdf).** Round 2 is the primary comparison. It reached 95.99% accuracy against the paper’s 96.00%, but class-level performance was lower and repeated runs did not sustain that accuracy.
 
-**[UAV final report](01-reproduction/02-uav/UAV-Final-Report.pdf)** · Round 2 is the primary UAV comparison. Both scores match Table 9 after rounding. [GCS source check](01-reproduction/03-gcs/README.md) is next.
+**[UAV final report](01-reproduction/02-uav/UAV-Final-Report.pdf)** · Round 2 is the primary UAV comparison. Both scores match Table 9 after rounding. 
+
+**[GCS Round 1](01-reproduction/03-gcs/round-1/README.md)** · 78.50% accuracy and 64.59% macro F1. The paper reports 94% and 62% on a larger test set.
 
 | Project part | Question | Status |
 |---|---|---|
