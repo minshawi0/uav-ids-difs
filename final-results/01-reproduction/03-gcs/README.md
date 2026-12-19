@@ -2,6 +2,12 @@
 
 [Why GCS accuracy fell · Paper comparison and saved-model checks](investigation.md)
 
+## GCS Round 4 · [Open in Colab](https://colab.research.google.com/github/minshawi0/uav-ids-difs/blob/main/part1/GCS-Round-4.ipynb)
+
+Five fresh trials reuse the Round 2 partitions and Round 3 A settings. Trials 42a and 42b check same-seed repeatability in one runtime. Seeds 43, 44 and 45 provide a separate mean, sample standard deviation and range. The split seed stays 42. Report all runs, including DoS and De-authentication recall. Treat results as exploratory because the test set was reused.
+
+Section 3 checks a cached workbook or retrieves it from Figshare. If retrieval fails, supply the verified GCS-Round-4-inputs.zip privately or put the original workbook in the working directory as GCS.xlsx. Section 4 trains all five models. Section 5 exports one ZIP. Training is pending.
+
 ## GCS Round 3 · [Open in Colab](https://colab.research.google.com/github/minshawi0/uav-ids-difs/blob/main/part1/GCS-Round-3.ipynb)
 
 One run on the verified Round 2 partitions saves three checkpoints. A minimizes weighted validation loss (the baseline), B minimizes ordinary validation loss and C maximizes validation accuracy. The earliest epoch wins ties. Some rules may choose the same epoch. The training objective, scheduler and early stopping still use weighted loss.
