@@ -22,7 +22,7 @@ LIME used up to 512 training examples per class as background and 1,024 samples 
 
 ## Reproduce
 
-Use the private AP-DIFS-inputs.zip in the notebook. To rebuild the bundle, run the [AP Round 2 notebook](../../01-access-point/round-2/AP-Round-2.ipynb) through section 3 only. From an empty directory run the following command, replacing paths with the prepared folder and the checked-out Round 2 folder containing best.pt.
+Section 3 now downloads the source archive and AP weights automatically, verifies their digests and rebuilds the inputs. No ZIP upload is required. To recreate the optional offline bundle, run the [AP Round 2 notebook](../../01-access-point/round-2/AP-Round-2.ipynb) through section 3 only. From an empty directory run the following command, replacing paths with the prepared folder and the checked-out Round 2 folder containing best.pt.
 
 ```sh
 python /path/to/prepare_inputs.py /path/to/work/ap/keep-ids /path/to/final-results/01-reproduction/01-access-point/round-2
