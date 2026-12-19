@@ -57,6 +57,8 @@ User-reported machine has 16 GB RAM and is accessed on the local network as `qle
 
 **AP source and model integrity milestone (user supplied terminal output):** downloaded `~/uav-robustness/ap/ap.zip` and extracted the CSV. The CSV SHA-256 matches `part1/AP-Round-2.ipynb` (0bb302fc1aeea8b0087adfbd8b11f4d1a7b58ff32da1a9e0df6ca9b93f89f603). The selected checkpoint and test row file Git blob IDs match (571ddf2f3adbb7ceb238fae55ef662164504497a and 7f6f544511b2cb1bc6f9e03f7347addcbe18756b).
 
+**Local preparation attempt:** failed in the notebook's `to_numeric` parser with the installed pandas rejecting an empty assignment to a float64 Series. No test cohort was exported. Retry locally by guarding the hexadecimal and unit assignments against empty selections and casting the hexadecimal conversion to float; this is a compatibility adjustment, not a preprocessing-method change. Preserve the original notebook on main.
+
 **Next step:** reconstruct the local AP test cohort using only the original notebook preprocessing definitions, the saved training and test indices, and the verified CSV; validate feature order, class support and test size, then export a local test array and record the environment versions. This is preparation for authorized offline evaluation, not an adversarial measurement or new training run. No existing results should be overwritten. CPU scoring can use the existing code once valid authorized paired evaluation outcomes exist. Do not substitute clean records or missing-data results for adversarial measurements.
 
 After robustness is resolved, finish the presentation and remaining paper comparisons, retaining documented limitations. Do not start Parts B or C without explicit authorization.
