@@ -101,7 +101,7 @@ def train(bundle,out,m,factory,family,device,common):
     for a,b,chunk in augmented_chunks(x,y,atk,m,f"{family} training augmentation"):
         aug[a:b]=chunk
     del atk,initial,chunk
-    aug_sha=hashlib.sha256(memoryview(aug).cast("B")).hexdigest()
+    aug_sha=hashlib.sha256(aug.tobytes(order="C")).hexdigest()
     tx=torch.from_numpy(np.concatenate([x,aug])); ty=torch.from_numpy(np.tile(y,2))
     del aug,x,y
     vx=torch.from_numpy(vx); vy=torch.from_numpy(vy).to(device)
