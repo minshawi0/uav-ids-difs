@@ -1,5 +1,11 @@
 # UAV · UAV1
 
+**Selected result — Round 2.** The 20% test split came closest to Table 9 in both size and scores. Accuracy reached 96.28% and macro F1 reached 85.97%. Both match at the paper’s whole-percent precision. There were 31 extra test rows. Repeatability across training seeds remains untested.
+
+[Three-page report](UAV-Final-Report.pdf) · [Both runs](all-runs.csv) · [Selected implementation and evidence](round-2/README.md)
+
+![Comparison of both runs](overview.png)
+
 ## UAV Round 2 · 20% test
 
 [Open UAV Round 2 in Colab](https://colab.research.google.com/github/minshawi0/uav-ids-difs/blob/main/part1/UAV-Round-2.ipynb) · [Notebook](round-2/UAV-Round-2.ipynb)
@@ -20,4 +26,3 @@ The source CSV contains 44 inputs plus the label. Removing corrupted rows and te
 
 [Audit](../resources/reports/column_audit.txt) · [Preliminary counts and one-epoch checks](../resources/reports/preprocessing_report.md) · [Paper, Tables 6 and 9](https://doi.org/10.3390/drones10070503)
 
-Record each future round with its split, notebook, model, class scores, confusion matrix and chart. Select the primary comparison only after documenting the dataset differences.
