@@ -86,10 +86,12 @@ The source inputs remain unchanged. A new run checks the file hashes and split o
 - [x] [Round 1 summary for presentation](runs/ap-keep-ids-table8-35be786e/AP-Round-1.pdf)
 - [x] AP Round 2 · Prepare and verify the 20% test split and refit preprocessing.
 - [x] [AP Round 2 · Colab results](runs/ap-round2-table8-80dc3476/README.md) — 95.99% accuracy and 94.63% macro F1. [One-page comparison](runs/ap-round2-table8-80dc3476/AP-Round-2.pdf)
-- [ ] Later · Save the UAV Table 8 run with identifiers retained.
+- [x] [UAV Round 2 verified](../final-results/01-reproduction/02-uav/round-2/README.md) with identifiers retained.
+- [x] [GCS Rounds 1–4 verified](../final-results/01-reproduction/03-gcs/README.md).
+- [x] [AP model importance and local checks](../final-results/01-reproduction/04-difs/01-access-point/README.md).
 - [ ] Save the matching audited runs and compare per-class support and macro F1.
 - [ ] Resolve the discrepancies in settings, splits, shifted fields and GCS source.
-- [ ] Recompute DIFS on eligible finalized models and document remaining robustness evaluation separately.
+- [ ] Complete the remaining DIFS stages and document remaining robustness evaluation separately.
 
 ## Local alternative
 

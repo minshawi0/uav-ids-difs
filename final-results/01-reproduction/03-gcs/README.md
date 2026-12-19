@@ -4,6 +4,8 @@
 
 **[Final GCS report](GCS-Final-Report.pdf)** · The three-seed mean was 78.55% accuracy and 65.24% macro F1. Repeating seed 42 gave a 26.74-point gap. The baseline was unstable.
 
+[All four rounds in CSV](all-runs.csv) · [Selected weights](round-4/42a/A/best.pt) · [Class scores](round-4/42a/A/classes.csv) · [Training notebook](round-4/GCS-Round-4.ipynb)
+
 ![Four rounds](overview.png)
 
 [Why GCS accuracy fell · Paper comparison and saved-model checks](investigation.md)

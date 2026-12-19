@@ -1,6 +1,6 @@
 # Part A · Reproduce the original paper
 
-We completed all three scenarios for the clean CNN baseline from [Alsaraireh, Al-Fayoumi and Alnabhan, Drones 2026, 10, 503](https://doi.org/10.3390/drones10070503). The original work also covers dual-impact feature selection (DIFS) and robustness. Those stages remain open.
+We completed all three scenarios for the clean CNN baseline from [Alsaraireh, Al-Fayoumi and Alnabhan, Drones 2026, 10, 503](https://doi.org/10.3390/drones10070503). The original work also covers dual-impact feature selection (DIFS) and robustness. [AP model importance and LIME checks](04-difs/01-access-point/README.md) are complete. Combined feature ranking and robustness evaluation remain open.
 
 | Scenario | Evidence | Decision |
 |---|---|---|
@@ -30,5 +30,6 @@ flowchart TD
     F --> I["AP comparison"]
     G --> I
     H --> I
-    I --> J["Remaining work · DIFS and robustness"]
+    I --> J["AP model importance verified"]
+    J --> K["Combined ranking and robustness pending"]
 ```
