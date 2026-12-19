@@ -1,0 +1,22 @@
+{
+  "scenario": "UAV",
+  "family": "FGSM",
+  "method": "IG + FPC",
+  "state": "Retrained",
+  "paired_n": 169513,
+  "clean_correct": 163845,
+  "new_errors": 5056,
+  "clean_pct": 96.65630364632801,
+  "conditional_robust_pct": 96.91415667246483,
+  "asr_pct": 3.0858433275351707,
+  "unconditional_pct": 93.67364154961567,
+  "mean_abs_change_on_selected": 0.014704938046634197,
+  "max_abs_change": 0.10000002384185791,
+  "mean_blocked_selected_features_per_row": 0.24398718774318695,
+  "transfer_new_errors": 0,
+  "transfer_conditional_robust_pct": 100.0,
+  "transfer_asr_pct": 0.0,
+  "transfer_unconditional_pct": 97.05450319444526,
+  "seconds": 5.719208502000129,
+  "paired_sha256": "818d76c1fe36a1690f6519d0cc223dbaecd0e302c35133a53c0f44987cdee866"
+}

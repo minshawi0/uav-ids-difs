@@ -2,6 +2,14 @@
 
 Updated 2026-12-19 (end of day). Repository [minshawi0/uav-ids-difs](https://github.com/minshawi0/uav-ids-difs), branch `main`. Paper: [Drones 2026, 10, 503](https://doi.org/10.3390/drones10070503). Resume on 2026-12-20. This file supersedes earlier stopping instructions; [historical handoff](https://github.com/minshawi0/uav-ids-difs/blob/03b4ce3688edfa96178f25b68bb2a9c6e3543d97/docs/HANDOFF.md) remains available.
 
+## Update · 19 December 2026, evening
+
+- **All 36 robustness cells measured at ε = 0.1** ([round 1](../final-results/01-reproduction/06-robustness/round-1-eps-0.1/README.md)). 32 ran on a Colab T4 after Kaggle refused the new account. Every cell passed hash, clean-count, setting and recount checks.
+- **The paper's settings were confirmed from the PDF:** ε = 0.03, retraining 10 epochs (Table 8), BIM α = ε/T (§2.3), and transfer-style scoring of retrained models (§4.5). See [paper settings](../final-results/01-reproduction/06-robustness/method/PAPER-SETTINGS.md).
+- **The AP pilot Initial cells were rerun** with the verified true-label policy: 63.83% (FGSM) and 55.71% (BIM), against the pilots' 63.61% and 55.64%.
+- **Round 2 (ε = 0.03, all 36 cells) is running.** The Colab notebook for it is [`uav-ids-robustness-v3.ipynb`](../final-results/01-reproduction/06-robustness/code/round-2/uav-ids-robustness-v3.ipynb).
+- **Next:** verify round 2, rebuild Tables 18–19 and write the conclusions.
+
 ## Rules and scientific scope
 
 - Complete **Part A only**, independent reproduction. Parts B/C are not authorized. Preserve every historical run, model, result and negative finding. Do not force numerical agreement or routinely retrain completed models.

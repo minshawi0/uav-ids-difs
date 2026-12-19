@@ -1,0 +1,10 @@
+{
+  "FGSM": {
+    "max_abs_diff": 0.0,
+    "prediction_agreement": 1.0
+  },
+  "BIM": {
+    "max_abs_diff": 0.020000025629997253,
+    "prediction_agreement": 1.0
+  }
+}

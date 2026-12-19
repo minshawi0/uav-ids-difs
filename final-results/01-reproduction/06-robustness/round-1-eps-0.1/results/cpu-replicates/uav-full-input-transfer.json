@@ -1,0 +1,14 @@
+{
+  "FGSM": {
+    "clean_correct": 163270,
+    "transfer_new_errors": 33,
+    "transfer_conditional_robust_pct": 99.97978808109266,
+    "checkpoint": "fgsm/training/best.pt (CPU replicate)"
+  },
+  "BIM": {
+    "clean_correct": 162933,
+    "transfer_new_errors": 6,
+    "transfer_conditional_robust_pct": 99.99631750474121,
+    "checkpoint": "bim/training/best.pt (CPU replicate)"
+  }
+}

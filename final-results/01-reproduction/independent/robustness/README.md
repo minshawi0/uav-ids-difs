@@ -2,6 +2,9 @@
 
 [Open scoring notebook in Colab](https://colab.research.google.com/github/minshawi0/uav-ids-difs/blob/main/final-results/01-reproduction/independent/robustness/Robustness-Scores.ipynb) · [Independent report](../README.md) · [Source article](https://www.mdpi.com/2504-446X/10/7/503)
 
+> [!NOTE]
+> **Superseded on 19 December 2026 (evening).** All 36 cells are now measured. See [Phase 6 · Adversarial robustness](../../06-robustness/README.md). The status paragraph below is kept as the historical record.
+
 **Status (2026-12-19).** AP four full-input conditions measured under independent assumptions; 32 of 36 remain unmeasured (8 UAV/GCS full-input, 24 DIFS). The AP initial pilot label policy remains unverified and hardened archive scores have been validated. See [comparison.csv](comparison.csv) and [current handoff](../../../../docs/HANDOFF.md). UAV/GCS bundles prepared and verified, but no robustness outcomes measured. A successful scoring run with zero supplied conditions does not complete an experiment.
 
 ## What the published numbers support

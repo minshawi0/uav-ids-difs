@@ -1,0 +1,16 @@
+{
+  "scenario": "AP",
+  "protocol": "independent offline full-input transfer (crafted on initial model, scored on retrained)",
+  "family": "BIM",
+  "state": "Retrained",
+  "epsilon": 0.1,
+  "bim_step": 0.01,
+  "bim_iterations": 10,
+  "label_policy": "true",
+  "initial_model_sha256": "7c1d4744e366c2020522d56178c0b0548c98d972835e13cba6b657b38e593a2b",
+  "retrained_model_sha256": "1d482506c4b0c95b67880c5f2e6da47e4b566e9e69044130c9ddcf387c028729",
+  "checkpoint_note": "repo ap-bim-gpu-evidence best_checkpoint 1d482506",
+  "test_sha256": "09155f2a17719c5aa55113894412b49416f65b9b487d89eb51a5151ba60a0905",
+  "torch": "2.16.0+cu132",
+  "device": "cpu"
+}

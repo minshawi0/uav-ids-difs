@@ -1,0 +1,22 @@
+{
+  "scenario": "UAV",
+  "family": "BIM",
+  "method": "IG + FPC",
+  "state": "Retrained",
+  "paired_n": 169513,
+  "clean_correct": 163661,
+  "new_errors": 5739,
+  "clean_pct": 96.54775739913752,
+  "conditional_robust_pct": 96.49336127727436,
+  "asr_pct": 3.506638722725634,
+  "unconditional_pct": 93.16217635225617,
+  "mean_abs_change_on_selected": 0.014338481239974499,
+  "max_abs_change": 0.10000002384185791,
+  "mean_blocked_selected_features_per_row": 0.24398718774318695,
+  "transfer_new_errors": 2,
+  "transfer_conditional_robust_pct": 99.99877796176243,
+  "transfer_asr_pct": 0.0012220382375764537,
+  "transfer_unconditional_pct": 96.99020134149004,
+  "seconds": 32.68235837600014,
+  "paired_sha256": "6d75fe4bb711c2b88b5154b04ecfcfb2403e7012233a6a6acc506589adc10e33"
+}

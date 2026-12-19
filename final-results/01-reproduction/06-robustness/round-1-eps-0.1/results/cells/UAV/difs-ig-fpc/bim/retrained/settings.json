@@ -1,0 +1,43 @@
+{
+  "scenario": "UAV",
+  "protocol": "independent offline DIFS-constrained standardized tensor-space",
+  "epsilon": 0.1,
+  "bim_step": 0.01,
+  "bim_iterations": 10,
+  "band": "true-class training mean +/- 1 std",
+  "torch": "2.14.1+cu130",
+  "device": "Tesla T4",
+  "manifest": {
+    "scenario": "UAV",
+    "width": 44,
+    "classes": 13,
+    "train_rows": 594339,
+    "val_rows": 83713,
+    "test_rows": 169513,
+    "initial_clean_correct": 163213,
+    "training_sha256": "09f219c56c1fbddba18869c8483ae047d3f362c258c210bc2d81a28d4d6adc6f",
+    "model_sha256": "eb9c2017e96da74a6bc0706215fbe156d2ead994557daa5191635bef8a442ee9",
+    "test_sha256": "3f0710dd116fd3fb134e766a18aea12756c56d9c2c833aa1fd8ac93631c2fc0d"
+  },
+  "model_defs_sha256": "47188f4c796d87b87df9c069c3c6246f68fc13485300ae90a543ac17d45ccd2f",
+  "method": "IG + FPC",
+  "features": [
+    "radiotap.channel.freq",
+    "frame.encap_type",
+    "wlan.fixed.capabilities.ess",
+    "frame.len",
+    "radiotap.datarate",
+    "radiotap.dbm_antsignal",
+    "frame.time_delta_displayed",
+    "radiotap.length",
+    "radiotap.channel.flags.ofdm",
+    "wlan.rsn.capabilities.mfpc"
+  ],
+  "feature_list_sha256": "8de50d333312f86590047fe40ee35550d7bd0146bb80a3141222f7eb77aa9aa5",
+  "phase": "held-out-evaluation",
+  "family": "BIM",
+  "state": "Retrained",
+  "model_sha256": "0078ba5f5436f51a54f422164f2a8a30f9d84c36f257aa38668c78bc9e2eba30",
+  "test_sha256": "3f0710dd116fd3fb134e766a18aea12756c56d9c2c833aa1fd8ac93631c2fc0d",
+  "label_policy": "true"
+}

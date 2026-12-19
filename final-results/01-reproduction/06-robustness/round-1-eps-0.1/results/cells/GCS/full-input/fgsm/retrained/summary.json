@@ -1,0 +1,15 @@
+{
+  "scenario": "GCS",
+  "family": "FGSM",
+  "method": "all",
+  "state": "Retrained",
+  "paired_n": 74779,
+  "clean_correct": 51803,
+  "new_errors": 25057,
+  "clean_pct": 69.27479640005885,
+  "conditional_robust_pct": 51.630214466343645,
+  "asr_pct": 48.369785533656355,
+  "unconditional_pct": 41.352518755265514,
+  "seconds": 5.10417427699997,
+  "paired_sha256": "d6643d61521174936e16fa7c941961dbeb01d7d2ddb9fbf0129ab8307997756f"
+}

@@ -1,0 +1,32 @@
+{
+  "scenario": "UAV",
+  "protocol": "independent offline standardized full-input tensor-space",
+  "art": "1.20.1",
+  "torch": "2.14.1+cu130",
+  "gpu": "Tesla T4",
+  "original_model_sha256": "eb9c2017e96da74a6bc0706215fbe156d2ead994557daa5191635bef8a442ee9",
+  "training_sha256": "09f219c56c1fbddba18869c8483ae047d3f362c258c210bc2d81a28d4d6adc6f",
+  "model_defs_sha256": "47188f4c796d87b87df9c069c3c6246f68fc13485300ae90a543ac17d45ccd2f",
+  "manifest": {
+    "scenario": "UAV",
+    "width": 44,
+    "classes": 13,
+    "train_rows": 594339,
+    "val_rows": 83713,
+    "test_rows": 169513,
+    "initial_clean_correct": 163213,
+    "training_sha256": "09f219c56c1fbddba18869c8483ae047d3f362c258c210bc2d81a28d4d6adc6f",
+    "model_sha256": "eb9c2017e96da74a6bc0706215fbe156d2ead994557daa5191635bef8a442ee9",
+    "test_sha256": "3f0710dd116fd3fb134e766a18aea12756c56d9c2c833aa1fd8ac93631c2fc0d"
+  },
+  "phase": "held-out-evaluation",
+  "family": "BIM",
+  "state": "Retrained",
+  "model_sha256": "f6ee0679776a5f6fbe6fba7fe0d65181a5079385e62ceec8e0000d0f02a3175c",
+  "test_sha256": "3f0710dd116fd3fb134e766a18aea12756c56d9c2c833aa1fd8ac93631c2fc0d",
+  "epsilon": 0.1,
+  "bim_step": 0.01,
+  "bim_iterations": 10,
+  "label_policy": "true",
+  "eval_batch": 128
+}

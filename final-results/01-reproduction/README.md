@@ -4,6 +4,9 @@
 
 [Audit](../../docs/REPRODUCTION-AUDIT.md) · [Roadmap](../../docs/REPRODUCTION-ROADMAP.md) · [Paper](https://doi.org/10.3390/drones10070503)
 
+> [!TIP]
+> **New · [Phase 6 · Adversarial robustness](06-robustness/README.md).** All 36 cells of Tables 12–17 measured at ε = 0.1 ([round 1](06-robustness/round-1-eps-0.1/README.md)), and a second round with the paper's Table 8 settings (ε = 0.03) is running ([round 2](06-robustness/round-2-eps-0.03/README.md)).
+
 **Partial reproduction.** Clean CNN comparisons exist for all scenarios. [UAV](04-difs/02-uav/colab/README.md), [AP](04-difs/01-access-point/phase-2/README.md) and [GCS](04-difs/03-gcs/colab/README.md) rankings verify our IG-based calculations only. Local joint flags are supplementary. The independent report adds global LIME rankings. Published robustness comparisons remain open. The 05-robustness directory is an excluded archive.
 
 | Scenario | Evidence | Decision |

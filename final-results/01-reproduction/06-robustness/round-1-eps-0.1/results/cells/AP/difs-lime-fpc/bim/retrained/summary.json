@@ -1,0 +1,22 @@
+{
+  "scenario": "AP",
+  "family": "BIM",
+  "method": "LIME + FPC",
+  "state": "Retrained",
+  "paired_n": 126248,
+  "clean_correct": 120841,
+  "new_errors": 7734,
+  "clean_pct": 95.71715987580001,
+  "conditional_robust_pct": 93.59985435406857,
+  "asr_pct": 6.40014564593143,
+  "unconditional_pct": 89.5927064191116,
+  "mean_abs_change_on_selected": 0.05341489985585213,
+  "max_abs_change": 0.10000014305114746,
+  "mean_blocked_selected_features_per_row": 1.0164992809295654,
+  "transfer_new_errors": 103,
+  "transfer_conditional_robust_pct": 99.91476402876508,
+  "transfer_asr_pct": 0.08523597123492854,
+  "transfer_unconditional_pct": 98.16947595209429,
+  "seconds": 26.69146149900007,
+  "paired_sha256": "0b79fd574659c7c3b04d7865fb87e8d268cdd36c6b9eaf454a6502f519e993fd"
+}

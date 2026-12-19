@@ -1,0 +1,18 @@
+{
+  "scenario": "UAV",
+  "family": "FGSM",
+  "method": "LIME + FPC",
+  "state": "Initial",
+  "paired_n": 169513,
+  "clean_correct": 163213,
+  "new_errors": 515,
+  "clean_pct": 96.28347088423897,
+  "conditional_robust_pct": 99.68446140932402,
+  "asr_pct": 0.31553859067598783,
+  "unconditional_pct": 95.9796593771569,
+  "mean_abs_change_on_selected": 0.013257495127618313,
+  "max_abs_change": 0.10000002384185791,
+  "mean_blocked_selected_features_per_row": 0.17803944647312164,
+  "seconds": 3.095675537000261,
+  "paired_sha256": "80986b49a23dceaa1a41d6b6e90af3401edad65a1c2eb0a30ff03774979a2174"
+}

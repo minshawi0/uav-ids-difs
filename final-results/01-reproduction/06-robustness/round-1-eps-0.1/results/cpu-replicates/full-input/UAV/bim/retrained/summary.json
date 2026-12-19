@@ -1,0 +1,15 @@
+{
+  "scenario": "UAV",
+  "family": "BIM",
+  "method": "all",
+  "state": "Retrained",
+  "paired_n": 169513,
+  "clean_correct": 162933,
+  "new_errors": 117075,
+  "clean_pct": 96.11829181242736,
+  "conditional_robust_pct": 28.14531126291175,
+  "asr_pct": 71.85468873708825,
+  "unconditional_pct": 27.052792411201498,
+  "seconds": 155.9114504019999,
+  "paired_sha256": "1fb125e65e393346f31d5164d8926718a0309c4e6ebe2f737706ddafac9acae5"
+}

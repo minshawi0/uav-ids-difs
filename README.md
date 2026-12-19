@@ -1,4 +1,135 @@
-# UAV-NIDD preprocessing and DIFS checks
+<div align="center">
+
+# 🛡️ UAV Intrusion Detection · Independent Reproduction
+
+**Reproducing _"Dual-Impact Feature Selection for Adversarially Robust UAV Intrusion Detection"_**
+Alsaraireh, Al-Fayoumi & Alnabhan · *Drones* 2026, 10(7), 503 · [doi:10.3390/drones10070503](https://doi.org/10.3390/drones10070503)
+
+![Part A](https://img.shields.io/badge/Part%20A-in%20progress-f0a500)
+![clean CNNs](https://img.shields.io/badge/clean%20CNNs-3%20%2F%203-1a9e77)
+![DIFS rankings](https://img.shields.io/badge/DIFS%20rankings-3%20%2F%203-1a9e77)
+![robustness](https://img.shields.io/badge/robustness%20cells-36%20%2F%2036%20(%CE%B5%3D0.1)-1a9e77)
+![paper settings](https://img.shields.io/badge/%CE%B5%3D0.03%20round-running-f0a500)
+![PyTorch](https://img.shields.io/badge/PyTorch-CNN--1D-ee4c2c)
+![ART](https://img.shields.io/badge/ART-1.20.1-3b6fd8)
+
+</div>
+
+> **The short version.** The paper builds a 1-D CNN intrusion detector for three drone network scenarios, ranks the features that matter most for both accuracy and attacks (DIFS), and shows that adversarial retraining makes the detector robust. We rebuilt every stage from the public UAV-NIDD data, without the authors' code, and compare our numbers with theirs table by table. Clean accuracy matches closely for UAV and AP. Every robustness cell has now been measured once. A second round with the paper's exact attack settings is running.
+
+## Contents
+
+1. [The paper in one picture](#the-paper-in-one-picture)
+2. [Where we stand](#where-we-stand)
+3. [Headline results](#headline-results)
+4. [Repository map](#repository-map)
+5. [How to reproduce](#how-to-reproduce)
+6. [Rules we follow](#rules-we-follow)
+7. [Preprocessing audit (detailed)](#preprocessing-audit-detailed)
+
+## The paper in one picture
+
+```mermaid
+flowchart LR
+    D["📦 UAV-NIDD data<br/>3 scenarios"] --> P["🧹 Preprocessing<br/>§4.2 · Tables 5–6"]
+    P --> C["🧠 Clean CNN-1D<br/>§4.2–5 · Tables 8–11"]
+    C --> F["🎯 DIFS feature ranking<br/>MPI × FPC · §4.3 · Figs 9–11"]
+    C --> A1["⚔️ Full-input attacks<br/>FGSM · BIM · Tables 12–14"]
+    F --> A2["⚔️ DIFS-constrained attacks<br/>top-10 features · Tables 15–17"]
+    A1 --> R["🛡️ Adversarial retraining<br/>§4.5"]
+    A2 --> R
+    R --> S["📊 Assessment<br/>Tables 18–19"]
+```
+
+The three scenarios are the paper's **UAV1-IDS (UAV)**, **UAV2-IDS (Access Point)** and **UAV3-IDS (Ground Control Station)**.
+
+## Where we stand
+
+| Phase | Paper | UAV | Access Point | GCS | Read |
+|---|---|:---:|:---:|:---:|---|
+| 1 · Data audit and preprocessing | §4.2, Tables 5–6 | ✅ | ✅ | ✅ | [preprocessing report](reports/preprocessing_report.md) · [GCS source audit](final-results/01-reproduction/03-gcs/README.md) |
+| 2 · Clean CNN | Tables 8–11 | ✅ | ✅ | ✅ | [UAV](final-results/01-reproduction/02-uav/README.md) · [AP](final-results/01-reproduction/01-access-point/README.md) · [GCS](final-results/01-reproduction/03-gcs/README.md) |
+| 3 · DIFS ranking (IG and LIME) | §4.3, Figs 9–11 | ✅ | ✅ | ✅ | [independent report](final-results/01-reproduction/independent/README.md) |
+| 4 · Robustness, ε = 0.1 (round 1) | Tables 12–17 | ✅ 12/12 | ✅ 12/12 | ✅ 12/12 | [round 1](final-results/01-reproduction/06-robustness/round-1-eps-0.1/README.md) |
+| 5 · Robustness, ε = 0.03 (paper settings) | Tables 12–17 | ⏳ | ⏳ | ⏳ | [round 2](final-results/01-reproduction/06-robustness/round-2-eps-0.03/README.md) |
+| 6 · Assessment and conclusions | Tables 18–19, §7–8 | ⏳ | ⏳ | ⏳ | [robustness phase](final-results/01-reproduction/06-robustness/README.md) |
+
+✅ done and verified · ⏳ in progress. Parts B (other classifiers) and C (other feature selectors) are paused.
+
+## Headline results
+
+**Clean CNNs** (Tables 9–11, our selected checkpoints):
+
+| Scenario | Our accuracy | Paper | Δ | Our macro F1 | Paper | Δ |
+|---|---:|---:|---:|---:|---:|---:|
+| UAV | 96.28% | 96.00% | 🟢 +0.28 | 85.97% | 86.00% | 🟢 −0.03 |
+| Access Point | 95.99% | 96.00% | 🟢 −0.01 | 94.63% | 97.00% | 🟡 −2.37 |
+| GCS | 90.33% | 94.00% | 🟡 −3.67 | 67.36% | 62.00% | 🔴 +5.36 |
+
+**Robustness, round 1** (ε = 0.1, more than three times the paper's 0.03):
+
+| Group | Cells | Our score against the paper |
+|---|---:|---|
+| DIFS-constrained, original model | 12 | 🟢🟡 within 4.4 points in every cell |
+| Retrained, scored the paper's way (transfer) | 16 | 🟢 99.9–100% against the paper's 93.1–99.99% |
+| Full input, original model | 6 | 🔴 14–39 points lower, explained by the larger ε. Round 2 retests this. |
+
+🟢 within 2 points · 🟡 within 5 · 🔴 more than 5. [All 36 cells](final-results/01-reproduction/06-robustness/round-1-eps-0.1/README.md)
+
+## Repository map
+
+```text
+final-results/
+├── 01-reproduction/            Part A · reproduce the paper
+│   ├── 01-access-point/        clean CNN rounds for AP (UAV2-IDS)
+│   ├── 02-uav/                 clean CNN rounds for UAV (UAV1-IDS)
+│   ├── 03-gcs/                 clean CNN rounds for GCS (UAV3-IDS)
+│   ├── 04-difs/                IG-based DIFS rankings per scenario
+│   ├── 05-robustness/          archived missing-data experiment (supplementary)
+│   ├── 06-robustness/          ⭐ Tables 12–19: adversarial robustness, rounds 1 and 2
+│   ├── independent/            independent comparison, Figures 9–11, robustness evidence
+│   └── resources/              sources, scripts and verification
+├── 02-supervised-learning/     Part B (paused)
+└── 03-feature-selection/       Part C (paused)
+docs/                           handoff, audit, roadmap and CNN walkthrough
+scripts/ · tests/ · reports/    preprocessing pipeline and checks
+```
+
+## How to reproduce
+
+<details>
+<summary><b>Preprocessing, clean CNNs and DIFS rankings</b></summary>
+
+Use Python 3.12 in a virtual environment with curl and unzip installed. Run from the project root.
+
+```bash
+python -m venv .venv
+source .venv/bin/activate
+python -m pip install -r requirements.txt
+bash scripts/download_data.sh
+bash scripts/reproduce.sh
+```
+
+</details>
+
+<details>
+<summary><b>Robustness cells (Tables 12–17)</b></summary>
+
+Open [`uav-ids-robustness-v3.ipynb`](final-results/01-reproduction/06-robustness/code/round-2/uav-ids-robustness-v3.ipynb) in Colab with a T4 GPU and choose **Run all**. It needs the private input payload (the three frozen model bundles and DIFS lists), which is shared within the team and not published. All 36 cells take about an hour per seed. [`run-cells.py`](final-results/01-reproduction/06-robustness/code/round-2/run-cells.py) does the same on CPU, and [`verify_cells.py`](final-results/01-reproduction/06-robustness/code/verify_cells.py) checks the results.
+
+</details>
+
+## Rules we follow
+
+- **Independent.** No authors' code or private files. Where the paper is silent, the choice is written down as an assumption.
+- **Honest comparison.** Differences from the paper are reported in percentage points, including the unfavourable ones. Nothing is tuned to match a published number.
+- **Nothing lost.** Every round, run and negative finding stays in the history. Unmeasured values stay blank.
+- **Private stays private.** We publish scores, settings, per-row correctness flags and provenance hashes. Checkpoints, input tensors and adversarial examples are not published.
+
+## Preprocessing audit (detailed)
+
+<details>
+<summary>The original project README: data audit decisions, outputs and evaluation scope</summary>
 
 **[Part A · Independent reproduction](final-results/01-reproduction/independent/README.md)** · [Evidence map](final-results/01-reproduction/independent/EVIDENCE.md) · [Combined Colab](https://colab.research.google.com/github/minshawi0/uav-ids-difs/blob/main/final-results/01-reproduction/independent/Paired-DIFS.ipynb)
 
@@ -67,3 +198,5 @@ The three convolution blocks use 64/128/256 filters, kernel 3 with padding, ReLU
 DIFS uses absolute Integrated Gradients from standardized zero, a local LIME check on a difficult validation row and per-attack K-means centers fitted on up to 512 training rows per class. Silhouette selects from two to five feasible clusters. FPC measures macro-F1 loss when one validation coordinate is replaced with its own cluster center. The diagnostic uses up to 64 validation rows per class, 16 integration steps and equal weights on min-max normalized MPI and FPC. Test data is reserved for model evaluation. The report checks that every top ten contains ten distinct eligible fields.
 
 The broader workflow in the supplied diagram also includes mRMR, hybrid selection, RF, XGBoost, adversarial retraining and external comparisons. These remain separate research stages outside this preprocessing check.
+
+</details>

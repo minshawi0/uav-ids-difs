@@ -1,0 +1,15 @@
+{
+  "scenario": "GCS",
+  "family": "FGSM",
+  "method": "all",
+  "state": "Initial",
+  "paired_n": 74779,
+  "clean_correct": 67550,
+  "new_errors": 19920,
+  "clean_pct": 90.3328474571738,
+  "conditional_robust_pct": 70.51073279052554,
+  "asr_pct": 29.489267209474463,
+  "unconditional_pct": 63.694352692600866,
+  "seconds": 6.413469011000075,
+  "paired_sha256": "70ac67f9b370d32e6e6afe4d03b29089cf573c7858db0886b9720125fac4b8bc"
+}

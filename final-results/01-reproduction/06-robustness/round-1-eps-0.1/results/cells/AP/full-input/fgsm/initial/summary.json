@@ -1,0 +1,15 @@
+{
+  "scenario": "AP",
+  "family": "FGSM",
+  "method": "all",
+  "state": "Initial",
+  "paired_n": 126248,
+  "clean_correct": 121189,
+  "new_errors": 43830,
+  "clean_pct": 95.99280780685635,
+  "conditional_robust_pct": 63.83335121174364,
+  "asr_pct": 36.16664878825636,
+  "unconditional_pct": 61.275426145364676,
+  "seconds": 17.21767997699999,
+  "paired_sha256": "a2d76a484b08194013403ab1ac65f9f059295219883885b62278f824a17ce326"
+}

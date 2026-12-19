@@ -1,0 +1,15 @@
+{
+  "scenario": "UAV",
+  "family": "FGSM",
+  "method": "all",
+  "state": "Retrained",
+  "paired_n": 169513,
+  "clean_correct": 163336,
+  "new_errors": 87634,
+  "clean_pct": 96.35603169078477,
+  "conditional_robust_pct": 46.34740657295391,
+  "asr_pct": 53.65259342704609,
+  "unconditional_pct": 44.66265124208763,
+  "seconds": 10.322454979999975,
+  "paired_sha256": "96fcd8b1fdbda09b40e189d7a24aa5048b203fa114bee7f733490c474f069e6d"
+}

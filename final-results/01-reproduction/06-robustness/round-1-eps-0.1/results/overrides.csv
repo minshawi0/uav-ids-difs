@@ -1,0 +1,5 @@
+scenario,family,method,state,clean_pct,whitebox_robust_pct,transfer_robust_pct,source
+AP,FGSM,all,Retrained,96.09815601039224,45.497931125434796,,earlier AP GPU hardening run (../../independent/robustness/ap-gpu-evidence.json) + transfer/AP/fgsm
+AP,BIM,all,Retrained,96.07280907420315,43.34240250638965,,earlier AP GPU hardening run (../../independent/robustness/ap-bim-gpu-evidence.json) + transfer/AP/bim
+UAV,FGSM,all,Retrained,,,99.97978808109266,
+UAV,BIM,all,Retrained,,,99.99631750474121,

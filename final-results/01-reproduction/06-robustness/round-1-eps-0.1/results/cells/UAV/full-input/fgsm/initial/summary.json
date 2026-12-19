@@ -1,0 +1,15 @@
+{
+  "scenario": "UAV",
+  "family": "FGSM",
+  "method": "all",
+  "state": "Initial",
+  "paired_n": 169513,
+  "clean_correct": 163213,
+  "new_errors": 29572,
+  "clean_pct": 96.28347088423897,
+  "conditional_robust_pct": 81.88134523597998,
+  "asr_pct": 18.11865476402002,
+  "unconditional_pct": 78.83820119990797,
+  "seconds": 9.967351901000029,
+  "paired_sha256": "78083192865dddab254579ac2368d73a9e2dec216c870f2717923b81887dd9b9"
+}
