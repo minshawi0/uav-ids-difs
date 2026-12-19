@@ -25,7 +25,7 @@ UAV DoS capture duplication was investigated. Distinct groups account for 3,213 
 
 Both IG+FPC and LIME+FPC top-ten figures (9–11) are consolidated. Top-ten overlap is UAV 8, AP 9, GCS 3. LIME surrogate fit is weak, the attribution samples are approximately class-balanced, and FPC is a model sensitivity proxy; functionality preservation is unverified.
 
-**Robustness is the active stage.** All 36 published conditions in Tables 12–17 are transcribed for comparison. Independent conditions measured: 0/36. Table 18 grades and Table 19 trade-offs cannot yet be claimed. The paired-outcome scorer passed five unit tests. No new model training or adversarial outcomes were produced. Historical missing-data ZIPs are preserved separately.
+**Robustness is the active stage.** All 36 published conditions in Tables 12–17 are transcribed for comparison. Independent conditions: one AP initial-model tensor-space pilot reported by the user (pending paired-record validation); 35/36 conditions remain without reported outcomes. Table 18 grades and Table 19 trade-offs cannot yet be claimed. The paired-outcome scorer passed five unit tests. No new model training or adversarial outcomes were produced. Historical missing-data ZIPs are preserved separately.
 
 ## Relevant files
 
@@ -47,7 +47,7 @@ User-reported machine has 16 GB RAM and is accessed on the local network as `qle
 
 **Completed (user reported):** transferred and unzipped `Clean-outcomes.zip` on Linux, downloaded the repository, checked Python (3.14.4), and confirmed there is no NVIDIA GPU. The uploaded ZIP was independently verified before transfer; all six files matched the reference and all three CSV digests matched. No remote filesystem or execution was independently inspected. CPU scoring is feasible; dependencies have not been checked.
 
-**Blocker confirmed (user reported):** only the existing CNN models and `Clean-outcomes.zip` are available; no paired adversarial evaluation records or hardened checkpoints. The 36 independent robustness conditions remain unmeasured.
+**Blocker confirmed (user reported):** only the existing CNN models and `Clean-outcomes.zip` are available; no paired adversarial evaluation records or hardened checkpoints. At that point the 36 independent robustness conditions were unmeasured.
 
 **Priority confirmed:** user chose to continue adversarial robustness before finishing the other Part A work. Review of the consolidated report, evidence inventory, Tables 12–17 reference, scoring code and AP Round 2 notebook confirmed that all 18 inventoried checkpoints are clean models; no paired condition has been measured. AP Round 2 is a sensible first pilot because its clean baseline is stable relative to GCS. Start with its full-input initial-model comparison before any hardened or DIFS comparisons. No new experiment has been run.
 
@@ -67,6 +67,8 @@ User-reported machine has 16 GB RAM and is accessed on the local network as `qle
 
 **ART model adapter milestone (user reported done):** initialized the CPU ART classifier around the frozen AP CNN with the local 126,248 × 50 cohort and 11 classes. No evaluated outcomes yet.
 
-**Next step:** run the authorized offline AP tensor-space evaluation and export paired correctness records for the same frozen model and cohort. Score the resulting file with the existing scorer; report the protocol difference explicitly. The project's 36 independent conditions remain unmeasured until actual valid paired outcomes exist. CPU scoring can use the existing code once valid authorized paired evaluation outcomes exist. Do not substitute clean records or missing-data results for adversarial measurements.
+**First AP tensor-space pilot (user supplied terminal output):** full-input initial FGSM, 126,248 observations, 121,189 clean correct, 44,102 newly incorrect (inferred from the reported ASR and denominator), clean accuracy 95.99280780685635%, conditional robust accuracy 63.60890839927716%, ASR 36.39109160072284%. Output `~/uav-robustness/ap/AP-FGSM-initial.csv`. Table 13 published robust score 95.64%, a local difference of −32.0311 percentage points; no forced numerical matching. Protocol radius is an independent assumption; functionality preservation is not established. One pilot reported by user, pending independent scorer and provenance check. Do not claim all 36 conditions are complete.
+
+**Next step:** validate the paired CSV's sample IDs, clean flags, frozen model/cohort identities and row count against local verified artifacts; run the existing scorer and save the measured comparison row and paired CSV SHA-256. Request the terminal summary. Continue to the next initial-model condition only after this verification. CPU scoring can use the existing code once valid authorized paired evaluation outcomes exist. Do not substitute clean records or missing-data results for adversarial measurements.
 
 After robustness is resolved, finish the presentation and remaining paper comparisons, retaining documented limitations. Do not start Parts B or C without explicit authorization.
