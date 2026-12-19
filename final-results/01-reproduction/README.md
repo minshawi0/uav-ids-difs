@@ -5,7 +5,7 @@ We started with the clean CNN baseline from [Alsaraireh, Al-Fayoumi and Alnabhan
 | Scenario | Evidence | Decision |
 |---|---|---|
 | [Access Point · UAV2](01-access-point/README.md) | Three rounds, six saved models | Round 2 selected for the clean baseline comparison |
-| [UAV · UAV1](02-uav/README.md) | Preliminary data checks | Dedicated reproduction rounds pending |
+| [UAV · UAV1](02-uav/README.md) | Round 1 split verified | Awaiting Colab training |
 | [Ground Control Station · UAV3](03-gcs/README.md) | Source and label audit | Training paused |
 
 [AP presentation](01-access-point/AP-Final-Report.pdf) · [Source data, code and verification](resources/README.md) · [Project index](../README.md)
