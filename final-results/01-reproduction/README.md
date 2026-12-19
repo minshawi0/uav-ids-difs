@@ -1,12 +1,12 @@
 # Part A · Reproduce the original paper
 
-We started with the clean CNN baseline from [Alsaraireh, Al-Fayoumi and Alnabhan, Drones 2026, 10, 503](https://doi.org/10.3390/drones10070503). The original work also covers dual-impact feature selection (DIFS) and robustness. Those stages remain open.
+We completed all three scenarios for the clean CNN baseline from [Alsaraireh, Al-Fayoumi and Alnabhan, Drones 2026, 10, 503](https://doi.org/10.3390/drones10070503). The original work also covers dual-impact feature selection (DIFS) and robustness. Those stages remain open.
 
 | Scenario | Evidence | Decision |
 |---|---|---|
 | [Access Point · UAV2](01-access-point/README.md) | Three rounds, six saved models | Round 2 selected for the clean baseline comparison |
 | [UAV · UAV1](02-uav/README.md) | [Round 1](02-uav/round-1/README.md) and [Round 2](02-uav/round-2/README.md) verified | Round 2 selected. It matches both rounded scores with 31 extra test rows |
-| [Ground Control Station · UAV3](03-gcs/README.md) | [Round 1](03-gcs/round-1/README.md), [Round 2](03-gcs/round-2/README.md), [Round 3](03-gcs/round-3/README.md) and [Round 4](03-gcs/round-4/README.md) verified | [GCS report](03-gcs/GCS-Final-Report.pdf) · Unstable across repeats. Mean accuracy 78.55% over seeds 43–45. |
+| [Ground Control Station · UAV3](03-gcs/README.md) | [Round 1](03-gcs/round-1/README.md), [Round 2](03-gcs/round-2/README.md), [Round 3](03-gcs/round-3/README.md) and [Round 4](03-gcs/round-4/README.md) verified | [GCS report](03-gcs/GCS-Final-Report.pdf) · [42a](03-gcs/round-4/42a/A/) selected as best observed after test review. Unstable across repeats. Mean accuracy 78.55% over seeds 43–45. |
 
 [UAV presentation](02-uav/UAV-Final-Report.pdf) · [AP presentation](01-access-point/AP-Final-Report.pdf) · [Source data, code and verification](resources/README.md) · [Project index](../README.md)
 

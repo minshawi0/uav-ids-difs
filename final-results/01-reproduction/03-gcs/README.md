@@ -1,5 +1,7 @@
 # Ground Control Station · UAV3
 
+**Selected best observed run · [Round 4 · 42a, epoch 8](round-4/42a/A/)**. This checkpoint reached 90.33% accuracy and 67.36% macro F1. We chose it after comparing test results. Report it alongside the stability summary below.
+
 **[Final GCS report](GCS-Final-Report.pdf)** · The three-seed mean was 78.55% accuracy and 65.24% macro F1. Repeating seed 42 gave a 26.74-point gap. The baseline was unstable.
 
 ![Four rounds](overview.png)

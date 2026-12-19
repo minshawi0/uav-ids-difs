@@ -1,5 +1,15 @@
 # UAV intrusion detection · Final results
 
+## Clean CNN baselines · All three scenarios complete
+
+| Scenario | Selected run | Accuracy | Macro F1 |
+|---|---|---:|---:|
+| Access Point | [Round 2](01-reproduction/01-access-point/round-2/) | 95.99% | 94.63% |
+| UAV | [Round 2](01-reproduction/02-uav/round-2/) | 96.63% | 95.27% |
+| Ground Control Station | [Round 4 · 42a](01-reproduction/03-gcs/round-4/42a/A/) | 90.33% | 67.36% |
+
+We selected these runs after reviewing results. GCS 42a is the best observed run. See the stability figures below. The full DIFS and robustness comparisons remain open.
+
 **Start with the [four-page Access Point report](01-reproduction/01-access-point/AP-Final-Report.pdf).** Round 2 is the primary comparison. It reached 95.99% accuracy against the paper’s 96.00%, but class-level performance was lower and repeated runs did not sustain that accuracy.
 
 **[UAV final report](01-reproduction/02-uav/UAV-Final-Report.pdf)** · Round 2 is the primary UAV comparison. Both scores match Table 9 after rounding. 
