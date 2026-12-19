@@ -1,5 +1,7 @@
 # Part 1 · Clean CNN baseline
 
+[AP robustness · Random missing readings in Colab](https://colab.research.google.com/github/minshawi0/uav-ids-difs/blob/main/final-results/01-reproduction/05-robustness/01-access-point/AP-Robustness.ipynb)
+
 [Verified GCS DIFS results](../final-results/01-reproduction/04-difs/03-gcs/colab/README.md) · [GCS DIFS · Run both phases in Colab](https://colab.research.google.com/github/minshawi0/uav-ids-difs/blob/main/final-results/01-reproduction/04-difs/03-gcs/GCS-DIFS.ipynb)
 
 [Verified UAV DIFS results](../final-results/01-reproduction/04-difs/02-uav/colab/README.md) using the Round 2 checkpoint.
@@ -98,7 +100,8 @@ The source inputs remain unchanged. A new run checks the file hashes and split o
 - [x] [AP model importance and local checks](../final-results/01-reproduction/04-difs/01-access-point/README.md).
 - [ ] Save the matching audited runs and compare per-class support and macro F1.
 - [ ] Resolve the discrepancies in settings, splits, shifted fields and GCS source.
-- [ ] Complete the remaining DIFS stages and document remaining robustness evaluation separately.
+- [x] Verify all three DIFS rankings.
+- [ ] Complete the paper’s adversarial evaluation separately from random missing-data checks.
 
 ## Local alternative
 

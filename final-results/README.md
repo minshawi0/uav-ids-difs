@@ -8,7 +8,7 @@
 | UAV | [Round 2](01-reproduction/02-uav/round-2/) | 96.63% | 95.27% |
 | Ground Control Station | [Round 4 · 42a](01-reproduction/03-gcs/round-4/42a/A/) | 90.33% | 67.36% |
 
-We selected these runs after reviewing results. GCS 42a is the best observed run. See the stability figures below. [AP model importance](01-reproduction/04-difs/01-access-point/README.md) is complete. [AP combined ranking](01-reproduction/04-difs/01-access-point/phase-2/README.md) is verified. [UAV DIFS](01-reproduction/04-difs/02-uav/colab/README.md) is verified. [GCS DIFS](01-reproduction/04-difs/03-gcs/colab/README.md) is verified. Four fields passed both checks. Robustness comparisons remain open.
+We selected these runs after reviewing results. GCS 42a is the best observed run. See the stability figures below. [AP model importance](01-reproduction/04-difs/01-access-point/README.md) is complete. [AP combined ranking](01-reproduction/04-difs/01-access-point/phase-2/README.md) is verified. [UAV DIFS](01-reproduction/04-difs/02-uav/colab/README.md) is verified. [GCS DIFS](01-reproduction/04-difs/03-gcs/colab/README.md) is verified. Four fields passed both checks. [AP missing-data robustness](01-reproduction/05-robustness/01-access-point/README.md) is ready. Adversarial comparisons remain open.
 
 **Start with the [four-page Access Point report](01-reproduction/01-access-point/AP-Final-Report.pdf).** Round 2 is the primary comparison. It reached 95.99% accuracy against the paper’s 96.00%, but class-level performance was lower and repeated runs did not sustain that accuracy.
 
