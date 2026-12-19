@@ -89,11 +89,26 @@ def figures(df, outdir, title):
     ax.set_ylabel("Clean accuracy (%)"); ax.set_title(f"Clean accuracy of the scored model in each cell · {title}"); ax.legend(frameon=False, fontsize=8); ax.grid(axis="y", alpha=0.25)
     fig.tight_layout(); fig.savefig(outdir / "clean.png", dpi=150); plt.close(fig)
 
+def curves(round_dir, outdir, title):
+    import glob
+    hs = sorted(glob.glob(str(round_dir / "results" / "cells" / "*" / "*" / "*" / "training" / "history.csv")))
+    if not hs: return
+    fig, axes = plt.subplots(1, 3, figsize=(12, 3.6), sharey=True)
+    for ax, s in zip(axes, ["UAV", "AP", "GCS"]):
+        for h in hs:
+            p = Path(h).parts
+            if p[-5] != s: continue
+            d = pd.read_csv(h); kind = p[-4].replace("difs-", "").replace("-fpc", "").upper().replace("FULL-INPUT", "all inputs")
+            ax.plot(d.epoch, 100 * d.validation_accuracy, marker="o", ms=3, lw=1.2, label=f"{kind} · {p[-3].upper()}")
+        ax.set_title(s); ax.set_xlabel("Epoch"); ax.grid(alpha=0.25)
+    axes[0].set_ylabel("Clean validation accuracy (%)"); axes[-1].legend(fontsize=7, frameon=False, loc="lower right")
+    fig.suptitle(f"Adversarial retraining curves · {title}"); fig.tight_layout(); fig.savefig(outdir / "retraining-curves.png", dpi=150); plt.close(fig)
+
 if __name__ == "__main__":
     p = argparse.ArgumentParser(); p.add_argument("round_dir", type=Path); p.add_argument("--overrides", type=Path); p.add_argument("--title", default="")
     a = p.parse_args(); df = build(a.round_dir, a.overrides)
     df.to_csv(a.round_dir / "results" / "table-12-17.csv", index=False)
     (a.round_dir / "TABLES.md").write_text(markdown(df) + "\n")
-    figures(df, a.round_dir / "figures", a.title)
+    figures(df, a.round_dir / "figures", a.title); curves(a.round_dir, a.round_dir / "figures", a.title)
     m = df.primary_robust_pct.notna().sum(); print(f"{m}/36 cells with a primary score")
     print(df.groupby(["method", "state"]).delta_primary_pp.agg(["count", "min", "max", "mean"]).round(2))

@@ -63,6 +63,15 @@ All 36 cells were measured on 19 December 2026, 32 of them on a Colab T4 and 4 (
 
 <p align="center"><img src="figures/agreement.png" width="560" alt="Every cell against the paper"></p>
 
+<details>
+<summary><b>Retraining curves</b> · clean validation accuracy per epoch for every hardened model</summary>
+
+![Retraining curves](figures/retraining-curves.png)
+
+GCS full-input hardening is unstable at ε = 0.1: validation accuracy swings between 40% and 80% from epoch to epoch. UAV and AP stay near 96%.
+
+</details>
+
 ## What the numbers say
 
 | Group | Cells | Δ against the paper (points) | Reading |
