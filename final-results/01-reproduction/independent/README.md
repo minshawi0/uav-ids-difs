@@ -85,15 +85,15 @@ We combined the existing Integrated Gradients (IG) scores and the new global LIM
 | Table | Published evidence | Independent finding |
 |---|---|---|
 | 12 · UAV | Four all-input conditions | 0/4 paired results |
-| 13 · AP | Four all-input conditions | 0/4 paired results |
+| 13 · AP | Four all-input conditions | 4/4 independent measured results; initial pilot label policy unverified |
 | 14 · GCS | Four all-input conditions | 0/4 paired results |
 | 15 · UAV | Eight conditions comparing both methods and model states | 0/8 paired results |
 | 16 · AP | Eight conditions with a substantial clean-score regression in one row pair | 0/8 paired results |
 | 17 · GCS | Eight conditions with varying clean results | 0/8 paired results |
 | 18 | Seven selected configurations graded on three criteria | No locally supported grades. No inferred checkmarks. |
-| 19 | Robust accuracy, success rate, efficiency, clean trade-off and interpretability | Ten ranked positions demonstrated. No paired robustness, timing, memory or post-hardening clean evidence. Rank length alone cannot establish interpretability. |
+| 19 | Robust accuracy, success rate, efficiency, clean trade-off and interpretability | Ten ranked positions demonstrated. AP full-input paired robustness and post-hardening clean evidence available; no matched timing/memory comparison. Rank length alone cannot establish interpretability. |
 
-Across Tables 12–17 the reported conditional robust percentage and success percentage sum to 100 in each row. Comparing initial and retrained rows, the reported robust percentage increased in 17 of 18 pairs. The AP IG/FGSM pair in Table 16 lost 5.61 robust points and 24.58 clean points. The broad trend has an exception. These are calculations on published numbers only. The original claim of improved robustness remains untested here.
+Across Tables 12–17 the reported conditional robust percentage and success percentage sum to 100 in each row. Comparing initial and retrained rows, the reported robust percentage increased in 17 of 18 pairs. The AP IG/FGSM pair in Table 16 lost 5.61 robust points and 24.58 clean points. The broad trend has an exception. These are calculations on published numbers only. The four AP independent full-input results do not reproduce the published robustness improvement; protocol equivalence remains unresolved. See [comparison.csv](robustness/comparison.csv) and [current handoff](../../../docs/HANDOFF.md). UAV/GCS verified private cohorts are prepared but their robustness outcomes remain unmeasured. 32 conditions remain.
 
 A valid independent comparison needs linked clean and evaluated outcomes for the same observations, identifiers for the initial and hardened models, and an independently verified protocol. Count newly incorrect cases only among initially correct cases for the paper's conditional metric. Aggregate clean confusion matrices cannot supply that paired numerator. No missing-data or feature-importance result is a substitute.
 
@@ -101,4 +101,4 @@ A valid independent comparison needs linked clean and evaluated outcomes for the
 
 [Run the combined notebook in Colab](https://colab.research.google.com/github/minshawi0/uav-ids-difs/blob/main/final-results/01-reproduction/independent/Paired-DIFS.ipynb) only to regenerate the calculations. It downloads pinned preprocessing notebooks and weights, verifies hashes, recalculates the affected UAV scores, then exports the three pairs and metrics together. Local checks used saved inputs and CPU. Remote Colab execution has not been verified. The [original reports](EVIDENCE.md) contain training and validation plots. Epoch-level precision, recall and F1 were not recorded completely enough to reconstruct the paper's Figure 8. We have not invented those curves.
 
-**Conclusion.** The data support a partial independent reproduction of clean classification and an exploratory paired DIFS comparison. They do not support a claim of independently reproduced adversarial robustness.
+**Conclusion.** The data support a partial independent reproduction of clean classification and an exploratory paired DIFS comparison. AP full-input independent results show much lower conditional robustness than reported and do not support a claim of independently reproduced adversarial robustness.
