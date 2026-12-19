@@ -43,19 +43,10 @@ Paths below are relative to the repository root.
 
 ## Linux setup and exact stopping point
 
-User-reported machine has 16 GB RAM and is accessed on the local network as `qlex@192.168.1.13`. The user will execute commands manually; Codex installation was abandoned. GPU, Python version and dependencies have not been confirmed.
+User-reported machine has 16 GB RAM and is accessed on the local network as `qlex@192.168.1.13`. The user executes commands manually; Codex installation was abandoned.
 
-**Last completed step (user confirmed):** transferred `Clean-outcomes.zip` using SCP and unzipped it on Linux. The uploaded ZIP from Colab was independently verified before transfer; all six files matched the reference and all three CSV digests matched. No remote Linux filesystem or execution was independently inspected.
+**Completed (user reported):** transferred and unzipped `Clean-outcomes.zip` on Linux, downloaded the repository, checked Python (3.14.4), and confirmed there is no NVIDIA GPU. The uploaded ZIP was independently verified before transfer; all six files matched the reference and all three CSV digests matched. No remote filesystem or execution was independently inspected. CPU scoring is feasible; dependencies have not been checked.
 
-**Next step (already sent, awaiting output):** on the Linux terminal, clone the repository (or update an existing checkout) and check the environment.
-
-```bash
-git clone https://github.com/minshawi0/uav-ids-difs.git
-cd uav-ids-difs
-python3 --version
-nvidia-smi
-```
-
-Ask for the output. If no NVIDIA GPU is available, CPU scoring remains possible. The independent robustness blocker is missing authorized offline paired evaluation results and corresponding hardened checkpoints. Use the existing scorer to analyze externally obtained outcomes when available. Do not treat clean records or supplementary missing-data results as adversarial measurements. No attack-generation instructions are needed for the scoring workflow.
+**Next step:** establish whether authorized offline paired evaluation records (matching the clean sample IDs and frozen checkpoints) and hardened checkpoints are available. If available, obtain their file paths and provenance, then use the existing CPU scorer. If unavailable, record the blocker; do not treat clean records or supplementary missing-data results as adversarial measurements. No attack-generation instructions are needed for the scoring workflow.
 
 After robustness is resolved, finish the presentation and remaining paper comparisons, retaining documented limitations. Do not start Parts B or C without explicit authorization.
