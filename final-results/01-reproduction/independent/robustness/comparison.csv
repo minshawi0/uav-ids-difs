@@ -3,10 +3,10 @@ table,scenario,family,method,state,published_clean_pct,published_robust_pct,publ
 12,UAV,FGSM,all,Initial,96.34,95.5,4.5,unmeasured,,,,,,
 12,UAV,BIM,all,Retrained,95.24,99.93,0.07,unmeasured,,,,,,
 12,UAV,FGSM,all,Retrained,95.82,99.71,0.29,unmeasured,,,,,,
-13,AP,FGSM,all,Initial,95.23,95.64,4.36,unmeasured,,,,,,
-13,AP,BIM,all,Initial,96.17,94.51,5.49,unmeasured,,,,,,
+13,AP,FGSM,all,Initial,95.23,95.64,4.36,reported scored pilot; prior label policy unverified,95.99280780685635,0.762807807,63.60890839927716,-32.031091601,36.39109160072284,32.031091601
+13,AP,BIM,all,Initial,96.17,94.51,5.49,reported scored pilot; prior label policy unverified,95.99280780685635,-0.177192193,55.642014,-38.867986000,44.357986,38.867986000
 13,AP,BIM,all,Retrained,95.44,99.91,0.09,unmeasured,,,,,,
-13,AP,FGSM,all,Retrained,93.97,99.63,0.37,unmeasured,,,,,,
+13,AP,FGSM,all,Retrained,93.97,99.63,0.37,aggregate metrics validated; independent FGSM hardening,96.09815601039224,2.128156010,45.497931125434796,-54.132068875,54.502068874565204,54.132068875
 14,GCS,FGSM,all,Initial,69.54,94.88,5.12,unmeasured,,,,,,
 14,GCS,BIM,all,Initial,78.93,86.32,13.68,unmeasured,,,,,,
 14,GCS,BIM,all,Retrained,93.65,99.97,0.03,unmeasured,,,,,,
