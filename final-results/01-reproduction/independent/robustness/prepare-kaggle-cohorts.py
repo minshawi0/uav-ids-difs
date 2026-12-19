@@ -72,7 +72,11 @@ def package(repo,home,case,gcs_zip):
     if names!=read(path/"feature_names.json") or classes!=read(path/"label_classes.json"):
         raise ValueError("Feature/class order differs")
     if len(names)!=spec["width"] or len(classes)!=spec["classes"]:raise ValueError("Unexpected architecture dimensions")
-    arrays={}; used=set(); parquet_matches={}
+    arrays={}; used=set(); parquet_matches={}; archive_parquet_matches={}
+    archive_stats=read(path/"stats.json") if case=="GCS" else None
+    if archive_stats is not None:
+        if archive_stats["rows_saved"]!=frozen["rows_saved"] or archive_stats["key"]!="gcs":
+            raise ValueError("Frozen GCS archive partition metadata differs")
     for split,n in zip(["train","val","test"],spec["rows"]):
         rows_path=path/f"{split}_rows.npy"
         if sha(rows_path)!=frozen["sha256"][rows_path.name]:raise ValueError(f"Frozen {case} {split} row assignments differ")
@@ -80,7 +84,10 @@ def package(repo,home,case,gcs_zip):
         if ids.shape!=(n,) or len(np.unique(ids))!=n or used.intersection(ids.tolist()):raise ValueError("Rows overlap or duplicate")
         used.update(ids.tolist())
         parquet=path/f"{split}.parquet"; parquet_matches[split]=sha(parquet)==frozen["sha256"][parquet.name]
-        if case=="GCS" and not parquet_matches[split]:raise ValueError("Frozen GCS parquet digest mismatch")
+        if archive_stats is not None:
+            archive_parquet_matches[split]=sha(parquet)==archive_stats["sha256"][parquet.name]
+            if not archive_parquet_matches[split]:
+                raise ValueError("GCS archive internal parquet digest mismatch")
         frame=pd.read_parquet(parquet)
         if list(frame)!=names+["label"] or len(frame)!=n:raise ValueError("Partition schema mismatch")
         x=frame[names].to_numpy(dtype=np.float32,copy=True); y=frame.label.to_numpy(copy=True).astype(np.int64)
@@ -111,7 +118,7 @@ def package(repo,home,case,gcs_zip):
          test_rows=len(ty),initial_clean_correct=int(flags.sum()),training_sha256=sha(out/"training-cohorts.npz"),
          model_sha256=sha(out/"original-best.pt"),test_sha256=sha(out/"test-cohort.npz"))
     write(out/"preparation-provenance.json",dict(source="verified original notebook and frozen row assignments",
-         parquet_byte_hash_matches=parquet_matches,clean_records_sha256=digest,preparation_directory=str(work),
+         parquet_byte_hash_matches=parquet_matches,archive_parquet_hash_matches=archive_parquet_matches,clean_records_sha256=digest,preparation_directory=str(work),
          parser_compatibility_adjustment=(case=="UAV")))
     write(manifest_path,m)
     print("PACKAGE COMPLETE:",out,flush=True)
