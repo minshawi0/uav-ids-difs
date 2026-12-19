@@ -2,6 +2,12 @@
 
 [Why GCS accuracy fell · Paper comparison and saved-model checks](investigation.md)
 
+## GCS Round 3 · [Open in Colab](https://colab.research.google.com/github/minshawi0/uav-ids-difs/blob/main/part1/GCS-Round-3.ipynb)
+
+One run on the verified Round 2 partitions saves three checkpoints. A minimizes weighted validation loss (the baseline), B minimizes ordinary validation loss and C maximizes validation accuracy. The earliest epoch wins ties. Some rules may choose the same epoch. The training objective, scheduler and early stopping still use weighted loss.
+
+Section 4 freezes the three choices before testing. Compare macro F1, accuracy and recall for DoS and De-authentication on validation data. Treat the reused test set as exploratory. Section 5 downloads one ZIP containing all three models and reports. Training is pending.
+
 ## GCS Round 2 · [Open in Colab](https://colab.research.google.com/github/minshawi0/uav-ids-difs/blob/main/part1/GCS-Round-2.ipynb)
 
 Keep the 261,743 Round 1 training rows and Table 8 settings. Move 18,727 validation records to testing while keeping identical inputs together. This leaves 37,369 validation rows and 74,779 test rows (20% rounded up). All ten test class sizes match Table 11 by design. The original paper's exact records remain unknown. The comparison is exploratory because some test rows helped select the Round 1 checkpoint.
