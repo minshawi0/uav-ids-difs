@@ -1,0 +1,33 @@
+{
+  "checkpoint": "eb9c2017e96da74a6bc0706215fbe156d2ead994557daa5191635bef8a442ee9",
+  "validation_accuracy": 0.9633151362392938,
+  "validation_loss": 0.08005797863006592,
+  "seed": 42,
+  "n_steps": 256,
+  "sampled": 769,
+  "eligible": 25,
+  "max_abs_delta": 0.2451934814453125,
+  "median_abs_delta": 0.03804779052734375,
+  "versions": {
+    "torch": "2.14.1+cpu",
+    "numpy": "2.4.6",
+    "pandas": "2.2.3",
+    "captum": "0.9.0",
+    "lime": "0.2.0.1",
+    "scikit-learn": "1.6.1"
+  },
+  "alpha": 0.5,
+  "split": "validation",
+  "rows": 769,
+  "positive_drops": 3,
+  "joint_count": 3,
+  "baseline_macro_f1": 0.9648397912766333,
+  "source_sha256": "c14b9033df7a63e61652d39b31f79333e97b690e9a2f6fe88f10d1c38940c1ae",
+  "row_hashes": {
+    "label_classes.json": "19c867be37d7fc5482b5a29aa045b01bb1d46eaa03d65b4c108f5eb30e34cdbb",
+    "train_rows.npy": "71a66d362614c4af79760f0844e6c16a3ca86c2d7df57bbda833aee10cc4c779",
+    "feature_names.json": "edc5e993b78df5486617115d84479cd556690c42c317f5c5bde3d8c1ee030577",
+    "test_rows.npy": "2cb03de8fb0b84bbf92aeb67a3ca43a47471f168e7dba9f353cff36b0d281e22",
+    "val_rows.npy": "14d8f4e815bfbabe59cc577be98c67739a8c4a7b246d1a33d69385ff6a63d928"
+  }
+}

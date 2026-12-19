@@ -1,5 +1,7 @@
 # UAV · Combined DIFS notebook
 
+[Verified Colab results](colab/README.md) · All 25 ranks matched the reference run.
+
 [Open both phases in Google Colab](https://colab.research.google.com/github/minshawi0/uav-ids-difs/blob/main/final-results/01-reproduction/04-difs/02-uav/UAV-DIFS.ipynb) · [Selected UAV Round 2 model](../../02-uav/round-2/README.md) · [AP comparison](../01-access-point/README.md)
 
 Use a standard CPU runtime. The notebook downloads the original UAV archive and saved CNN weights. It checks the source digest, all three row-index files, feature order, class mapping and Round 2 validation metrics. No manual uploads or CNN training are required.
