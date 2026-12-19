@@ -2,6 +2,12 @@
 
 Updated 2026-12-19. Repository [minshawi0/uav-ids-difs](https://github.com/minshawi0/uav-ids-difs), branch `main`. Source [Drones 2026, 10, 503](https://www.mdpi.com/2504-446X/10/7/503).
 
+## Latest milestone — AP BIM queue completed (supersedes preceding stopping point)
+
+The corrected Kaggle full-input runner completed AP BIM-specific defensive training in 9 epochs, selected epoch 4 by minimum weighted validation loss, and evaluated 126,248 held-out rows. Clean correct 121,290 (96.072809%), newly incorrect 68,720, conditional robust 43.342403%, ASR 56.657597%, unconditional evaluated accuracy 41.640264%. Evaluation wall time 46.14 s (not a matched speed benchmark). Archive CRC, model hash, original clean digest, all ordered IDs, paired CSV hash and scorer arithmetic verified. See [BIM evidence](../final-results/01-reproduction/independent/robustness/ap-bim-gpu-evidence.json). All four AP full-input conditions are now measured under independent assumptions; earlier label-policy equivalence remains unverified. Two family-specific hardening runs yielded lower conditional robustness than reported initial pilots; preserve negative result. 32 family-matched conditions remain: 8 UAV/GCS full-input and 24 DIFS-specific. Do not count the supplementary FGSM-trained/BIM evaluated run as a separate paper cell.
+
+Next: locate or rebuild selected UAV Round 2 and GCS Round 4 frozen partitions, validate original row assignments, class supports and frozen model baselines, prepare private Kaggle bundles and run both families. DIFS protocol remains to be agreed.
+
 ## Latest milestone — Kaggle GPU results (supersedes earlier stopping point)
 
 AP FGSM GPU hardening completed 16 epochs (early stopping; epoch 11 selected on minimum weighted clean validation loss). Original and hardened clean held-out counts are 121,189 and 121,322 of 126,248, respectively. Both downloaded archives passed CRC; their checkpoint hash, ordered original clean CSV digest, paired coverage, flags and repository scorer agree. FGSM-trained model: FGSM conditional robustness 45.497931%, ASR 54.502069%; BIM cross-family conditional robustness 41.803630%, ASR 58.196370%. The prior initial CPU label policy is unverified. Do not mark the cross-family BIM evaluation as a BIM-trained condition; 3/36 family-matched independent results, one supplementary cross-family result. No claim of real-world functional validity. Evidence and exact executed GPU script saved in the robustness folder after authorization; binary checkpoints are retained in the user’s private archive.
