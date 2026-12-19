@@ -1,0 +1,12 @@
+{
+  "scenario": "AP",
+  "width": 50,
+  "classes": 11,
+  "train_rows": 441867,
+  "val_rows": 63124,
+  "test_rows": 126248,
+  "initial_clean_correct": 121189,
+  "training_sha256": "2f66bee2f4ad6c52241d9e3a87b8de6f804cdc7909127b7ef9340181d1059e8b",
+  "model_sha256": "7c1d4744e366c2020522d56178c0b0548c98d972835e13cba6b657b38e593a2b",
+  "test_sha256": "c8bf0c775fa603269f4575cf435883f21a78d4c2bed6446fb3eaefd1ac44ff24"
+}
