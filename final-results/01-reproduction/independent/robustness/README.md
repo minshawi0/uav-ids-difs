@@ -2,7 +2,7 @@
 
 [Open scoring notebook in Colab](https://colab.research.google.com/github/minshawi0/uav-ids-difs/blob/main/final-results/01-reproduction/independent/robustness/Robustness-Scores.ipynb) · [Independent report](../README.md) · [Source article](https://www.mdpi.com/2504-446X/10/7/503)
 
-**Status.** Reference comparisons computed. Clean counts verified. Independent robustness outcomes are absent for all 36 conditions. A successful scoring run with zero supplied conditions does not complete a robustness experiment.
+**Status (2026-12-19).** AP four full-input conditions measured under independent assumptions; 32 of 36 remain unmeasured (8 UAV/GCS full-input, 24 DIFS). The AP initial pilot label policy remains unverified and hardened archive scores have been validated. See [comparison.csv](comparison.csv) and [current handoff](../../../../docs/HANDOFF.md). UAV/GCS bundles prepared and verified, but no robustness outcomes measured. A successful scoring run with zero supplied conditions does not complete an experiment.
 
 ## What the published numbers support
 
@@ -11,7 +11,7 @@
 - Tables 12–14 and 15–17 together show an increase in conditional robust accuracy after retraining in 17 of 18 comparisons. The exception is AP, FGSM, IG + FPC, with a decrease of 5.61 points and a clean accuracy decrease of 24.58 points.
 - Comparing the two DIFS variants with their corresponding all-input reference, initial models scored higher in 11 of 12 comparisons. For retrained models, four were higher, three tied at printed precision and five were lower. The six all-input references are each used twice. These are descriptive counts, with no claim of independent trials or statistical significance.
 - Table 18 selects seven configurations. The reported grades lack sufficiently defined thresholds for assigning our own checkmarks. Keep each clean score, conditional rate and success rate visible.
-- Table 19 discusses five outcomes. Neither conditional robustness nor success-rate changes are locally measured. No matched resource measurements support a speed claim. Clean trade-offs require the corresponding hardened models. Ten ranked features verify the list size only. They cannot establish improved interpretability by themselves.
+- Table 19 discusses five outcomes. Conditional robustness and success-rate values are available for AP full-input only. No matched resource measurements support a speed claim. Remaining clean trade-offs require the corresponding hardened models. Ten ranked features verify the list size only. They cannot establish improved interpretability by themselves.
 
 ## What we measured
 
@@ -23,7 +23,16 @@
 | UAV | R2 | 163,213 | 169,513 |
 | GCS | R4 42a | 67,550 | 74,779 |
 
-A clean matrix cannot show which initially correct observations later changed. No paired records or hardened checkpoints were identified in the project evidence. Prior random missing-data and attribution results are excluded.
+A clean matrix cannot show which initially correct observations later changed. AP paired outcomes and hardened checkpoints were subsequently obtained; see the comparison and GPU evidence. Prior random missing-data and attribution results are excluded.
+
+### AP independent full-input results
+
+| Family | Initial conditional robust % | Retrained conditional robust % | Published initial / retrained % |
+|---|---:|---:|---:|
+| FGSM | 63.6089 | 45.4979 | 95.64 / 99.63 |
+| BIM | 55.6420 | 43.3424 | 94.51 / 99.91 |
+
+AP clean accuracy remained approximately 96%. The hardened results do not confirm the published robustness improvement. Earlier initial CPU label policy is unverified; protocol and input-scale equivalence are unresolved. Audit these before expanding the experiment queue, preserve the negative findings, and do not tune to match paper numbers. The FGSM-trained/BIM result is supplementary only. See [BIM evidence](ap-bim-gpu-evidence.json) and [comparison](comparison.csv).
 
 ## Scoring authorized evaluation records
 
@@ -42,7 +51,7 @@ The [scorer](score.py) and [tests](test_score.py) were checked on CPU. To repeat
 
 [Clean flags](AP-clean.json) · [Rebuild and export CSV in Colab](https://colab.research.google.com/github/minshawi0/uav-ids-difs/blob/main/final-results/01-reproduction/independent/robustness/AP-clean.ipynb) · [Ordered row IDs](../../01-access-point/round-2/test_rows.npy)
 
-CPU inference with frozen weights reproduced all 121 confusion matrix entries, 121,189 correct and 5,059 incorrect across 126,248 test examples. These are regenerated flags. Aggregate agreement cannot verify historical per-row predictions. For a paired evaluation, use this same model and cohort and check the clean flags before combining records. No independent adversarial outcomes are available yet.
+CPU inference with frozen weights reproduced all 121 confusion matrix entries, 121,189 correct and 5,059 incorrect across 126,248 test examples. These are regenerated flags. Aggregate agreement cannot verify historical per-row predictions. For a paired evaluation, use this same model and cohort and check the clean flags before combining records. The subsequent AP experiments are recorded in comparison.csv.
 
 The JSON stores zero-based positions within the ordered test array. Each listed position has clean_correct = 0 and all others have 1. The corresponding value in test_rows.npy gives sample_id. The CSV digest covers the header sample_id,clean_correct and integer rows with LF endings. The reconstruction was verified against the exported digest. The notebook exports clean.csv and manifest.json without training or altering test inputs.
 
