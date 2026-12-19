@@ -1,5 +1,7 @@
 # Part 1 · Clean CNN baseline
 
+[UAV DIFS · Run both phases in Colab](https://colab.research.google.com/github/minshawi0/uav-ids-difs/blob/main/final-results/01-reproduction/04-difs/02-uav/UAV-DIFS.ipynb)
+
 ## GCS Round 4 · [Open in Colab](https://colab.research.google.com/github/minshawi0/uav-ids-difs/blob/main/part1/GCS-Round-4.ipynb)
 
 Five fresh trials reuse the Round 2 partitions and Round 3 A settings. Trials 42a and 42b check same-seed repeatability in one runtime. Seeds 43, 44 and 45 provide a separate mean, sample standard deviation and range. The split seed stays 42. Report all runs, including DoS and De-authentication recall. Treat results as exploratory because the test set was reused.

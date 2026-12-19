@@ -1,5 +1,7 @@
 # UAV · UAV1
 
+[UAV DIFS · Both phases](../04-difs/02-uav/README.md)
+
 **Selected result — Round 2.** The 20% test split came closest to Table 9 in both size and scores. Accuracy reached 96.28% and macro F1 reached 85.97%. Both match at the paper’s whole-percent precision. There were 31 extra test rows. Repeatability across training seeds remains untested.
 
 [Three-page report](UAV-Final-Report.pdf) · [Both runs](all-runs.csv) · [Selected implementation and evidence](round-2/README.md)
