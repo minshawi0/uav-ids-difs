@@ -36,7 +36,7 @@ The source inputs remain unchanged. A new run checks the file hashes and split o
 - [x] [Experiment 1 · AP Table 8 with identifiers retained](runs/ap-keep-ids-table8-35be786e/README.md) — 96.85% accuracy and 0.9699 macro F1. Verified on 94,686 test rows.
 - [x] [Round 1 summary for presentation](runs/ap-keep-ids-table8-35be786e/AP-Round-1.pdf)
 - [x] AP Round 2 · Prepare and verify the 20% test split and refit preprocessing.
-- [ ] AP Round 2 · Run the Table 8 schedule in Colab and record the results.
+- [x] [AP Round 2 · Colab results](runs/ap-round2-table8-80dc3476/README.md) — 95.99% accuracy and 94.63% macro F1. [One-page comparison](runs/ap-round2-table8-80dc3476/AP-Round-2.pdf)
 - [ ] Later · Save the UAV Table 8 run with identifiers retained.
 - [ ] Save the matching audited runs and compare per-class support and macro F1.
 - [ ] Resolve the discrepancies in settings, splits, shifted fields and GCS source.
