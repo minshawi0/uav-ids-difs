@@ -1,5 +1,7 @@
 # Ground Control Station · UAV3
 
+[Why GCS accuracy fell · Paper comparison and saved-model checks](investigation.md)
+
 ## GCS Round 2 · [Open in Colab](https://colab.research.google.com/github/minshawi0/uav-ids-difs/blob/main/part1/GCS-Round-2.ipynb)
 
 Keep the 261,743 Round 1 training rows and Table 8 settings. Move 18,727 validation records to testing while keeping identical inputs together. This leaves 37,369 validation rows and 74,779 test rows (20% rounded up). All ten test class sizes match Table 11 by design. The original paper's exact records remain unknown. The comparison is exploratory because some test rows helped select the Round 1 checkpoint.

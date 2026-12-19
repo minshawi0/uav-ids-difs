@@ -1,0 +1,16 @@
+train DoS rows with identical De-authentication inputs: 761
+train DoS rows matching De-authentication on 83 fields: 137603
+val DoS rows with identical De-authentication inputs: 113
+val DoS rows matching De-authentication on 83 fields: 16020
+test DoS rows with identical De-authentication inputs: 208
+test DoS rows matching De-authentication on 83 fields: 36563
+relative weight 156.41189575195312
+round 1 common validation rows 37369 accuracy 0.79119 weighted loss 0.39356 ordinary loss 0.37966
+DoS 20663 correct 15045 called De-authentication 5610
+De-authentication 132 correct 92 called DoS 40
+min loss epoch 8 max accuracy epoch 13
+round 2 common validation rows 37369 accuracy 0.68752 weighted loss 0.31442 ordinary loss 0.50132
+DoS 20663 correct 11152 called De-authentication 9503
+De-authentication 132 correct 115 called DoS 17
+test DoS errors called De-authentication 19188 matching a test De-authentication example on 83 fields 18394
+min loss epoch 19 max accuracy epoch 17
