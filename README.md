@@ -1,106 +1,61 @@
-# UAV-IDS graduation project: DIFS reproduction
+# UAV-NIDD preprocessing and DIFS checks
 
-Goal: reproduce **"Dual-Impact Feature Selection for Adversarially Robust, Functionality-Preserving UAV Intrusion Detection"**
-(Alsaraireh, Al-Fayoumi, Alnabhan; *Drones* 2026, 10, 503) on the **UAV-NIDD** dataset
-([repo](https://github.com/CyberSaR-KAUST/UAV-Intrusion-Detection-Dataset), [paper](https://doi.org/10.1109/TNSE.2025.3553442)).
+This branch audits the [UAV-NIDD CSV exports](https://github.com/CyberSaR-KAUST/UAV-Intrusion-Detection-Dataset) and checks the UAV and Access Point pipeline against [Alsaraireh et al., Drones 10, 503](https://doi.org/10.3390/drones10070503). The source repository contained preprocessing only. The CNN, DIFS and audit tools here are new implementations.
 
-**Status: step 1 of 5 is done (preprocessing). The CNN has NOT been started.**
+[Column audit](reports/column_audit.txt) · [Counts, splits, one-epoch metrics and top tens](reports/preprocessing_report.md)
 
-| # | Step | Status |
-|---|------|--------|
-| 1 | Preprocessing (paper Sec. 4.2.1) | **done, this repo** |
-| 2 | Baseline 1D-CNN, one model per scenario | not started (waiting for go-ahead) |
-| 3 | DIFS: MPI (Integrated Gradients + LIME) and FPC (K-means), top-10 features | not started |
-| 4 | Constrained FGSM / BIM attacks on those features | not started |
-| 5 | Adversarial retraining and evaluation (ASR, robust accuracy) | not started |
-
-## What preprocessing means here
-
-A model can only learn from clean numbers. The raw CSVs contain missing cells, text, and columns on very different scales.
-The paper uses three steps, then a split. We did the same:
-
-1. **Cleaning**: fill missing numeric cells with the column **median**, missing text cells with the most common value (**mode**).
-2. **Categorical encoding**: turn text columns into numbers with **label encoding** (each distinct text value gets an integer).
-3. **Scaling**: **StandardScaler** (subtract the mean, divide by the standard deviation, per column).
-4. **Split**: **stratified 70 / 15 / 15** into train / validation / test, so every attack class has the same share in each part.
-
-Everything is done separately for the three scenarios (UAV, Access Point, GCS), because they have different features, so there are three models later.
-
-## Where we did NOT follow the paper literally (and why)
-
-| Change | Why |
-|---|---|
-| Rows with an empty label are dropped (24,732 rows, UAV file only) | The tail of the UAV CSV is corrupted: no label and about one filled cell per row. Nothing to learn from. |
-| Exact duplicate rows are dropped before splitting | The paper never lists this, but its Table 6 counts for the Access Point file match **exactly** only after removing duplicates (e.g. Reconnaissance 20, DDoS 31,591). It also stops identical rows from landing in both train and test. |
-| Label names unified (`Reco`, `Reconnassiance`, `Ewil Twin`, `Reply`/`replay`, `Bruteforce`...) | The three CSVs spell the same class differently. |
-| A text column is read **as numeric** if at least 90 % of its values parse as numbers (hex like `0x0000` included); otherwise it is label-encoded | The CSV cells are shifted and garbled (see below). Label-encoding a mostly numeric column such as `frame.number` would destroy its meaning. |
-| Imputer, encoder and scaler are **fitted on train only**, then applied to val and test | Standard practice; avoids test data influencing the scaling. The effect is tiny but it is the correct way. |
-| +/- infinity is turned into NaN before imputing | Safety; none were found in the end. |
-| Label-encoded columns are also standardized | The paper standardizes "all numerical features" after encoding; the CNN gets one uniform vector. |
-
-Seed is 42 everywhere.
-
-## Things we found in the data (important for later steps)
-
-- **The GCS file in the public repo is not the paper's GCS data.** The paper says 85 features and 206,681 DoS rows;
-  the public file has 44 features, 149,434 rows, and after removing duplicates only **36,806** rows (75 % were duplicates).
-  The "updated" GCS file on figshare is byte-identical. The 85-feature version may be inside the 1.8 GB `UAV-NIDD-UAG.zip` on
-  figshare (not downloaded). Ask the supervisor / check before trusting GCS results.
-  Also: `Scanning` and `Reconnaissance` have exactly the same number of rows (50,135) in that file.
-- **Columns are misaligned in the Wireshark exports.** In the UAV and AP files `ip.ttl` and `ip.proto` contain **IP addresses**
-  in roughly half the rows, `wlan.seq` contains **MAC addresses**, and several `http.*` / `dns` columns hold values from neighbouring columns.
-  `ip.ttl` is one of the paper's own example features, so this matters for DIFS.
-  These columns are label-encoded as the paper says, but the codes are not meaningful numbers.
-- **The UAV file contains raw binary bytes** (read with Latin-1 as fallback).
-- **Class counts vs the paper**: AP matches Table 6 exactly. UAV matches except DoS (6,424 here vs 3,213), DDoS (+9) and Normal (6,358 vs 7,923).
-- **Tiny classes**: UAV Reconnaissance has 6 rows (4 / 1 / 1 after the split); AP Reconnaissance 20; GCS Evil Twin 10. Per-class metrics for these will be noisy.
-- **Heavy-tailed features**: after StandardScaler a few values reach |z| in the hundreds or more. The paper's attack budget epsilon = 0.03 and its "[0,1] input" assumption do not fit StandardScaler; decide this before step 4.
-- **Same packets, different labels (label conflicts).** After parsing, some rows have identical features but different labels:
-  - Access Point: **13,271 DDoS rows are the same packets as 13,271 De-authentication rows** (26,542 rows, 4.2 % of the file). In the raw CSV they differ only in how
-    one field is written: `wlan.fc.moredata` is `0` in every De-auth row and `0x00` in the DDoS rows. Both are the number 0. A model cannot separate these
-    rows from features alone, so this caps DDoS/De-auth accuracy. (A pipeline that label-encodes that column as text would "separate" them through the
-    notation only, which is a data-collection artifact, not attack behaviour. Parsing hex as numbers removes that shortcut.) This may also explain the paper's low DDoS precision (0.57) on the AP data.
-  - GCS: **Scanning and Reconnaissance** share 853 identical feature vectors (plus 296 that also appear as Normal): the same flows labeled twice. 7.2 % of rows conflict.
-  - UAV: no conflicts.
-  We kept these rows (the paper does not remove them) and measured them so the later per-class results can be explained. Removing them is an option for an extra experiment.
-- **Random row-level split.** The paper's split is random per row, so rows from the same capture session sit in both train and test and scores come out optimistic.
-  We copy the paper first; a split by capture session is a possible extra experiment.
-
-## Results of preprocessing
-
-Full per-class table (CSV rows, after dedup, paper Table 6, train / val / test): **[reports/preprocessing_report.md](reports/preprocessing_report.md)**
-
-| Scenario | CSV rows | Used rows | Features | Train / Val / Test |
-|---|--:|--:|--:|---|
-| UAV | 885,384 | 849,061 | 44 | 594,342 / 127,359 / 127,360 |
-| Access Point | 631,356 | 631,239 | 50 | 441,867 / 94,686 / 94,686 |
-| GCS | 149,434 | 36,806 | 44 | 25,764 / 5,521 / 5,521 |
-
-(The paper counts 45 / 51 / 85 columns, which includes the label column; the UAV and AP CSVs have 44 and 50 feature columns plus the label.)
-
-## Repo layout
-
-```
-scripts/download_data.sh   downloads and unzips the 3 CSV archives into data/extracted/ (data is not stored in git)
-scripts/preprocess.py      the whole pipeline; writes processed/ and reports/
-processed/<uav|ap|gcs>/    train.parquet, val.parquet, test.parquet (features as float32 + `label` int),
-                           preprocessor.joblib (medians, modes, encoders, scaler: needed to apply the same
-                           transform to adversarial samples later), label_classes.json, feature_names.json, stats.json
-reports/preprocessing_report.md   per-class counts and split sizes (auto-generated)
-```
+**GCS is quarantined.** The downloaded GCS-Case 3 archive contains 44 input fields, lacks De-authentication and includes Replay. Scanning and Reco each have 50,135 rows and exactly the same 1,152 unique feature vectors. The 85-feature source remains unconfirmed. Figshare access returned HTTP 403 during this run. Obtain the exact file, its digest and a label dictionary from the supervisor or authors before enabling training. No GCS model was fitted.
 
 ## Reproduce
 
+Use Python 3.12 in a virtual environment with curl and unzip installed. Run from the project root.
+
 ```bash
-python3 -m venv .venv && .venv/bin/pip install -r requirements.txt
+python -m venv .venv
+source .venv/bin/activate
+python -m pip install -r requirements.txt
 bash scripts/download_data.sh
-.venv/bin/python scripts/preprocess.py          # about 1 minute
+bash scripts/reproduce.sh
 ```
 
-Reading a split: `pd.read_parquet("processed/uav/train.parquet")`; the `label` column is an integer index into `label_classes.json`.
-To turn new raw rows into model input, load `preprocessor.joblib` (a dict: column types, medians, modes, encoders, fitted `StandardScaler`).
+The wrapper tests the code, audits all three exports, builds and verifies UAV/AP, fits CNNs, ranks features and regenerates the report. The default one epoch per run tests the pipeline on all training rows. Use `EPOCHS=25 bash scripts/reproduce.sh` for a longer experiment with early stopping. Results here do not establish convergence or reproduce the paper's reported scores. Run in a fresh output directory when changing the configuration. Historical tracked outputs are preserved under `legacy-processed/` on the GitHub branch. The scripts only consume newly generated `processed/` data.
 
-## Next step
+For preprocessing alone, run the following after download.
 
-When told to continue: build the 1D-CNN from paper Sec. 4.2.2 (Conv 64/128/256, Dense 512/256, dropout 0.3, weighted cross-entropy, Adam 1e-3, early stopping)
-and train one per scenario. This machine has no GPU, so train on Kaggle (free GPU). Before that, settle the GCS-data question above.
+```bash
+python scripts/audit_columns.py uav ap
+python scripts/preprocess.py uav ap
+python scripts/check_splits.py uav ap
+python scripts/report.py
+```
+
+## Audit decisions
+
+- All 860,652 labelled UAV and 631,356 AP records have the expected 45 and 51 fields including the label. The UAV reader drops 24,732 unlabelled rows. Bad CSV lines raise errors. The audit checks row widths with a second CSV reader.
+- Both IP protocol and TTL fields contain addresses. Only 45.54–54.82% parse as numbers. MAC addresses appear in WLAN sequence positions, and ARP descriptions appear in hardware type. A global shift would corrupt other records. The default excludes these positions, addresses, frame counters and suspected clock fields. Even the nominal epoch column contains small deltas. Numeric parseability alone cannot establish the semantics of the remaining fields. Treat the 25 UAV and 27 AP inputs as export positions until verified against original captures.
+- The audit records parse fractions, junk, missing values and columns within five points of 90%. More than 1% missing after parsing flags a candidate indicator. No indicator is added because it may encode export artifacts. The schema audit uses labelled rows without consulting class membership. Only training rows fit medians, categories, modes and StandardScaler.
+- Decimal strings, hex and explicit byte/dBm suffixes are parsed conservatively. Hex 0x00 and decimal zero are identical. For an identifier-retaining comparison use `--keep-ids`. This keeps original fields and uses 90% numeric parsing with categorical fallback. Output goes to `processed/<scenario>/keep-ids/`. DIFS refuses these runs. The AP comparison recovers 26,542 cross-label rows. Removing columns changes which packets collapse together, so counts are specific to each feature set.
+- Hash the parsed features and canonical label before splitting. Keep one row per pair, including different labels for the same features. The random split shuffles within class at seed 42. The blocks split preserves original order within each class. Both initially allocate approximately 70/15/15. Contiguous ranges are a proxy for capture separation. Sessions may overlap.
+- After train-only imputation and standardization, float32 collisions can still cross splits. Earlier splits take priority over later ones. This removes 28,329 UAV rows in the random split and 21,796 in blocks. The report shows the resulting support. This filter changes the test population. No class is dropped. The different-label train match rate describes ambiguity across splits. The test-only accuracy ceiling sums the largest label count at each distinct test vector and divides by test size.
+- UAV DoS has 3,211 pairs and two singletons by frame number. Only frame.time_relative and radiotap.channel.flags.cck vary inside pairs. Removing clocks yields 3,213, matching Table 6. Normal falls from 17,949 to 6,358 with all fields and 6,350 with default parsing. Removing more fields cannot reach 7,923. The paper's source version or filtering rule remains unknown. No rows were added to force a match.
+
+## Outputs and checks
+
+Each split directory contains Parquet inputs with integer labels, source row indices, ordered feature and class names, fitted state and stats.json. Statistics include per-stage counts, raw label spellings, version information, maximum absolute z-scores, SHA-256 of the source and each preprocessing artifact except the manifest itself. Model metrics bind the manifest and checkpoint hashes. Verify the raw file, every artifact, train replay, label support, block ordering and pairwise split disjointness with check_splits.py.
+
+```python
+from scripts.preproc_lib import Preprocessor
+p = Preprocessor.load("processed/uav/preprocessor.joblib")
+z = p.transform(raw_df)
+values = p.inverse_numeric(z)
+```
+
+Only load trusted joblib files. Inversion returns imputed numeric values within float32 precision. It cannot recover missing text or excluded fields. A per-feature budget of 0.03 in standardized space means 0.03 times that feature's fitted training standard deviation in raw units. No generic [0,1] clipping or physical interpretation of shifted fields is assumed.
+
+## Evaluation scope
+
+The three convolution blocks use 64/128/256 filters, kernel 3 with padding, ReLU, batch normalization and max pooling. Dense layers use 512/256 units and dropout 0.3. Training uses inverse-frequency cross-entropy, Adam at 0.001, batches of 512, a validation-loss scheduler and patience 10. A second evaluation of each checkpoint excludes test vectors with conflicting labels anywhere in the saved partitions. The training pool still includes conflicts. Metrics JSON includes every class's support. Random seeds 42, 43 and 44 independently repeat splitting, fitting and evaluation. UAV Reconnaissance contributes only one test example per seed.
+
+DIFS uses absolute Integrated Gradients from standardized zero, a local LIME check on a difficult validation row and per-attack K-means centers fitted on up to 512 training rows per class. Silhouette selects from two to five feasible clusters. FPC measures macro-F1 loss when one validation coordinate is replaced with its own cluster center. The diagnostic uses up to 64 validation rows per class, 16 integration steps and equal weights on min-max normalized MPI and FPC. Test data is reserved for model evaluation. The report checks that every top ten contains ten distinct eligible fields.
+
+The broader workflow in the supplied diagram also includes mRMR, hybrid selection, RF, XGBoost, adversarial retraining and external comparisons. These remain separate research stages outside this preprocessing check.

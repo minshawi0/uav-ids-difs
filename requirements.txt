@@ -1,5 +1,9 @@
-pandas
+pandas>=2.2,<3
 numpy
 scikit-learn
 pyarrow
 joblib
+threadpoolctl
+torch>=2.6
+lime
+captum

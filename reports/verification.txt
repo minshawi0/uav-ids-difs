@@ -1,0 +1,25 @@
+test_blocks_and_support (test_pipeline.PipelineTests.test_blocks_and_support) ... ok
+test_conflicts (test_pipeline.PipelineTests.test_conflicts) ... ok
+test_parser (test_pipeline.PipelineTests.test_parser) ... ok
+test_policy_and_dedup (test_pipeline.PipelineTests.test_policy_and_dedup) ... ok
+test_quarantine (test_pipeline.PipelineTests.test_quarantine) ... ok
+test_spellings (test_pipeline.PipelineTests.test_spellings) ... ok
+test_train_fit (test_pipeline.PipelineTests.test_train_fit) ... ok
+test_disk_replay_and_tamper_detection (test_roundtrip.RoundTrip.test_disk_replay_and_tamper_detection) ... ok
+
+----------------------------------------------------------------------
+Ran 8 tests in 0.075s
+
+OK
+processed/uav PASS train max error 0.0 {'same_xy': 0, 'different_label': 1891, 'different_label_share': 0.02192463768115942, 'test_ceiling': 0.9976347826086956}
+processed/uav/blocks PASS train max error 0.0 {'same_xy': 0, 'different_label': 1087, 'different_label_share': 0.012185552217389355, 'test_ceiling': 0.9991368100085198}
+processed/ap PASS train max error 0.0 {'same_xy': 0, 'different_label': 348, 'different_label_share': 0.005549619659687116, 'test_ceiling': 0.9992664295852137}
+processed/ap/blocks PASS train max error 0.0 {'same_xy': 0, 'different_label': 247, 'different_label_share': 0.003936254980079682, 'test_ceiling': 0.9978326693227092}
+processed/uav/keep-ids PASS train max error 0.0 {'same_xy': 0, 'different_label': 0, 'different_label_share': 0.0, 'test_ceiling': 1.0}
+processed/uav/keep-ids/blocks PASS train max error 0.0 {'same_xy': 0, 'different_label': 0, 'different_label_share': 0.0, 'test_ceiling': 1.0}
+processed/ap/keep-ids PASS train max error 0.0 {'same_xy': 0, 'different_label': 2885, 'different_label_share': 0.030469129543966373, 'test_ceiling': 0.9970217349977821}
+processed/ap/keep-ids/blocks PASS train max error 0.0 {'same_xy': 0, 'different_label': 4161, 'different_label_share': 0.04394525061783157, 'test_ceiling': 1.0}
+processed/uav/seed-43 PASS train max error 0.0 {'same_xy': 0, 'different_label': 1950, 'different_label_share': 0.02242152466367713, 'test_ceiling': 0.9979878118891572}
+processed/ap/seed-43 PASS train max error 0.0 {'same_xy': 0, 'different_label': 310, 'different_label_share': 0.004941105213662953, 'test_ceiling': 0.9995855847240154}
+processed/uav/seed-44 PASS train max error 0.0 {'same_xy': 0, 'different_label': 1906, 'different_label_share': 0.021945378344770415, 'test_ceiling': 0.997662690554046}
+processed/ap/seed-44 PASS train max error 0.0 {'same_xy': 0, 'different_label': 318, 'different_label_share': 0.005067406061764987, 'test_ceiling': 0.9995856837811136}
