@@ -4,7 +4,7 @@
 
 One run on the verified Round 2 partitions saves three checkpoints. A minimizes weighted validation loss (the baseline), B minimizes ordinary validation loss and C maximizes validation accuracy. The earliest epoch wins ties. Some rules may choose the same epoch. The training objective, scheduler and early stopping still use weighted loss.
 
-Section 4 freezes the three choices before testing. Compare macro F1, accuracy and recall for DoS and De-authentication on validation data. Treat the reused test set as exploratory. Section 5 downloads one ZIP containing all three models and reports. Training is pending.
+Section 4 freezes the three choices before testing. Compare macro F1, accuracy and recall for DoS and De-authentication on validation data. Treat the reused test set as exploratory. Section 5 downloads one ZIP containing all three models and reports. [Verified Round 3 results](../final-results/01-reproduction/03-gcs/round-3/README.md) show 84.50% baseline accuracy and 85.31% for both alternatives.
 
 ## GCS Round 2 · [Open in Colab](https://colab.research.google.com/github/minshawi0/uav-ids-difs/blob/main/part1/GCS-Round-2.ipynb)
 

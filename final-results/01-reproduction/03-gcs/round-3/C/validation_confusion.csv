@@ -1,0 +1,11 @@
+actual,Benign,Bruteforce,DDoS,De-authentication,DoS,Evil Twin,Fake Landing,MITM,Reconnaissance,Scanning
+Benign,10,0,0,0,0,0,0,0,0,0
+Bruteforce,1,1007,0,0,0,2,3,3,0,0
+DDoS,0,0,9386,0,0,0,0,0,0,0
+De-authentication,0,0,0,69,63,0,0,0,0,0
+DoS,0,0,0,3117,17538,6,1,1,0,0
+Evil Twin,0,0,0,0,0,0,0,1,0,0
+Fake Landing,0,0,0,0,0,0,38,1,0,0
+MITM,1,0,0,0,0,14,36,196,0,0
+Reconnaissance,0,0,0,0,0,1,0,0,1428,0
+Scanning,1,0,0,0,0,1,0,6,2060,2378

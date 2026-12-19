@@ -1,0 +1,27 @@
+{
+  "verified_inputs": true,
+  "completed_epochs": 15,
+  "identical_x_across_splits": 0,
+  "round2_partitions_match": true,
+  "selected": {
+    "A": {
+      "epoch": 10,
+      "metric": "weighted_loss",
+      "value": 0.31529057025909424,
+      "sha256": "446a1192a51c0793c846365ac1f9ca68d26129c94d44575cda9744d3cc324bbb"
+    },
+    "B": {
+      "epoch": 8,
+      "metric": "ordinary_loss",
+      "value": 0.29763299226760864,
+      "sha256": "2cc48048c2fdf365eed7e35e57d9d22f5fbffe2dd3ac4c1b1a4bd348bc8eefa7"
+    },
+    "C": {
+      "epoch": 8,
+      "metric": "accuracy",
+      "value": 0.8576627686049935,
+      "sha256": "2cc48048c2fdf365eed7e35e57d9d22f5fbffe2dd3ac4c1b1a4bd348bc8eefa7"
+    }
+  },
+  "exact_reproduction_claimed": false
+}

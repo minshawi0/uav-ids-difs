@@ -32,7 +32,7 @@ Reference: [Alsaraireh et al., sections 4.2.1–4.2.2, experimental setup and Ta
 
 ## Recommended next experiment
 
-Keep Round 2 preprocessing, partitions, seed, training loss and scheduler fixed. In one training run retain checkpoints for minimum weighted validation loss, minimum ordinary validation loss and maximum validation accuracy. Compare them on validation macro F1, accuracy and both classes’ recall. Predefine the selection rule before further testing. Treat previous test results as exploratory and reserve fresh captures for independent confirmation. This experiment has not been run.
+Keep Round 2 preprocessing, partitions, seed, training loss and scheduler fixed. In one training run retain checkpoints for minimum weighted validation loss, minimum ordinary validation loss and maximum validation accuracy. Compare them on validation macro F1, accuracy and both classes’ recall. Predefine the selection rule before further testing. Treat previous test results as exploratory and reserve fresh captures for independent confirmation. [Round 3](round-3/README.md) completed this experiment. Selection improved test accuracy by 0.81 points within the run. The larger change between runs remains unexplained.
 
 ## Reproduce the diagnosis without training
 
