@@ -1,8 +1,8 @@
 # Part 1 · Clean CNN baseline
 
-[UAV robustness · Random missing readings in Colab](https://colab.research.google.com/github/minshawi0/uav-ids-difs/blob/main/final-results/01-reproduction/05-robustness/02-uav/UAV-Robustness.ipynb)
+[Audit](../docs/REPRODUCTION-AUDIT.md) · [Roadmap](../docs/REPRODUCTION-ROADMAP.md)
 
-[Verified AP missing-data results](../final-results/01-reproduction/05-robustness/01-access-point/colab/README.md) · [AP robustness · Random missing readings in Colab](https://colab.research.google.com/github/minshawi0/uav-ids-difs/blob/main/final-results/01-reproduction/05-robustness/01-access-point/AP-Robustness.ipynb)
+These are historical comparisons. DIFS verification means local consistency only. Supplementary runs remain outside the paper reproduction.
 
 [Verified GCS DIFS results](../final-results/01-reproduction/04-difs/03-gcs/colab/README.md) · [GCS DIFS · Run both phases in Colab](https://colab.research.google.com/github/minshawi0/uav-ids-difs/blob/main/final-results/01-reproduction/04-difs/03-gcs/GCS-DIFS.ipynb)
 
@@ -41,7 +41,7 @@ Use a GPU. Section 3 downloads and verifies the workbook. Section 4 starts train
 
 [Open UAV Round 2 in Colab](https://colab.research.google.com/github/minshawi0/uav-ids-difs/blob/main/part1/UAV-Round-2.ipynb) · [Notebook](UAV-Round-2.ipynb)
 
-Round 2 keeps the 594,339 training rows and the Table 8 settings. After filtering duplicates, it moves 42,965 validation rows into testing by class, leaving 83,713 validation rows and 169,513 test rows. That is exactly 20% of the retained rows and 31 more than Table 9. Some test rows helped select the Round 1 checkpoint, so this comparison is exploratory. [Round 2 results](../final-results/01-reproduction/02-uav/round-2/README.md) reached **96.28% accuracy and 85.97% macro F1**.
+Round 2 keeps the 594,339 training rows and the Table 8 settings. After filtering duplicates, it moves 42,965 validation rows into testing by class, leaving 83,713 validation rows and 169,513 test rows. That is approximately 20% of the retained rows and 31 more than Table 9. Some test rows helped select the Round 1 checkpoint, so this comparison is exploratory. [Round 2 results](../final-results/01-reproduction/02-uav/round-2/README.md) reached **96.28% accuracy and 85.97% macro F1**.
 
 ## UAV Round 1 · Clean CNN
 
@@ -102,7 +102,8 @@ The source inputs remain unchanged. A new run checks the file hashes and split o
 - [x] [AP model importance and local checks](../final-results/01-reproduction/04-difs/01-access-point/README.md).
 - [ ] Save the matching audited runs and compare per-class support and macro F1.
 - [ ] Resolve the discrepancies in settings, splits, shifted fields and GCS source.
-- [x] Verify all three DIFS rankings.
+- [x] Verify the arithmetic of the three local IG-based rankings.
+- [ ] Reconcile the two published ranking branches and evaluation populations.
 - [ ] Complete the paper’s adversarial evaluation separately from random missing-data checks.
 
 ## Local alternative

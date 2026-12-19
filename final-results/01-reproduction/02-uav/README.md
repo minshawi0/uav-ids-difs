@@ -12,7 +12,7 @@
 
 [Open UAV Round 2 in Colab](https://colab.research.google.com/github/minshawi0/uav-ids-difs/blob/main/part1/UAV-Round-2.ipynb) · [Notebook](round-2/UAV-Round-2.ipynb)
 
-Round 2 keeps the 594,339 training rows and the Table 8 settings. After filtering duplicates, it moves 42,965 validation rows into testing by class, leaving 83,713 validation rows and 169,513 test rows. That is exactly 20% of the retained rows and 31 more than Table 9. Some test rows helped select the Round 1 checkpoint, so this comparison is exploratory. [Round 2 results](round-2/README.md) reached **96.28% accuracy and 85.97% macro F1**.
+Round 2 keeps the 594,339 training rows and the Table 8 settings. After filtering duplicates, it moves 42,965 validation rows into testing by class, leaving 83,713 validation rows and 169,513 test rows. That is approximately 20% of the retained rows and 31 more than Table 9. Some test rows helped select the Round 1 checkpoint, so this comparison is exploratory. [Round 2 results](round-2/README.md) reached **96.28% accuracy and 85.97% macro F1**.
 
 ## UAV Round 1 · Clean CNN
 
@@ -24,7 +24,7 @@ The test set has 126,548 rows. Table 9 reports 169,482. Round 1 follows the writ
 
 ## Data checks
 
-The source CSV contains 44 inputs plus the label. Removing corrupted rows and testing deduplication variants explained the DoS discrepancy. The default reduced-feature variant yields 3,213 DoS records and 6,350 Normal records. The paper reports 7,923 Normal records. The profile retaining identifiers produces different counts.
+The source CSV contains 44 inputs plus the label. The selected Round 2 split contains 4,928 DoS, 6,358 Normal and 193,180 DDoS rows. All three differ from Table 6. The 3,213 DoS count in the earlier reduced-feature audit uses a different key. See the [reconciliation](../../../docs/REPRODUCTION-AUDIT.md).
 
 [Audit](../resources/reports/column_audit.txt) · [Preliminary counts and one-epoch checks](../resources/reports/preprocessing_report.md) · [Paper, Tables 6 and 9](https://doi.org/10.3390/drones10070503)
 

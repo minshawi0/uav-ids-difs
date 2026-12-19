@@ -1,6 +1,8 @@
 # Part A · Reproduce the original paper
 
-We completed all three scenarios for the clean CNN baseline from [Alsaraireh, Al-Fayoumi and Alnabhan, Drones 2026, 10, 503](https://doi.org/10.3390/drones10070503). The original work also covers dual-impact feature selection (DIFS) and robustness. [AP model importance and LIME checks](04-difs/01-access-point/README.md) are complete. [AP Phase 2](04-difs/01-access-point/phase-2/README.md) is verified. Five features passed both checks. [UAV DIFS](04-difs/02-uav/colab/README.md) verified both phases. Three features passed both checks. [GCS DIFS](04-difs/03-gcs/colab/README.md) verified both phases. Four fields passed both checks. Rankings are complete for all three scenarios. [AP random missing-data check](05-robustness/01-access-point/colab/README.md) is verified. [UAV missing-data check](05-robustness/02-uav/README.md) is ready for Colab. The paper’s adversarial evaluation remains open.
+[Audit](../../docs/REPRODUCTION-AUDIT.md) · [Roadmap](../../docs/REPRODUCTION-ROADMAP.md) · [Paper](https://doi.org/10.3390/drones10070503)
+
+**Partial reproduction.** Clean CNN comparisons exist for all scenarios. [UAV](04-difs/02-uav/colab/README.md), [AP](04-difs/01-access-point/phase-2/README.md) and [GCS](04-difs/03-gcs/colab/README.md) rankings verify our IG-based calculations only. Local joint flags are supplementary. The LIME ranking branch and published robustness comparisons remain open. The 05-robustness directory is an excluded archive.
 
 | Scenario | Evidence | Decision |
 |---|---|---|
@@ -12,24 +14,13 @@ We completed all three scenarios for the clean CNN baseline from [Alsaraireh, Al
 
 ## What the reference means
 
-We used the same basic cleaning steps as section 4.2.1, including median and mode imputation, label encoding and standardization. We fitted transforms on training rows. Hex conversion, duplicate removal and the treatment of misplaced values were project decisions. The authors’ exact row assignments and implementation are unavailable.
+We used the same basic cleaning steps as section 4.2.1, including median and mode imputation, label encoding and standardization. We fitted transforms on training rows. Hex conversion, duplicate removal and the treatment of misplaced values were project decisions. The [authors’ notebook](https://github.com/saleemsar/UAV-ADV/blob/14c772eb488e362e17ce200f5aa26a88c4067649/UAV_Functional.ipynb) contains several variants without the exact published row assignments.
 
 Table 8 specifies a batch of 2,048, a maximum of 20 initial epochs and early-stopping patience of five. We used those settings, with a learning rate of 0.001 and dropout of 0.3. The narrative discusses patience of ten and Figure 8 discusses 25 epochs. The [CNN walkthrough](resources/docs/CNN-EXPLAINED.md) explains our implementation.
 
-## From the dataset to the final comparison
+## Published phases
 
-```mermaid
-flowchart TD
-    A["UAV-NIDD data audit"] --> B["AP and UAV preprocessing"]
-    A --> C["GCS Rounds 1–4 verified"]
-    B --> D["AP clean CNN baseline"]
-    B --> E["UAV Rounds 1 and 2 verified"]
-    D --> F["Round 1 · 15% test"]
-    D --> G["Round 2 · 20% test"]
-    G --> H["Round 3 · repeat training"]
-    F --> I["AP comparison"]
-    G --> I
-    H --> I
-    I --> J["AP combined ranking verified"]
-    J --> K["GCS ranking verified · AP missing-data check verified"]
-```
+1. Clean CNN reports exist with split and training limitations.
+2. All-feature robustness evidence is missing.
+3. Dual-impact feature selection is partial.
+4. Constrained evaluation and retraining evidence is missing.

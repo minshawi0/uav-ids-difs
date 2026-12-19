@@ -1,5 +1,9 @@
 # UAV-NIDD preprocessing and DIFS checks
 
+**Part A · Partial reproduction** · [Audit](docs/REPRODUCTION-AUDIT.md) · [Roadmap](docs/REPRODUCTION-ROADMAP.md)
+
+The audit governs the paper comparison. The development instructions below include historical diagnostics. Supplementary experiments are archived and excluded from Part A.
+
 [Selected CNN results for AP, UAV and GCS](final-results/README.md) · [AP DIFS results](final-results/01-reproduction/04-difs/01-access-point/phase-2/README.md)
 
 **[Final results and presentation](final-results/README.md)** · [Selected AP Round 2 implementation](final-results/01-reproduction/01-access-point/round-2/README.md) · [UAV report](final-results/01-reproduction/02-uav/UAV-Final-Report.pdf) · [AP report](final-results/01-reproduction/01-access-point/AP-Final-Report.pdf)

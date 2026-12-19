@@ -20,7 +20,7 @@ Most errors by volume came from a different class. The model classified 4,992 MI
 
 ## What changed and what we verified
 
-We kept all 594,339 training rows and moved 42,965 validation examples into the test set by class. That left 83,713 validation rows. Testing covered exactly 20% of retained rows. The comparison is exploratory because some Round 2 test rows influenced checkpoint selection in Round 1.
+We kept all 594,339 training rows and moved 42,965 validation examples into the test set by class. That left 83,713 validation rows. Testing covered approximately 20% of retained rows. The comparison is exploratory because some Round 2 test rows influenced checkpoint selection in Round 1.
 
 The [notebook](UAV-Round-2.ipynb) retained identifiers, 44 inputs and seed 42. Training used batches of 2,048 with a 20-epoch limit. Validation loss was lowest at epoch 4. Five further epochs without improvement triggered early stopping at epoch 9.
 
