@@ -1,0 +1,16 @@
+{
+  "scenario": "GCS",
+  "protocol": "independent offline full-input transfer (crafted on initial model, scored on retrained)",
+  "family": "FGSM",
+  "state": "Retrained",
+  "epsilon": 0.03,
+  "bim_step": 0.003,
+  "bim_iterations": 10,
+  "label_policy": "true",
+  "initial_model_sha256": "334a402d7b59b2bb26282801934497b9e3c12d944d4389ac7e06c626a84dc21b",
+  "retrained_model_sha256": "10be3e5ca1c303cd0bf65e906bd92c6f62586d25bd5deb292b94d10d3b2a79be",
+  "checkpoint_note": "seed 42 retrain",
+  "test_sha256": "368eed524206c18ac1f8288651a39b5aa0f1a60a7ee31322e1d407f132982b72",
+  "torch": "2.16.0+cu132",
+  "device": "cpu"
+}

@@ -1,0 +1,7 @@
+{
+  "best_epoch": 8,
+  "best_validation_loss": 0.38359102606773376,
+  "epochs": 10,
+  "best_sha256": "10be3e5ca1c303cd0bf65e906bd92c6f62586d25bd5deb292b94d10d3b2a79be",
+  "completed": true
+}

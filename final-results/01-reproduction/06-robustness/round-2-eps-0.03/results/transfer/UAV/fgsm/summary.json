@@ -1,0 +1,16 @@
+{
+  "scenario": "UAV",
+  "family": "FGSM",
+  "method": "all",
+  "state": "Retrained",
+  "scoring": "transfer",
+  "paired_n": 169513,
+  "clean_correct": 163741,
+  "new_errors": 22,
+  "clean_pct": 96.59495141965513,
+  "conditional_robust_pct": 99.98656414703709,
+  "asr_pct": 0.013435852962910938,
+  "unconditional_pct": 99.85900786370367,
+  "seconds": 22.809671365001122,
+  "paired_sha256": "9fdb3a92975115c660495a6edb584105ab29369dcea8c5aacfdee7cfa7de9121"
+}

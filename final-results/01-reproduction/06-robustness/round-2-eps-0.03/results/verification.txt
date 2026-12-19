@@ -1,0 +1,47 @@
+   scenario family      method                 state   clean  new_errors      robust problems
+0        AP    BIM    IG + FPC               Initial  121189         719   99.406712         
+1        AP    BIM    IG + FPC             Retrained  121917        3389   97.220240         
+2        AP   FGSM    IG + FPC               Initial  121189         719   99.406712         
+3        AP   FGSM    IG + FPC             Retrained  121168        5811   95.204179         
+4        AP    BIM  LIME + FPC               Initial  121189        1049   99.134410         
+5        AP    BIM  LIME + FPC             Retrained  122331        4551   96.279766         
+6        AP   FGSM  LIME + FPC               Initial  121189        1048   99.135235         
+7        AP   FGSM  LIME + FPC             Retrained  118718        3088   97.398878         
+8        AP    BIM         all               Initial  121189        6886   94.317966         
+9        AP    BIM         all             Retrained  122675       16878   86.241696         
+10       AP   FGSM         all               Initial  121189        6618   94.539108         
+11       AP   FGSM         all             Retrained  122348       14158   88.428090         
+12      GCS    BIM    IG + FPC               Initial   67550         910   98.652850         
+13      GCS    BIM    IG + FPC             Retrained   42203        7070   83.247636         
+14      GCS   FGSM    IG + FPC               Initial   67550         901   98.666173         
+15      GCS   FGSM    IG + FPC             Retrained   61502        2862   95.346493         
+16      GCS    BIM  LIME + FPC               Initial   67550         413   99.388601         
+17      GCS    BIM  LIME + FPC             Retrained   50794        2470   95.137221         
+18      GCS   FGSM  LIME + FPC               Initial   67550         402   99.404885         
+19      GCS   FGSM  LIME + FPC             Retrained   71318       26796   62.427438         
+20      GCS    BIM         all               Initial   67550        5837   91.358993         
+21      GCS    BIM         all             Retrained   42602       17108   59.842261         
+22      GCS   FGSM         all               Initial   67550        5441   91.945226         
+23      GCS   FGSM         all             Retrained   60206       33839   43.794638         
+24      UAV    BIM    IG + FPC               Initial  163213         203   99.875623         
+25      UAV    BIM    IG + FPC             Retrained  163640        3378   97.935713         
+26      UAV   FGSM    IG + FPC               Initial  163213         202   99.876235         
+27      UAV   FGSM    IG + FPC             Retrained  163634        3556   97.826857         
+28      UAV    BIM  LIME + FPC               Initial  163213         187   99.885426         
+29      UAV    BIM  LIME + FPC             Retrained  163396        3417   97.908762         
+30      UAV   FGSM  LIME + FPC               Initial  163213         187   99.885426         
+31      UAV   FGSM  LIME + FPC             Retrained  163911        3711   97.735966         
+32      UAV    BIM         all               Initial  163213        8668   94.689149         
+33      UAV    BIM         all             Retrained  163402       38530   76.420117         
+34      UAV   FGSM         all               Initial  163213        8561   94.754707         
+35      UAV   FGSM         all             Retrained  163741       27238   83.365193         
+36       AP    BIM         all  Retrained (transfer)  122675          35   99.971469         
+37       AP   FGSM         all  Retrained (transfer)  122348          25   99.979566         
+38      GCS    BIM         all  Retrained (transfer)   42602           1   99.997653         
+39      GCS   FGSM         all  Retrained (transfer)   60206           0  100.000000         
+40      UAV    BIM         all  Retrained (transfer)  163402          11   99.993268         
+41      UAV   FGSM         all  Retrained (transfer)  163741          22   99.986564         
+cells 42 problems []
+UAV {'FGSM': {'max_abs_diff': 0.0, 'prediction_agreement': 1.0}, 'BIM': {'max_abs_diff': 9.313225746154785e-09, 'prediction_agreement': 1.0}}
+GCS {'FGSM': {'max_abs_diff': 0.0, 'prediction_agreement': 1.0}, 'BIM': {'max_abs_diff': 9.313225746154785e-09, 'prediction_agreement': 1.0}}
+AP {'FGSM': {'max_abs_diff': 0.0, 'prediction_agreement': 1.0}, 'BIM': {'max_abs_diff': 9.313225746154785e-09, 'prediction_agreement': 1.0}}

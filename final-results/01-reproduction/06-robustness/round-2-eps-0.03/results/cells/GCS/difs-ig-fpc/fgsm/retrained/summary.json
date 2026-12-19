@@ -1,0 +1,22 @@
+{
+  "scenario": "GCS",
+  "family": "FGSM",
+  "method": "IG + FPC",
+  "state": "Retrained",
+  "paired_n": 74779,
+  "clean_correct": 61502,
+  "new_errors": 2862,
+  "clean_pct": 82.2450153117854,
+  "conditional_robust_pct": 95.34649279698222,
+  "asr_pct": 4.653507203017788,
+  "unconditional_pct": 89.9691089744447,
+  "mean_abs_change_on_selected": 0.014495043084025383,
+  "max_abs_change": 0.030000686645507812,
+  "mean_blocked_selected_features_per_row": 0.8613380789756775,
+  "transfer_new_errors": 39,
+  "transfer_conditional_robust_pct": 99.93658742805113,
+  "transfer_asr_pct": 0.06341257194887971,
+  "transfer_unconditional_pct": 99.28857032054454,
+  "seconds": 50.73704100199757,
+  "paired_sha256": "4e6a9ceaadd0af992c43f240a8c117369d39c775c40f02da7c25ce5135db00b6"
+}

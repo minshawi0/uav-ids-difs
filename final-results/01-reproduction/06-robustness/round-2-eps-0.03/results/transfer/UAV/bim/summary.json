@@ -1,0 +1,16 @@
+{
+  "scenario": "UAV",
+  "family": "BIM",
+  "method": "all",
+  "state": "Retrained",
+  "scoring": "transfer",
+  "paired_n": 169513,
+  "clean_correct": 163402,
+  "new_errors": 11,
+  "clean_pct": 96.3949667577118,
+  "conditional_robust_pct": 99.99326813625292,
+  "asr_pct": 0.006731863747077759,
+  "unconditional_pct": 99.91033136101656,
+  "seconds": 133.94986989599965,
+  "paired_sha256": "e6cfa500cb3ebf9275a2b410ed733d8e1c7a1e9d13696e597d6c56e904ba2b3a"
+}

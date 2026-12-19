@@ -1,0 +1,15 @@
+{
+  "scenario": "AP",
+  "family": "BIM",
+  "method": "all",
+  "state": "Initial",
+  "paired_n": 126248,
+  "clean_correct": 121189,
+  "new_errors": 6886,
+  "clean_pct": 95.99280780685635,
+  "conditional_robust_pct": 94.3179661520435,
+  "asr_pct": 5.682033847956498,
+  "unconditional_pct": 90.53846397566694,
+  "seconds": 115.39403309499994,
+  "paired_sha256": "dac11b232890639c9d9f45533966ec55a4202dce3ae86809c8605350d2b86727"
+}

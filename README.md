@@ -5,17 +5,17 @@
 **Reproducing _"Dual-Impact Feature Selection for Adversarially Robust UAV Intrusion Detection"_**
 Alsaraireh, Al-Fayoumi & Alnabhan · *Drones* 2026, 10(7), 503 · [doi:10.3390/drones10070503](https://doi.org/10.3390/drones10070503)
 
-![Part A](https://img.shields.io/badge/Part%20A-in%20progress-f0a500)
+![Part A](https://img.shields.io/badge/Part%20A-complete%20(1%20seed)-1a9e77)
 ![clean CNNs](https://img.shields.io/badge/clean%20CNNs-3%20%2F%203-1a9e77)
 ![DIFS rankings](https://img.shields.io/badge/DIFS%20rankings-3%20%2F%203-1a9e77)
-![robustness](https://img.shields.io/badge/robustness%20cells-36%20%2F%2036%20(%CE%B5%3D0.1)-1a9e77)
-![paper settings](https://img.shields.io/badge/%CE%B5%3D0.03%20round-running-f0a500)
+![robustness](https://img.shields.io/badge/robustness%20cells-36%20%2F%2036%20at%20paper%20settings-1a9e77)
+![verified](https://img.shields.io/badge/cells%20verified-74%20%2F%2074-1a9e77)
 ![PyTorch](https://img.shields.io/badge/PyTorch-CNN--1D-ee4c2c)
 ![ART](https://img.shields.io/badge/ART-1.20.1-3b6fd8)
 
 </div>
 
-> **The short version.** The paper builds a 1-D CNN intrusion detector for three drone network scenarios, ranks the features that matter most for both accuracy and attacks (DIFS), and shows that adversarial retraining makes the detector robust. We rebuilt every stage from the public UAV-NIDD data, without the authors' code, and compare our numbers with theirs table by table. Clean accuracy matches closely for UAV and AP. Every robustness cell has now been measured once. A second round with the paper's exact attack settings is running.
+> **The short version.** The paper builds a 1-D CNN intrusion detector for three drone network scenarios, ranks the features that matter most for both accuracy and attacks (DIFS), and shows that adversarial retraining makes the detector robust. We rebuilt every stage from the public UAV-NIDD data, without the authors' code, and compare our numbers with theirs table by table. Clean accuracy matches closely for UAV and AP. With the paper's attack settings, 34 of 36 robustness cells land within 5 points of the paper, and retrained models reach its 99%+ when scored its way. Hardened models are still easy to fool with attacks built against them directly, and GCS retraining is unstable.
 
 ## Contents
 
@@ -51,10 +51,10 @@ The three scenarios are the paper's **UAV1-IDS (UAV)**, **UAV2-IDS (Access Point
 | 2 · Clean CNN | Tables 8–11 | ✅ | ✅ | ✅ | [UAV](final-results/01-reproduction/02-uav/README.md) · [AP](final-results/01-reproduction/01-access-point/README.md) · [GCS](final-results/01-reproduction/03-gcs/README.md) |
 | 3 · DIFS ranking (IG and LIME) | §4.3, Figs 9–11 | ✅ | ✅ | ✅ | [independent report](final-results/01-reproduction/independent/README.md) |
 | 4 · Robustness, ε = 0.1 (round 1) | Tables 12–17 | ✅ 12/12 | ✅ 12/12 | ✅ 12/12 | [round 1](final-results/01-reproduction/06-robustness/round-1-eps-0.1/README.md) |
-| 5 · Robustness, ε = 0.03 (paper settings) | Tables 12–17 | ⏳ | ⏳ | ⏳ | [round 2](final-results/01-reproduction/06-robustness/round-2-eps-0.03/README.md) |
-| 6 · Assessment and conclusions | Tables 18–19, §7–8 | ⏳ | ⏳ | ⏳ | [robustness phase](final-results/01-reproduction/06-robustness/README.md) |
+| 5 · Robustness, ε = 0.03 (paper settings) | Tables 12–17 | ✅ 12/12 | ✅ 12/12 | ✅ 12/12 | [round 2](final-results/01-reproduction/06-robustness/round-2-eps-0.03/README.md) |
+| 6 · Assessment and conclusions | Tables 18–19, §7–8 | ✅ | ✅ | ✅ | [Tables 18–19](final-results/01-reproduction/06-robustness/tables-18-19/README.md) · [conclusions](final-results/01-reproduction/CONCLUSIONS.md) |
 
-✅ done and verified · ⏳ in progress. Parts B (other classifiers) and C (other feature selectors) are paused.
+✅ done and verified. The paper averages three seeds; one seed is measured and two more are prepared. Parts B (other classifiers) and C (other feature selectors) are paused.
 
 ## Headline results
 
@@ -66,15 +66,19 @@ The three scenarios are the paper's **UAV1-IDS (UAV)**, **UAV2-IDS (Access Point
 | Access Point | 95.99% | 96.00% | 🟢 −0.01 | 94.63% | 97.00% | 🟡 −2.37 |
 | GCS | 90.33% | 94.00% | 🟡 −3.67 | 67.36% | 62.00% | 🔴 +5.36 |
 
-**Robustness, round 1** (ε = 0.1, more than three times the paper's 0.03):
+**Robustness, round 2** (the paper's Table 8 settings: ε = 0.03, 10 retraining epochs):
 
 | Group | Cells | Our score against the paper |
 |---|---:|---|
-| DIFS-constrained, original model | 12 | 🟢🟡 within 4.4 points in every cell |
-| Retrained, scored the paper's way (transfer) | 16 | 🟢 99.9–100% against the paper's 93.1–99.99% |
-| Full input, original model | 6 | 🔴 14–39 points lower, explained by the larger ε. Round 2 retests this. |
+| Full input, original model | 6 | 🟢🟡 within −2.9 to +5.0 points; UAV and AP within 1.1 |
+| DIFS-constrained, original model | 12 | 🟢🟡 within −1.1 to +4.6 points |
+| Retrained, scored the paper's way (transfer) | 18 | 🟢 99.76–100% against the paper's 93.1–99.99% |
+| Retrained, attacked directly (white-box, not in the paper) | 18 | 43.79–97.94%, so hardening is weaker than transfer scores suggest |
 
-🟢 within 2 points · 🟡 within 5 · 🔴 more than 5. [All 36 cells](final-results/01-reproduction/06-robustness/round-1-eps-0.1/README.md)
+🟢 within 2 points · 🟡 within 5 · 🔴 more than 5. [All 36 cells](final-results/01-reproduction/06-robustness/round-2-eps-0.03/README.md) · [Round 1 at ε = 0.1](final-results/01-reproduction/06-robustness/round-1-eps-0.1/README.md) · [Conclusions](final-results/01-reproduction/CONCLUSIONS.md)
+
+> [!TIP]
+> **New to the project? Start with the [📄 Part A report (PDF)](final-results/01-reproduction/Part-A-Report.pdf).** Each topic is explained in plain English first, then in technical detail.
 
 ## Repository map
 
@@ -87,11 +91,15 @@ final-results/
 │   ├── 04-difs/                IG-based DIFS rankings per scenario
 │   ├── 05-robustness/          archived missing-data experiment (supplementary)
 │   ├── 06-robustness/          ⭐ Tables 12–19: adversarial robustness, rounds 1 and 2
+│   ├── CONCLUSIONS.md          ⭐ what Part A found, phase by phase
+│   ├── Part-A-Report.pdf       ⭐ illustrated report, plain English + technical
 │   ├── independent/            independent comparison, Figures 9–11, robustness evidence
 │   └── resources/              sources, scripts and verification
 ├── 02-supervised-learning/     Part B (paused)
 └── 03-feature-selection/       Part C (paused)
-docs/                           handoff, audit, roadmap and CNN walkthrough
+docs/                           handoff, CNN walkthrough, historical audit and roadmap
+part1/                          Colab training notebooks and saved runs (fetched by the notebooks)
+legacy-processed/               old processed partitions, kept for provenance (do not use)
 scripts/ · tests/ · reports/    preprocessing pipeline and checks
 ```
 

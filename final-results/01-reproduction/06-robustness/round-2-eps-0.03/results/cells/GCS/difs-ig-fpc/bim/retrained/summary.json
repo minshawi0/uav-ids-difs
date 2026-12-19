@@ -1,0 +1,22 @@
+{
+  "scenario": "GCS",
+  "family": "BIM",
+  "method": "IG + FPC",
+  "state": "Retrained",
+  "paired_n": 74779,
+  "clean_correct": 42203,
+  "new_errors": 7070,
+  "clean_pct": 56.436967597855016,
+  "conditional_robust_pct": 83.24763642395091,
+  "asr_pct": 16.752363576049095,
+  "unconditional_pct": 46.98244159456532,
+  "mean_abs_change_on_selected": 0.011842438951134682,
+  "max_abs_change": 0.030000686645507812,
+  "mean_blocked_selected_features_per_row": 0.8613380789756775,
+  "transfer_new_errors": 1,
+  "transfer_conditional_robust_pct": 99.99763050020141,
+  "transfer_asr_pct": 0.002369499798592517,
+  "transfer_unconditional_pct": 99.67771700611135,
+  "seconds": 318.756384985998,
+  "paired_sha256": "4d9f61ae542bd56a9d56c2ebcae38b5968c0e63990f3fc032cd8dc6be7fece07"
+}

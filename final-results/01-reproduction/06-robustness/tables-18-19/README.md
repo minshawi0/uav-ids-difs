@@ -5,9 +5,44 @@
 The paper's §7 summarises the robustness results in two tables. **Table 18** marks seven Retrained configurations as passing or failing three criteria (clean accuracy, robust accuracy, low ASR). **Table 19** compares expected and observed outcomes for five metrics. We rebuild both from our own cells.
 
 > [!NOTE]
-> **No invented checkmarks.** The paper doesn't say what threshold earns a ✓ in Table 18, so we place our measured numbers beside the paper's marks and don't assign marks of our own. Every number on this page depends on ε. The round 2 version (ε = 0.03, the paper's setting) will be added when that round is verified.
+> **No invented checkmarks.** The paper doesn't say what threshold earns a ✓ in Table 18, so we place our measured numbers beside the paper's marks and don't assign marks of our own. Every number on this page depends on ε. **Round 2 (ε = 0.03, the paper's setting) is the version to compare with the paper.** Round 1 (ε = 0.1) is kept below.
 
-### Table 18 · round 1, ε = 0.1
+## Table 18 · round 2, ε = 0.03 (paper settings)
+
+The paper marks seven Retrained configurations against three criteria but doesn't state the thresholds, so we show the measured numbers beside the paper's marks and assign no marks of our own.
+
+| Configuration | Paper marks (clean · robust · low ASR) | Paper clean | Our clean | Paper robust | Our robust (transfer) | Our ASR (transfer) | Our robust (white-box) |
+|---|:---:|---:|---:|---:|---:|---:|---:|
+| UAV1 (UAV) FGSM LIME + FPC | ✓ ✓ ✓ | 95.80 | 96.70 | 99.91 | 100.00 | 0.00 | 97.74 |
+| UAV1 (UAV) BIM LIME + FPC | ✓ ✓ ✓ | 96.19 | 96.39 | 99.99 | 100.00 | 0.00 | 97.91 |
+| UAV2 (AP) FGSM LIME + FPC | ✓ ✓ ✓ | 96.66 | 94.04 | 99.83 | 99.96 | 0.04 | 97.40 |
+| UAV2 (AP) BIM IG + FPC | ✓ ✓ ✓ | 95.07 | 96.57 | 99.93 | 100.00 | 0.00 | 97.22 |
+| UAV3 (GCS) FGSM IG + FPC | ✓ ✓ ✓ | 93.90 | 82.25 | 99.91 | 99.94 | 0.06 | 95.35 |
+| UAV3 (GCS) BIM IG + FPC | × ✓ ✓ | 77.52 | 56.44 | 99.97 | 100.00 | 0.00 | 83.25 |
+| UAV3 (GCS) BIM LIME + FPC | × ✓ ✓ | 82.29 | 67.93 | 99.97 | 100.00 | 0.00 | 95.14 |
+
+## Table 19 · round 2, ε = 0.03 (paper settings)
+
+| Metric | Paper expected | Paper observed | Our observation | Evidence |
+|---|---|---|---|---|
+| Robust accuracy (Retrained, DIFS) | Increase | 99%+ | 99.76–100.00% by transfer; 62.43–97.94% white-box | 12 Retrained DIFS cells |
+| ASR reduction | Decrease | Near-zero | transfer ASR 0.00–0.24%, against Initial ASR 0.11–1.35% | same cells |
+| Efficiency | Improve | 4–8× speedup | retraining time per epoch, full-input ÷ DIFS: UAV 1.19×, AP 1.02×, GCS 1.08×. Our CNN still reads every input, so DIFS only changes which features the attack moves. | training histories |
+| Clean accuracy | Slight decrease | 0–2% drop | Initial − Retrained clean accuracy: -5.04 to +33.90 points (positive = drop) | 12 DIFS cell pairs |
+| Interpretability | Improve | 10 vs 45–85 features | 10 ranked features against 44, 50 and 84 model inputs. A shorter list alone doesn't establish better interpretability. | DIFS top-10 lists |
+
+## Reading the two tables (round 2)
+
+- **Robustness and attack success agree with the paper when scored the paper's way.** All seven Table 18 configurations reach 99.94–100% by transfer, so ASR is 0.00–0.06%, matching the paper's ✓ in both columns. White-box scores of the same hardened models are lower (83.25–97.94%), a test the paper's checklist doesn't cover.
+- **Clean accuracy partly agrees.** The paper fails both UAV3 BIM configurations on clean accuracy (77.52% and 82.29%), and ours are low too (56.44% and 67.93%). For UAV1 and UAV2 our clean accuracy is 94.04–96.70%, in line with the paper's ✓. UAV3 FGSM IG + FPC is the exception: the paper gives 93.90% and a ✓, ours is 82.25%.
+- **GCS retraining is unstable.** Clean accuracy after DIFS retraining ranges from 56.44% to 95.37% across the four GCS configurations, against 90.33% before. This matches the large run-to-run variation of the GCS model itself in Phase 2.
+- **Efficiency is not observed.** Retraining time per epoch is within 1.0–1.2× between full-input and DIFS cells, because our CNN keeps all its inputs either way. The paper's 4–8× figure cites another study and may refer to a model trained on the ten features only, which the paper's method doesn't describe.
+- **The paper's "0–2% drop" holds for UAV and AP only.** Across the 12 DIFS pairs, clean accuracy after retraining ranges from a 5.04-point gain to a 33.90-point drop, and every drop above 2 points is in GCS.
+
+<details>
+<summary><b>Round 1 · ε = 0.1</b> (earlier round, kept for the record)</summary>
+
+#### Table 18 · round 1, ε = 0.1
 
 The paper marks seven Retrained configurations against three criteria but doesn't state the thresholds, so we show the measured numbers beside the paper's marks and assign no marks of our own.
 
@@ -21,7 +56,7 @@ The paper marks seven Retrained configurations against three criteria but doesn'
 | UAV3 (GCS) BIM IG + FPC | × ✓ ✓ | 77.52 | 93.75 | 99.97 | 100.00 | 0.00 | 70.23 |
 | UAV3 (GCS) BIM LIME + FPC | × ✓ ✓ | 82.29 | 86.66 | 99.97 | 99.93 | 0.07 | 54.82 |
 
-### Table 19 · round 1, ε = 0.1
+#### Table 19 · round 1, ε = 0.1
 
 | Metric | Paper expected | Paper observed | Our observation | Evidence |
 |---|---|---|---|---|
@@ -31,9 +66,11 @@ The paper marks seven Retrained configurations against three criteria but doesn'
 | Clean accuracy | Slight decrease | 0–2% drop | Initial − Retrained clean accuracy: -3.41 to +5.30 points (positive = drop) | 12 DIFS cell pairs |
 | Interpretability | Improve | 10 vs 45–85 features | 10 ranked features against 44, 50 and 84 model inputs. A shorter list alone doesn't establish better interpretability. | DIFS top-10 lists |
 
-## Reading the two tables
+**Reading round 1**
 
 - **Robust accuracy and ASR agree with the paper when scored the way the paper does it.** Transfer scores reach 99.9–100% in all seven Table 18 configurations. White-box scores of the same hardened models are lower, down to 54.82% for UAV3 BIM LIME + FPC, which the paper's checklist doesn't cover.
 - **Clean accuracy doesn't line up with the paper's marks.** The paper fails UAV3 BIM IG + FPC on clean accuracy at 77.52%. Our hardened model for that configuration scores 93.75%. The GCS clean numbers in the paper vary widely across rows for the same original model (64.82–79.26% Initial), so they're hard to compare.
 - **Efficiency is not observed in our implementation.** Retraining time per epoch is about the same for full-input and DIFS attacks, because the CNN keeps all its inputs either way. The paper's 4–8× speedup cites another study and may refer to a model trained on the ten features only, which the paper doesn't describe in its method.
 - **Clean-accuracy changes after retraining go both ways.** They range from a 3.4-point gain to a 5.3-point drop across the 12 DIFS pairs, so the paper's "0–2% drop" holds for some cells only.
+
+</details>

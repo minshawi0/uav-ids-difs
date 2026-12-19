@@ -1,0 +1,22 @@
+{
+  "scenario": "AP",
+  "family": "FGSM",
+  "method": "LIME + FPC",
+  "state": "Retrained",
+  "paired_n": 126248,
+  "clean_correct": 118718,
+  "new_errors": 3088,
+  "clean_pct": 94.03554907800519,
+  "conditional_robust_pct": 97.39887801344362,
+  "asr_pct": 2.6011219865563775,
+  "unconditional_pct": 91.59115391927001,
+  "mean_abs_change_on_selected": 0.018396593630313873,
+  "max_abs_change": 0.03000020980834961,
+  "mean_blocked_selected_features_per_row": 1.109039306640625,
+  "transfer_new_errors": 46,
+  "transfer_conditional_robust_pct": 99.9612527165215,
+  "transfer_asr_pct": 0.03874728347849526,
+  "transfer_unconditional_pct": 95.73537798618592,
+  "seconds": 30.327838186998633,
+  "paired_sha256": "b7f0ddd454ae183d65dc9fd02a4b19a377458bc37001541852b071e56b81f3dc"
+}

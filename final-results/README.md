@@ -12,7 +12,7 @@
 | UAV | [Round 2](01-reproduction/02-uav/round-2/) | 96.28% | 85.97% |
 | Ground Control Station | [Round 4 · 42a](01-reproduction/03-gcs/round-4/42a/A/) | 90.33% | 67.36% |
 
-We chose these comparisons after reviewing test scores. GCS 42a is the best observed run. The [original DIFS files](01-reproduction/04-difs/) document the IG branch. The independent comparison adds paired LIME rankings. Tables 12–17 remain unreproduced. Supplementary experiments are excluded.
+We chose these comparisons after reviewing test scores. GCS 42a is the best observed run. The [original DIFS files](01-reproduction/04-difs/) document the IG branch. The independent comparison adds paired LIME rankings. Tables 12–19 are reproduced in [Phase 6](01-reproduction/06-robustness/README.md); see the [Part A conclusions](01-reproduction/CONCLUSIONS.md). Supplementary experiments are excluded.
 
 **Start with the [four-page Access Point report](01-reproduction/01-access-point/AP-Final-Report.pdf).** Round 2 is the primary comparison. It reached 95.99% accuracy against the paper’s 96.00%, but class-level performance was lower and repeated runs did not sustain that accuracy.
 
@@ -24,7 +24,7 @@ We chose these comparisons after reviewing test scores. GCS 42a is the best obse
 
 | Project part | Question | Status |
 |---|---|---|
-| [A · Reproduce the paper](01-reproduction/README.md) | Can we reproduce the authors’ results on the same datasets? | Partial across all three scenarios. See the [audit](../docs/REPRODUCTION-AUDIT.md). |
+| [A · Reproduce the paper](01-reproduction/README.md) | Can we reproduce the authors’ results on the same datasets? | Complete for one seed. See the [conclusions](01-reproduction/CONCLUSIONS.md) and the [Part A report](01-reproduction/Part-A-Report.pdf). |
 | [B · Compare supervised models](02-supervised-learning/README.md) | Which classifier performs better with the same inputs? | Paused |
 | [C · Compare feature selection](03-feature-selection/README.md) | Which method identifies the most useful inputs? | Paused |
 

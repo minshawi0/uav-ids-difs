@@ -5,9 +5,9 @@
 [Audit](../../docs/REPRODUCTION-AUDIT.md) · [Roadmap](../../docs/REPRODUCTION-ROADMAP.md) · [Paper](https://doi.org/10.3390/drones10070503)
 
 > [!TIP]
-> **New · [Phase 6 · Adversarial robustness](06-robustness/README.md).** All 36 cells of Tables 12–17 measured at ε = 0.1 ([round 1](06-robustness/round-1-eps-0.1/README.md)), and a second round with the paper's Table 8 settings (ε = 0.03) is running ([round 2](06-robustness/round-2-eps-0.03/README.md)).
+> **Part A is complete for one seed.** Start with the [📄 Part A report (PDF)](Part-A-Report.pdf) or the one-page [conclusions](CONCLUSIONS.md). All 36 robustness cells were measured with the paper's settings in [Phase 6](06-robustness/README.md) ([round 2](06-robustness/round-2-eps-0.03/README.md)); the earlier ε = 0.1 round is kept ([round 1](06-robustness/round-1-eps-0.1/README.md)).
 
-**Partial reproduction.** Clean CNN comparisons exist for all scenarios. [UAV](04-difs/02-uav/colab/README.md), [AP](04-difs/01-access-point/phase-2/README.md) and [GCS](04-difs/03-gcs/colab/README.md) rankings verify our IG-based calculations only. Local joint flags are supplementary. The independent report adds global LIME rankings. Published robustness comparisons remain open. The 05-robustness directory is an excluded archive.
+**Reproduction status.** Clean CNN comparisons exist for all scenarios. [UAV](04-difs/02-uav/colab/README.md), [AP](04-difs/01-access-point/phase-2/README.md) and [GCS](04-difs/03-gcs/colab/README.md) rankings verify our IG-based calculations only. Local joint flags are supplementary. The independent report adds global LIME rankings. Robustness comparisons for Tables 12–19 are in [Phase 6](06-robustness/README.md). The 05-robustness directory is a supplementary missing-data experiment and is excluded from the findings.
 
 | Scenario | Evidence | Decision |
 |---|---|---|
@@ -25,7 +25,10 @@ Table 8 specifies a batch of 2,048, a maximum of 20 initial epochs and early-sto
 
 ## Published phases
 
-1. Clean CNN reports exist with split and training limitations.
-2. All-feature robustness evidence is missing.
-3. Dual-impact feature selection is partial.
-4. Constrained evaluation and retraining evidence is missing.
+| Phase | Paper | Status | Read |
+|---|---|---|---|
+| 1 · Data and preprocessing | §4.2, Tables 5–7 | ✅ with documented data problems | [preprocessing report](../../reports/preprocessing_report.md) |
+| 2 · Clean CNNs | Tables 9–11 | ✅ UAV and AP close; GCS unstable | [UAV](02-uav/README.md) · [AP](01-access-point/README.md) · [GCS](03-gcs/README.md) |
+| 3 · Dual-impact feature selection | Figures 9–11 | ✅ IG + FPC and LIME + FPC | [independent report](independent/README.md) |
+| 4–5 · Attacks and retraining | Tables 12–17 | ✅ 36 / 36 at ε = 0.03, verified | [Phase 6](06-robustness/README.md) |
+| 6 · Summary | Tables 18–19, §7–8 | ✅ no invented checkmarks | [Tables 18–19](06-robustness/tables-18-19/README.md) · [conclusions](CONCLUSIONS.md) |

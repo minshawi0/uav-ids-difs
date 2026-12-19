@@ -1,0 +1,16 @@
+{
+  "scenario": "GCS",
+  "family": "FGSM",
+  "method": "all",
+  "state": "Retrained",
+  "scoring": "transfer",
+  "paired_n": 74779,
+  "clean_correct": 60206,
+  "new_errors": 0,
+  "clean_pct": 80.51190842348788,
+  "conditional_robust_pct": 100.0,
+  "asr_pct": 0.0,
+  "unconditional_pct": 99.80743256796694,
+  "seconds": 12.81022165200011,
+  "paired_sha256": "009fc17c7827f4c805c3b303f88b96c397b0c75f1992234134a9452aea2bb40d"
+}

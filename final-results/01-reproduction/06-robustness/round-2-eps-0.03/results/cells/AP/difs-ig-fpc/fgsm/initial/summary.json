@@ -1,0 +1,18 @@
+{
+  "scenario": "AP",
+  "family": "FGSM",
+  "method": "IG + FPC",
+  "state": "Initial",
+  "paired_n": 126248,
+  "clean_correct": 121189,
+  "new_errors": 719,
+  "clean_pct": 95.99280780685635,
+  "conditional_robust_pct": 99.40671183028162,
+  "asr_pct": 0.5932881697183737,
+  "unconditional_pct": 95.42329383435776,
+  "mean_abs_change_on_selected": 0.016320958733558655,
+  "max_abs_change": 0.03000020980834961,
+  "mean_blocked_selected_features_per_row": 1.138814091682434,
+  "seconds": 14.933632504998968,
+  "paired_sha256": "84b93897f25cf22ae4dde4a6ed768e3389aae4219f327db4793788eeb8beb7ca"
+}

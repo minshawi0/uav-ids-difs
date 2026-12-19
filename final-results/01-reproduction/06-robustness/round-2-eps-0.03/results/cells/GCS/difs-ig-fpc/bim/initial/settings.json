@@ -1,0 +1,43 @@
+{
+  "scenario": "GCS",
+  "protocol": "independent offline DIFS-constrained standardized tensor-space",
+  "epsilon": 0.03,
+  "bim_step": 0.003,
+  "bim_iterations": 10,
+  "band": "true-class training mean +/- 1 std",
+  "torch": "2.16.0+cu132",
+  "device": "cpu",
+  "manifest": {
+    "scenario": "GCS",
+    "width": 84,
+    "classes": 10,
+    "train_rows": 261743,
+    "val_rows": 37369,
+    "test_rows": 74779,
+    "initial_clean_correct": 67550,
+    "training_sha256": "b8ce16151d08582ff503fade0a0f535d8d45871fdcee5564028376174aef6b70",
+    "model_sha256": "334a402d7b59b2bb26282801934497b9e3c12d944d4389ac7e06c626a84dc21b",
+    "test_sha256": "368eed524206c18ac1f8288651a39b5aa0f1a60a7ee31322e1d407f132982b72"
+  },
+  "model_defs_sha256": "017e2f0dc5ae34b99126ffc5cbc353735ff13c462ca210c510ef729da4ca0df2",
+  "method": "IG + FPC",
+  "features": [
+    "field_81",
+    "field_11",
+    "field_10",
+    "field_12",
+    "field_16",
+    "field_22",
+    "field_30",
+    "field_31",
+    "field_23",
+    "field_39"
+  ],
+  "feature_list_sha256": "333b48dd6e9488127aa6649b926a318796f16de168e5bb73b970eb4be74eb9aa",
+  "phase": "held-out-evaluation",
+  "family": "BIM",
+  "state": "Initial",
+  "model_sha256": "334a402d7b59b2bb26282801934497b9e3c12d944d4389ac7e06c626a84dc21b",
+  "test_sha256": "368eed524206c18ac1f8288651a39b5aa0f1a60a7ee31322e1d407f132982b72",
+  "label_policy": "true"
+}

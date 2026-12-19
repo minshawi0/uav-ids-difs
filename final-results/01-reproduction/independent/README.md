@@ -78,6 +78,9 @@ We combined the existing Integrated Gradients (IG) scores and the new global LIM
 
 ## 4. Robustness · Tables 12–19
 
+> [!NOTE]
+> **Superseded on 19–20 December 2026.** All 36 cells are now measured and verified, with the paper's settings, in [Phase 6](../06-robustness/README.md). The status table below is the earlier record, kept for provenance.
+
 [Robustness comparisons and paired scoring](robustness/README.md) · [Independent results status](robustness/comparison.csv)
 
 [Reference measurements and local evidence status](tables-12-17.csv) · [Original article, §§6.2–7.2](https://www.mdpi.com/2504-446X/10/7/503). All scores in the CSV are percentages. Tables 15–17 were converted from fractions. Empty local cells mean unmeasured. The original clean results cannot fill paired condition-specific clean columns.

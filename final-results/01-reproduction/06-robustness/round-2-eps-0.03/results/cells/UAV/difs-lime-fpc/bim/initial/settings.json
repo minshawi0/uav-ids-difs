@@ -1,0 +1,43 @@
+{
+  "scenario": "UAV",
+  "protocol": "independent offline DIFS-constrained standardized tensor-space",
+  "epsilon": 0.03,
+  "bim_step": 0.003,
+  "bim_iterations": 10,
+  "band": "true-class training mean +/- 1 std",
+  "torch": "2.16.0+cu132",
+  "device": "cpu",
+  "manifest": {
+    "scenario": "UAV",
+    "width": 44,
+    "classes": 13,
+    "train_rows": 594339,
+    "val_rows": 83713,
+    "test_rows": 169513,
+    "initial_clean_correct": 163213,
+    "training_sha256": "09f219c56c1fbddba18869c8483ae047d3f362c258c210bc2d81a28d4d6adc6f",
+    "model_sha256": "eb9c2017e96da74a6bc0706215fbe156d2ead994557daa5191635bef8a442ee9",
+    "test_sha256": "3f0710dd116fd3fb134e766a18aea12756c56d9c2c833aa1fd8ac93631c2fc0d"
+  },
+  "model_defs_sha256": "47188f4c796d87b87df9c069c3c6246f68fc13485300ae90a543ac17d45ccd2f",
+  "method": "LIME + FPC",
+  "features": [
+    "frame.len",
+    "frame.time_delta_displayed",
+    "wlan.fixed.capabilities.ess",
+    "radiotap.channel.freq",
+    "wlan.rsn.capabilities.mfpc",
+    "frame.encap_type",
+    "radiotap.channel.flags.ofdm",
+    "radiotap.present.tsft",
+    "wlan_radio.phy",
+    "radiotap.datarate"
+  ],
+  "feature_list_sha256": "f737af4928b0385a15e4446d629fd0d852d6dc3ad7adcc76ac5064429fac1de3",
+  "phase": "held-out-evaluation",
+  "family": "BIM",
+  "state": "Initial",
+  "model_sha256": "eb9c2017e96da74a6bc0706215fbe156d2ead994557daa5191635bef8a442ee9",
+  "test_sha256": "3f0710dd116fd3fb134e766a18aea12756c56d9c2c833aa1fd8ac93631c2fc0d",
+  "label_policy": "true"
+}

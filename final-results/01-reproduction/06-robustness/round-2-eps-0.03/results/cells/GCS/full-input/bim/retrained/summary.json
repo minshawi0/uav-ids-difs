@@ -1,0 +1,15 @@
+{
+  "scenario": "GCS",
+  "family": "BIM",
+  "method": "all",
+  "state": "Retrained",
+  "paired_n": 74779,
+  "clean_correct": 42602,
+  "new_errors": 17108,
+  "clean_pct": 56.97053985744661,
+  "conditional_robust_pct": 59.84226092671705,
+  "asr_pct": 40.15773907328295,
+  "unconditional_pct": 34.0937963866861,
+  "seconds": 144.2892122989997,
+  "paired_sha256": "e01a29d577a00a02189e806d6f849bbad2fda7f3fa69d189754ad2205ba2603d"
+}

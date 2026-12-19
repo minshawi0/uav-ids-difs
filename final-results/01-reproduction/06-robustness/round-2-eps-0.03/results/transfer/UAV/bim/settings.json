@@ -1,0 +1,16 @@
+{
+  "scenario": "UAV",
+  "protocol": "independent offline full-input transfer (crafted on initial model, scored on retrained)",
+  "family": "BIM",
+  "state": "Retrained",
+  "epsilon": 0.03,
+  "bim_step": 0.003,
+  "bim_iterations": 10,
+  "label_policy": "true",
+  "initial_model_sha256": "eb9c2017e96da74a6bc0706215fbe156d2ead994557daa5191635bef8a442ee9",
+  "retrained_model_sha256": "12623107c356a00c319717545c9fac571fb49476239ebae7cbe4a72b05a4caeb",
+  "checkpoint_note": "seed 42 retrain",
+  "test_sha256": "3f0710dd116fd3fb134e766a18aea12756c56d9c2c833aa1fd8ac93631c2fc0d",
+  "torch": "2.16.0+cu132",
+  "device": "cpu"
+}
