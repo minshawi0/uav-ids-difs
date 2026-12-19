@@ -4,6 +4,8 @@
 
 Keep the 261,743 Round 1 training rows and Table 8 settings. Move 18,727 validation records to testing while keeping identical inputs together. This leaves 37,369 validation rows and 74,779 test rows (20% rounded up). All ten test class sizes match Table 11 by design. The original paper's exact records remain unknown. The comparison is exploratory because some test rows helped select the Round 1 checkpoint.
 
+[Round 2 results](round-2/README.md) reached 68.40% accuracy and 64.49% macro F1. The test counts match Table 11, but accuracy fell short.
+
 Section 3 downloads the source and checks the split. Training starts in section 4. Save the results ZIP in section 5.
 
 ## GCS Round 1 · [Open in Colab](https://colab.research.google.com/github/minshawi0/uav-ids-difs/blob/main/part1/GCS-Round-1.ipynb)

@@ -1,0 +1,9 @@
+{
+  "verified_inputs": true,
+  "identical_xy_across_splits": 0,
+  "completed_epochs": 20,
+  "best_epoch": 19,
+  "checkpoint": "4b36bcd9fc7285185c5b0aa0bf358c3931202e892e6d0fceb141cce78b1989b9",
+  "paper_support_matches": true,
+  "exact_reproduction_claimed": false
+}

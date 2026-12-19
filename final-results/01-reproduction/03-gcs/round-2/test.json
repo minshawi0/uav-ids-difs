@@ -1,0 +1,75 @@
+{
+  "Benign": {
+    "precision": 0.7307692307692307,
+    "recall": 1.0,
+    "f1-score": 0.8444444444444444,
+    "support": 19.0
+  },
+  "Bruteforce": {
+    "precision": 0.9995073891625615,
+    "recall": 0.9985236220472441,
+    "f1-score": 0.999015263417036,
+    "support": 2032.0
+  },
+  "DDoS": {
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1-score": 1.0,
+    "support": 18773.0
+  },
+  "De-authentication": {
+    "precision": 0.01143740340030912,
+    "recall": 0.8409090909090909,
+    "f1-score": 0.022567856053674902,
+    "support": 264.0
+  },
+  "DoS": {
+    "precision": 0.9981065728969435,
+    "recall": 0.5355976485956891,
+    "f1-score": 0.6971142492797431,
+    "support": 41337.0
+  },
+  "Evil Twin": {
+    "precision": 0.05925925925925926,
+    "recall": 0.6666666666666666,
+    "f1-score": 0.10884353741496598,
+    "support": 12.0
+  },
+  "Fake Landing": {
+    "precision": 0.6012269938650306,
+    "recall": 1.0,
+    "f1-score": 0.7509578544061303,
+    "support": 98.0
+  },
+  "MITM": {
+    "precision": 0.9373134328358209,
+    "recall": 0.6356275303643725,
+    "f1-score": 0.7575392038600723,
+    "support": 494.0
+  },
+  "Reconnaissance": {
+    "precision": 0.40600113765642776,
+    "recall": 0.9992999649982499,
+    "f1-score": 0.5774092425927798,
+    "support": 2857.0
+  },
+  "Scanning": {
+    "precision": 1.0,
+    "recall": 0.5277184302260205,
+    "f1-score": 0.690858236419844,
+    "support": 8893.0
+  },
+  "accuracy": 0.6840289386057583,
+  "macro avg": {
+    "precision": 0.6743621419845583,
+    "recall": 0.8204342953807334,
+    "f1-score": 0.6448749887888691,
+    "support": 74779.0
+  },
+  "weighted avg": {
+    "precision": 0.9715995660695753,
+    "recall": 0.6840289386057583,
+    "f1-score": 0.7740702330552651,
+    "support": 74779.0
+  }
+}

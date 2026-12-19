@@ -1,0 +1,4 @@
+source,test_rows,accuracy,macro_f1
+Paper (Table 11),74779,0.94,0.62
+GCS Round 1 (15% test),56052,0.7850032113037894,0.6459399203648857
+GCS Round 2 (best epoch 19),74779,0.6840289386057583,0.6448749887888691

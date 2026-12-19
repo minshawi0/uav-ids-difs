@@ -6,7 +6,7 @@ We started with the clean CNN baseline from [Alsaraireh, Al-Fayoumi and Alnabhan
 |---|---|---|
 | [Access Point · UAV2](01-access-point/README.md) | Three rounds, six saved models | Round 2 selected for the clean baseline comparison |
 | [UAV · UAV1](02-uav/README.md) | [Round 1](02-uav/round-1/README.md) and [Round 2](02-uav/round-2/README.md) verified | Round 2 selected. It matches both rounded scores with 31 extra test rows |
-| [Ground Control Station · UAV3](03-gcs/README.md) | [Round 1 verified](03-gcs/round-1/README.md) | 78.50% accuracy and 64.59% macro F1. Accuracy below Table 11 |
+| [Ground Control Station · UAV3](03-gcs/README.md) | [Round 1](03-gcs/round-1/README.md) and [Round 2](03-gcs/round-2/README.md) verified | Both missed Table 11 accuracy. Round 2 matched the class counts. |
 
 [UAV presentation](02-uav/UAV-Final-Report.pdf) · [AP presentation](01-access-point/AP-Final-Report.pdf) · [Source data, code and verification](resources/README.md) · [Project index](../README.md)
 
@@ -21,7 +21,7 @@ Table 8 specifies a batch of 2,048, a maximum of 20 initial epochs and early-sto
 ```mermaid
 flowchart TD
     A["UAV-NIDD data audit"] --> B["AP and UAV preprocessing"]
-    A --> C["GCS Round 1 verified"]
+    A --> C["GCS Rounds 1 and 2 verified"]
     B --> D["AP clean CNN baseline"]
     B --> E["UAV Rounds 1 and 2 verified"]
     D --> F["Round 1 · 15% test"]
