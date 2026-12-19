@@ -1,0 +1,346 @@
+path,git_blob_sha1,bytes,role
+01-access-point/AP-Final-Report.pdf,0d5791c6588c9edf62bf65a4c35129d9136e7d31,151227,documentation or comparison
+01-access-point/README.md,021a2a8bdbd3421dcdc9da31551585e9ebfff723,3302,documentation or comparison
+01-access-point/all-runs.csv,9085ea0c90b114a06ce87caa51b1ba00283834de,399,documentation or comparison
+01-access-point/overview.png,be332275ea4575c9d334fdf1cdf592c93934bf77,199661,documentation or comparison
+01-access-point/round-1/AP-Round-1.pdf,412382124e75a1c4ba03f7e3de2d3fe8b9bee7a3,39149,documentation or comparison
+01-access-point/round-1/AP-support.csv,034a2990c3208b116c4a4096a1e2c2f14a4f4a0f,521,documentation or comparison
+01-access-point/round-1/Part1.ipynb,326eed5e2489ec99a8e43d67a081168c6c796ff1,18402,preparation or training
+01-access-point/round-1/README.md,0bdd0bc4f80ff29679e611d1ff87289eaf930b33,2555,documentation or comparison
+01-access-point/round-1/best.pt,63a94a8e3df2721efba0c12f1d980834da1f2449,4193135,clean CNN weights
+01-access-point/round-1/checks.json,81dec4378880f21e4bb8a3f677b92946b91bc58c,267,documentation or comparison
+01-access-point/round-1/classes.csv,6b263ab44dc9e66074b806a63236919a0258ad5a,754,classification evidence
+01-access-point/round-1/comparison.csv,5d3ba7aadaeb77e7cabbbd34743382d643f1800a,204,documentation or comparison
+01-access-point/round-1/comparison.png,27edc84352cc65952e7c3a89bae704b0bc525cec,55583,documentation or comparison
+01-access-point/round-1/confusion.csv,ebd8ab576a862f711478c5d80176062345dd5937,499,classification evidence
+01-access-point/round-1/learning.csv,bf7b1a2865a790b243fc93f9f57193c2ba1530b6,421,training history
+01-access-point/round-1/repeat/README.md,cbeaf3ead2ef29b981fe9d93acaa84c075c46011,424,documentation or comparison
+01-access-point/round-1/repeat/best.pt,26226fdb1da137440b64cf0d49db55b861e94104,4193135,clean CNN weights
+01-access-point/round-1/repeat/checks.json,1fab98f03b81cbc57d442006e46259aa64fbe416,266,documentation or comparison
+01-access-point/round-1/repeat/classes.csv,f12f32d266a8d89c5edb2361534f03497936b545,757,classification evidence
+01-access-point/round-1/repeat/comparison.csv,c50c3d7d5363e14e309841144d23e347502897ad,207,documentation or comparison
+01-access-point/round-1/repeat/comparison.png,5fc4835bac0dd030788c6d81a4e892207d2754ee,60139,documentation or comparison
+01-access-point/round-1/repeat/confusion.csv,cec73c7982edab9062ff929379dbf6e839bef3e1,497,classification evidence
+01-access-point/round-1/repeat/learning.csv,a433a6d4b889d00c2d7460bef360f6a46a82f21e,384,training history
+01-access-point/round-1/repeat/settings.json,caa30c959fddac2e7f8a97ce778c28b0d6b19bad,1845,documentation or comparison
+01-access-point/round-1/repeat/test.json,e8b786671644ca691facd2ddd0ee084f568cfbff,1908,classification evidence
+01-access-point/round-1/settings.json,caa30c959fddac2e7f8a97ce778c28b0d6b19bad,1845,documentation or comparison
+01-access-point/round-1/test.json,c2a406285b922c497bad8865658a0011a7bbe393,1900,classification evidence
+01-access-point/round-2/AP-Round-2.ipynb,5264acdb06d4d0e514d2a9a34f8fff1d313140e6,27204,preparation or training
+01-access-point/round-2/AP-Round-2.pdf,25e0943d597c165868ae619331796e36f3c84c06,36774,documentation or comparison
+01-access-point/round-2/README.md,dc3fc21713fd9a03bdcbdcc225c11c204a6c4e26,2346,documentation or comparison
+01-access-point/round-2/best.pt,571ddf2f3adbb7ceb238fae55ef662164504497a,4193135,clean CNN weights
+01-access-point/round-2/checks.json,941fd1c59b7f880b2f6db05ec906e458b33f8e11,265,documentation or comparison
+01-access-point/round-2/classes.csv,d77d4dcc5fa7c072b8aa909083db9c36c1efbb3b,785,classification evidence
+01-access-point/round-2/comparison.csv,950c5c7077ca8673f0a634bdef63314d0c166215,203,documentation or comparison
+01-access-point/round-2/comparison.png,e1c5d3ce714f581789325c7cb3e783a9cfd2d248,54216,documentation or comparison
+01-access-point/round-2/confusion.csv,cfe4105535d446c61cf3ebc53d8143aa5fe2b31e,500,classification evidence
+01-access-point/round-2/feature_names.json,dd4f1e06185383c3e40eb3bc91b8c8a6a9e9b8a4,1056,documentation or comparison
+01-access-point/round-2/label_classes.json,4cc6592c0f6c1f84139b415524a1a9852f53b29b,163,classification evidence
+01-access-point/round-2/learning.csv,19799e41019b9794ef17f3332bb935f1b1039c53,265,training history
+01-access-point/round-2/settings.json,33f2ccebb22cbdb98d53f46ebf3538189343b0d5,1909,documentation or comparison
+01-access-point/round-2/stats.json,10726053ef7207f245406b5b3591f9b5e30e22f9,11718,population and preprocessing
+01-access-point/round-2/test.json,4e7496e6e1e95ef164f50ff02b9e2e5363d9bc89,1937,classification evidence
+01-access-point/round-2/test_rows.npy,7f6f544511b2cb1bc6f9e03f7347addcbe18756b,1010112,partition identity
+01-access-point/round-2/train_rows.npy,ca141eddaa91cffb1ae25a046950af25aa38e8cd,3535064,partition identity
+01-access-point/round-2/val_rows.npy,b36d467856db379e6044266e6e7e2dc2d63ccda5,505120,partition identity
+01-access-point/round-3/AP-Baseline-Rounds-1-3.pdf,3403731708cdc068d387481a5ebe5370bc07f345,38327,documentation or comparison
+01-access-point/round-3/AP-Round-3.ipynb,0cc1332627a190e29a631a01ba99b0acbe9d711a,29943,preparation or training
+01-access-point/round-3/README.md,8d69df15403275697c1670150960a90322ae4554,2544,documentation or comparison
+01-access-point/round-3/class-f1.csv,f1f652e73ad17cadb1302fc2a653feda48f0c387,956,documentation or comparison
+01-access-point/round-3/comparison.csv,a69f739705a2cbe140308ea91f89d3c883ae9af2,425,documentation or comparison
+01-access-point/round-3/comparison.png,4fe43633e9c6317a5ab5f4711bc9d855caeb9e4b,81416,documentation or comparison
+01-access-point/round-3/feature_names.json,dd4f1e06185383c3e40eb3bc91b8c8a6a9e9b8a4,1056,documentation or comparison
+01-access-point/round-3/label_classes.json,4cc6592c0f6c1f84139b415524a1a9852f53b29b,163,classification evidence
+01-access-point/round-3/seed-43/best.pt,5d8f0995a98ad5be45ad7c51f34d2507d88e4a38,4193135,clean CNN weights
+01-access-point/round-3/seed-43/checks.json,3a5df99cc28e0a52da70c4109b3f5ca8bb5a88a2,265,documentation or comparison
+01-access-point/round-3/seed-43/classes.csv,4da91ec1a6fb14c9c4495b473ca37c89152dca84,786,classification evidence
+01-access-point/round-3/seed-43/comparison.csv,3a29d3d44e12284fcb7c19b19386e038bd156569,204,documentation or comparison
+01-access-point/round-3/seed-43/confusion.csv,3a1ad8aa0badc9c0d94502e456c9243ef313e708,505,classification evidence
+01-access-point/round-3/seed-43/learning.csv,54e229f35b057131822eecd32fbfb78e910bae8e,264,training history
+01-access-point/round-3/seed-43/settings.json,cce6fef552ba8493e40904d68774342db1f23182,1929,documentation or comparison
+01-access-point/round-3/seed-43/test.json,8dd075f4ef63babf516aad5e8ef6255c8ec24da4,1938,classification evidence
+01-access-point/round-3/seed-44/best.pt,cf30639981a47ed55bd340bb6200edd0b5c1e1d3,4193135,clean CNN weights
+01-access-point/round-3/seed-44/checks.json,418c91601c91b78ee4427ee87ee9360bf71d962b,266,documentation or comparison
+01-access-point/round-3/seed-44/classes.csv,6fa5283b3f26e1fbe8e622f2e00d163012f7710f,803,classification evidence
+01-access-point/round-3/seed-44/comparison.csv,0721209e4dc2df89c77d01eb4dcb25ea8deb2370,203,documentation or comparison
+01-access-point/round-3/seed-44/confusion.csv,030fff757f1ac2364bfd606f80020130272d0d1d,519,classification evidence
+01-access-point/round-3/seed-44/learning.csv,e95876c8e1d1fe082fbbc23311fe9f9316613100,506,training history
+01-access-point/round-3/seed-44/settings.json,6b763cb1f11e5ea9efe284632659471398dbde25,1929,documentation or comparison
+01-access-point/round-3/seed-44/test.json,624a6af243197941a2085ba9a441dc650ac60864,1954,classification evidence
+01-access-point/round-3/seed-45/best.pt,1337a09a4b6dcd1b12b21727d866f3b4030b039b,4193135,clean CNN weights
+01-access-point/round-3/seed-45/checks.json,c18368bd913f658f59a4a0c0d9ec885041c7d0b9,265,documentation or comparison
+01-access-point/round-3/seed-45/classes.csv,b7db7258cdaf3dbd6554a7317b5c0dff010cd954,833,classification evidence
+01-access-point/round-3/seed-45/comparison.csv,00968094f22e7a73183a25d0962c0974a1bc8921,204,documentation or comparison
+01-access-point/round-3/seed-45/confusion.csv,2c27af26de2100d114fdfbc2ca92e1522d45eb42,507,classification evidence
+01-access-point/round-3/seed-45/learning.csv,d288e385a3f462dc7641fd2a92245e5a532a0814,344,training history
+01-access-point/round-3/seed-45/settings.json,1ed1a84fbf96b3941f989d0790fc39c6c67e7159,1929,documentation or comparison
+01-access-point/round-3/seed-45/test.json,9dd4a308956e686111e30f5157c374dd94fdb7ea,1985,classification evidence
+01-access-point/round-3/stats.json,91a42991594254e6f1737103d03e3b93c5565636,11718,population and preprocessing
+01-access-point/round-3/test_rows.npy,7f6f544511b2cb1bc6f9e03f7347addcbe18756b,1010112,partition identity
+01-access-point/round-3/train_rows.npy,ca141eddaa91cffb1ae25a046950af25aa38e8cd,3535064,partition identity
+01-access-point/round-3/val_rows.npy,b36d467856db379e6044266e6e7e2dc2d63ccda5,505120,partition identity
+01-access-point/verification.txt,95c65543335095b4bbe975bce036454d15f3fdae,279,documentation or comparison
+01-access-point/verify_results.py,2abc13b313e211a81b1d6a0702d8153413ae4dcc,3623,documentation or comparison
+02-uav/README.md,6f3945aa8f105e0d59fafe72948713d4efee90a8,2409,documentation or comparison
+02-uav/UAV-Final-Report.pdf,9af779ad3ae664b6d33daf72cf1df6c8afe0ec60,47028,documentation or comparison
+02-uav/all-runs.csv,f77fa0c57a2fb277d2e5d288dde0dd864f950cc8,170,documentation or comparison
+02-uav/overview.png,70c4c1ef293d4a074db890d7c14dfe901e29c35f,154826,documentation or comparison
+02-uav/round-1/README.md,29e87d46965a85270355aac4e69f0704ff32c8d4,1972,documentation or comparison
+02-uav/round-1/UAV-Round-1.ipynb,dc7f7b7f57ea782919950cc88893da50353c98d8,27863,preparation or training
+02-uav/round-1/best.pt,9fcedaa1a89f965882e5b50d0a61a760b1af29a1,3670895,clean CNN weights
+02-uav/round-1/checks.json,5a26090d95286b217db1853c1e3f2187f22f4ef0,268,documentation or comparison
+02-uav/round-1/classes.csv,4cc49fc511fe4a79b07e9ed3158dc20f3d55d298,673,classification evidence
+02-uav/round-1/comparison.csv,0095c2011fd3ddb308257a566f1c0ca8d698fb80,222,documentation or comparison
+02-uav/round-1/comparison.png,509c2e3e2f2693d1a7c7a3caf939f3dbd67bb01e,56016,documentation or comparison
+02-uav/round-1/confusion.csv,23dbaed2fa4f57193ac511698862edbf355b92c1,657,classification evidence
+02-uav/round-1/feature_names.json,df517174f2fd95b8d6f458d4e1cee393788b7716,960,documentation or comparison
+02-uav/round-1/label_classes.json,12fbb6df4f5085a6bd810fd552892284fa88328c,202,classification evidence
+02-uav/round-1/learning.csv,5d4fc2c26d1606eb8b91266605c902a9a77224b2,853,training history
+02-uav/round-1/settings.json,2b97ffce1a16fba977814b2bb614daa80486a749,1846,documentation or comparison
+02-uav/round-1/stats.json,ab079074b0b24e4f731e62bbf01f67b4e28ec0df,10659,population and preprocessing
+02-uav/round-1/test.json,ec7a56c67b2c3044f8125cd1cf620638c8bc69ef,1980,classification evidence
+02-uav/round-1/test_rows.npy,acce0bec8edf39a36fc0abcb964b081d3e6768cb,1012512,partition identity
+02-uav/round-1/train_rows.npy,906ce326bdc914673010bda4f9408f6657cdb789,4754840,partition identity
+02-uav/round-1/val_rows.npy,401852fbd5d817b9b0814d6f0db9145d324bc570,1013552,partition identity
+02-uav/round-2/README.md,c2249a966d023b613fc7d79bd4603ed4a951f16a,2411,documentation or comparison
+02-uav/round-2/UAV-Round-2.ipynb,5898fc39799bd8c9c9f097dff23235c52266d537,30029,preparation or training
+02-uav/round-2/best.pt,59d9e8e723352275a0a38553fdd576c8d69cb3a1,3670895,clean CNN weights
+02-uav/round-2/checks.json,aebaac8a5b5bbe52c395728ec60058c0be0d24e3,266,documentation or comparison
+02-uav/round-2/classes.csv,c9406d604eeeb3abf1ca17e3f3a35c3b80dd2d4e,751,classification evidence
+02-uav/round-2/comparison.csv,9588a402b7a4ab8478b1744e9bb9274611d503a5,226,documentation or comparison
+02-uav/round-2/comparison.png,823446b33e9d60dccc5736e55a748b0746b68e10,51337,documentation or comparison
+02-uav/round-2/confusion.csv,fb2668fb4f6813ef57e31814791da5bce4d074ef,662,classification evidence
+02-uav/round-2/feature_names.json,df517174f2fd95b8d6f458d4e1cee393788b7716,960,documentation or comparison
+02-uav/round-2/label_classes.json,12fbb6df4f5085a6bd810fd552892284fa88328c,202,classification evidence
+02-uav/round-2/learning.csv,795f49924db6beab1057ccb1e2c3dfdabc76f55c,392,training history
+02-uav/round-2/settings.json,c84bf0a9ab7f1400fba8cf12312557163a2b2427,1845,documentation or comparison
+02-uav/round-2/stats.json,f3bae670bdee6935ca949f5bde89c0638daa8afa,10658,population and preprocessing
+02-uav/round-2/test.json,943b9d3c740029191c8ef214742fc223e53d5b24,2058,classification evidence
+02-uav/round-2/test_rows.npy,a2b93e13c8afe22d03f97b84deb1ad6c69f5edf9,1356232,partition identity
+02-uav/round-2/train_rows.npy,906ce326bdc914673010bda4f9408f6657cdb789,4754840,partition identity
+02-uav/round-2/val_rows.npy,abc3ece89de7d2c20f2c108077358ebcdd9edb9d,669832,partition identity
+03-gcs/GCS-Final-Report.pdf,8f0002a478e756c53ee4b2f1caf69aaa77d28d6a,45063,documentation or comparison
+03-gcs/GCS-Source-Check.ipynb,657f10b98c3f0902f5df2257f3545e20331c4755,6283,preparation or training
+03-gcs/GCS-source-check.json,ddb4d6074d63baaedfab88ffe3fa6bcc8b52f729,2578,documentation or comparison
+03-gcs/README.md,3ab0d634468f9f744c8b893db713fa00b4c0974e,5648,documentation or comparison
+03-gcs/all-runs.csv,d0309118f2bcf367ea99496637a5731bd14fd6b2,574,documentation or comparison
+03-gcs/diagnose.py,a44bde603f1b7fc3838e684232eef528801f7918,3946,documentation or comparison
+03-gcs/diagnostics.txt,365c9e0ab3bcf7e67302a3b7b21359a446582351,982,documentation or comparison
+03-gcs/investigation.md,e4d66f0a5b10cac061863e06d69045ed776700f1,5207,documentation or comparison
+03-gcs/overview.png,048444f4459f01a15659f5992aaec1061619c143,163728,documentation or comparison
+03-gcs/round-1/GCS-Round-1.ipynb,7f3f204c97ec91b074d0eeea882a816316797c7c,22424,preparation or training
+03-gcs/round-1/README.md,87b96eeafafda2f835a9464e25a9de7d394d71d4,2266,documentation or comparison
+03-gcs/round-1/best.pt,dbf4416bf924b54f04d52302ff050abf0aa6cc93,6289263,clean CNN weights
+03-gcs/round-1/checks.json,e5f1bef01adfbf8b5d6cd8db500411d9adbdea0c,267,documentation or comparison
+03-gcs/round-1/classes.csv,266e6a4357ea002046198d6edb8f243ef69d2037,730,classification evidence
+03-gcs/round-1/comparison.csv,e8c158e1647126fb7378f8dd758e14654557f347,157,documentation or comparison
+03-gcs/round-1/comparison.png,59d9d2b8cd036576b25bfe5767679f59fc820144,61747,documentation or comparison
+03-gcs/round-1/confusion.csv,1d7b7de7a42defb94b6db6bc099a526d5caa1608,434,classification evidence
+03-gcs/round-1/feature_names.json,9c6913095d9ae658e5607cf14a63cb56e8086a97,1179,documentation or comparison
+03-gcs/round-1/label_classes.json,55cf540ef78aa66e8ebe435a6b3f438d5dae3de9,150,classification evidence
+03-gcs/round-1/learning.csv,9d98c79227d5ac54b2d2265a8ed9e197f1f98c5a,549,training history
+03-gcs/round-1/settings.json,81d3493690a407124b2a08c77244149f6b539497,2092,documentation or comparison
+03-gcs/round-1/source_headers.json,cae73198a87bbe7918c27a17038e96413373b4a0,2787,documentation or comparison
+03-gcs/round-1/stats.json,206a4d9f406f7be142de2d36277362c7300ff529,3819,population and preprocessing
+03-gcs/round-1/test.json,3f52cb867f94f60e1bbbef14cbe73836c21f1dcc,1803,classification evidence
+03-gcs/round-1/test_rows.npy,bc9bf94532edff3e9a3c74446c84563a93e868d2,448544,partition identity
+03-gcs/round-1/train_rows.npy,79a8760c1ac9b889ca2152a4037908e363068d79,2094072,partition identity
+03-gcs/round-1/val_rows.npy,ee03da182fc5ded35c58e9a3b3966bc3dd03a7b7,448896,partition identity
+03-gcs/round-2/GCS-Round-2.ipynb,db8d6c5d9e1c774e520eddb920a255a6cea70efe,25391,preparation or training
+03-gcs/round-2/README.md,579ec7ea93a3b2726a13e2fef967c34c04f0a236,2623,documentation or comparison
+03-gcs/round-2/best.pt,3c46469604631228c0c80e119017eb69e594e205,6289263,clean CNN weights
+03-gcs/round-2/checks.json,cb61584c743a894c3e5b2d28cd82a676cbef5cfa,267,documentation or comparison
+03-gcs/round-2/classes.csv,1ebb35d184398caa6c88a72730075b95edf4c576,685,classification evidence
+03-gcs/round-2/comparison.csv,4a00ad7fdc52d6828aa72227c60e4a67d4d0877a,207,documentation or comparison
+03-gcs/round-2/comparison.png,1b6b46e5ea638050a58676a1958c9d39f07c91f9,59998,documentation or comparison
+03-gcs/round-2/confusion.csv,539106bf51d50cd6712c3f5d3afff5090266e90a,437,classification evidence
+03-gcs/round-2/feature_names.json,9c6913095d9ae658e5607cf14a63cb56e8086a97,1179,documentation or comparison
+03-gcs/round-2/label_classes.json,55cf540ef78aa66e8ebe435a6b3f438d5dae3de9,150,classification evidence
+03-gcs/round-2/learning.csv,24b1c9defe446b04843be20f1f183054b141c231,839,training history
+03-gcs/round-2/settings.json,4f020807602593b44d16260c09e73e51931cd794,2092,documentation or comparison
+03-gcs/round-2/source_headers.json,cae73198a87bbe7918c27a17038e96413373b4a0,2787,documentation or comparison
+03-gcs/round-2/stats.json,03c7b06cf3f106067840ed032c1d4a1b0db3ae77,4067,population and preprocessing
+03-gcs/round-2/test.json,37f79c9b57b1ade47c5e1ed778a276092bb913d7,1759,classification evidence
+03-gcs/round-2/test_rows.npy,d51e225dcf8f5605aae3aa38370ba02addf60b94,598360,partition identity
+03-gcs/round-2/train_rows.npy,79a8760c1ac9b889ca2152a4037908e363068d79,2094072,partition identity
+03-gcs/round-2/val_rows.npy,4f42a21245a81a736223595d0aaf1c152a65ed0f,299080,partition identity
+03-gcs/round-3/A/best.pt,143eb341a030e92f02f7d04cb74acf7aa56b067a,6289263,clean CNN weights
+03-gcs/round-3/A/classes.csv,345198340f8420a44eec4f864cdb6682a888038d,685,classification evidence
+03-gcs/round-3/A/confusion.csv,8423f983f730f1e3b4375b39cb28c28fc660abd8,435,classification evidence
+03-gcs/round-3/A/test.json,c0bdfcc5f05f671a7dfe194c9a77fd780a5eef4e,1759,classification evidence
+03-gcs/round-3/A/validation.json,c5e8b7558a4494f0602388a6845bdd26c51ea64f,1696,documentation or comparison
+03-gcs/round-3/A/validation_classes.csv,d52a92dc2e0e77d4f6e4786355c73433a69a58a0,622,classification evidence
+03-gcs/round-3/A/validation_confusion.csv,833df54baf9b834aa9cb13f8ce16a3de683f1eab,430,classification evidence
+03-gcs/round-3/B/best.pt,a72fe9f205145167e357b3d8f381a69e17404631,6289263,clean CNN weights
+03-gcs/round-3/B/classes.csv,fa657045cc82858aba283b55b0ca155963921453,701,classification evidence
+03-gcs/round-3/B/confusion.csv,9a71db60bfdb05988ea697412263545411a7b1a5,435,classification evidence
+03-gcs/round-3/B/test.json,e3878cda921d5189690bbe8211af8b33904a95d9,1774,classification evidence
+03-gcs/round-3/B/validation.json,2081f224a9f145f9836a350d1cfc54b75685c6ec,1711,documentation or comparison
+03-gcs/round-3/B/validation_classes.csv,0fa6bba376e7089f3c88b1c0834873a007caf433,638,classification evidence
+03-gcs/round-3/B/validation_confusion.csv,fa9aac99ddd34c1edfc8e09686a8b7f036288f1f,431,classification evidence
+03-gcs/round-3/C/best.pt,a72fe9f205145167e357b3d8f381a69e17404631,6289263,clean CNN weights
+03-gcs/round-3/C/classes.csv,fa657045cc82858aba283b55b0ca155963921453,701,classification evidence
+03-gcs/round-3/C/confusion.csv,9a71db60bfdb05988ea697412263545411a7b1a5,435,classification evidence
+03-gcs/round-3/C/test.json,e3878cda921d5189690bbe8211af8b33904a95d9,1774,classification evidence
+03-gcs/round-3/C/validation.json,2081f224a9f145f9836a350d1cfc54b75685c6ec,1711,documentation or comparison
+03-gcs/round-3/C/validation_classes.csv,0fa6bba376e7089f3c88b1c0834873a007caf433,638,classification evidence
+03-gcs/round-3/C/validation_confusion.csv,fa9aac99ddd34c1edfc8e09686a8b7f036288f1f,431,classification evidence
+03-gcs/round-3/GCS-Round-3.ipynb,9c4499adb612e2212367e8271da5ffed25308d26,28113,preparation or training
+03-gcs/round-3/README.md,d8f6dddfa8db5b1d715bf28bf6f4b5aded437302,2874,documentation or comparison
+03-gcs/round-3/checkpoints.json,91f29d67648770dc64c510651e9971e394b5a3cf,526,documentation or comparison
+03-gcs/round-3/checks.json,b00c6bba9bd7b48b3f9c18d81dd11f2c3f46f95b,743,documentation or comparison
+03-gcs/round-3/comparison.csv,edf7c05fc64855a7864563e2b571caa9fac0c8b0,335,documentation or comparison
+03-gcs/round-3/comparison.png,e901ea2f17cfdc53a03dd997f5c51347c827387b,89467,documentation or comparison
+03-gcs/round-3/feature_names.json,9c6913095d9ae658e5607cf14a63cb56e8086a97,1179,documentation or comparison
+03-gcs/round-3/label_classes.json,55cf540ef78aa66e8ebe435a6b3f438d5dae3de9,150,classification evidence
+03-gcs/round-3/learning.csv,ed9ca01a3dd4dda90adc3d906b13ca94f666f741,944,training history
+03-gcs/round-3/selection.csv,b682cc8ea7fdfdb7a7207cab6483586730b2908e,754,documentation or comparison
+03-gcs/round-3/settings.json,678ff9cfe5f2abce4f536197d467ba067513cd86,2234,documentation or comparison
+03-gcs/round-3/source_headers.json,cae73198a87bbe7918c27a17038e96413373b4a0,2787,documentation or comparison
+03-gcs/round-3/stats.json,649159e046bc1ab09195b27e32b1535f117fcf4e,4067,population and preprocessing
+03-gcs/round-3/test_rows.npy,d51e225dcf8f5605aae3aa38370ba02addf60b94,598360,partition identity
+03-gcs/round-3/train_rows.npy,79a8760c1ac9b889ca2152a4037908e363068d79,2094072,partition identity
+03-gcs/round-3/val_rows.npy,4f42a21245a81a736223595d0aaf1c152a65ed0f,299080,partition identity
+03-gcs/round-4/42a/A/best.pt,b188648c5a03bae173d2d237fe342b603359cf02,6289263,clean CNN weights
+03-gcs/round-4/42a/A/classes.csv,69394d7c356d79ea059d5e618b51990f63b1c8f4,731,classification evidence
+03-gcs/round-4/42a/A/confusion.csv,e185242e2bf3e857ef5b75309218900c3e8a938c,434,classification evidence
+03-gcs/round-4/42a/A/test.json,0215cd6c64e9cb7d8ed4b801c997433c9917966c,1803,classification evidence
+03-gcs/round-4/42a/A/validation.json,412c1ed3cdd8e361ecfe7d101f0e33dbec4fda77,1727,documentation or comparison
+03-gcs/round-4/42a/A/validation_classes.csv,83fb688e48eed5fc18251c2af705595a69408e4f,654,classification evidence
+03-gcs/round-4/42a/A/validation_confusion.csv,7e010908bb1f32ffa625de9a131045f356fa3096,431,classification evidence
+03-gcs/round-4/42a/checkpoints.json,0bca94e7662d2cbbebdf2cfa97d5407b98288d32,178,documentation or comparison
+03-gcs/round-4/42a/checks.json,349a43b51bb8ea2aac9d3e7be8ad094ca7f6ff80,371,documentation or comparison
+03-gcs/round-4/42a/comparison.csv,94782191656a7eaf7ae89491f8f0292ad8d4ebf2,192,documentation or comparison
+03-gcs/round-4/42a/initial.json,6891c118db00c84f8275ed8927092cf1d7d0f440,91,documentation or comparison
+03-gcs/round-4/42a/learning.csv,0d099219ecfa1db7e3f2492187019b716a913b55,820,training history
+03-gcs/round-4/42a/selection.csv,de53d2ebc1c440c611624d84d7e996ab42374793,312,documentation or comparison
+03-gcs/round-4/42a/settings.json,916385971df6d2204ee1863298e00c86ab07405e,2350,documentation or comparison
+03-gcs/round-4/42b/A/best.pt,db2d779cbbf4e27454e5cf6c6e5495d30b36ebf7,6289263,clean CNN weights
+03-gcs/round-4/42b/A/classes.csv,64f6b87380f8a71e8e773ea97c4674475447a513,685,classification evidence
+03-gcs/round-4/42b/A/confusion.csv,7fa30bed2d8b9ede0d9092ead69e7d22455b5365,436,classification evidence
+03-gcs/round-4/42b/A/test.json,e4cdb6bd43ea95cfc0dd57c02d42044c9e94de72,1757,classification evidence
+03-gcs/round-4/42b/A/validation.json,bad434dd2fdaa0113342f896b6809f979993949c,1674,documentation or comparison
+03-gcs/round-4/42b/A/validation_classes.csv,28ca9089a0654154fa5573012f6de457ed89a522,600,classification evidence
+03-gcs/round-4/42b/A/validation_confusion.csv,b4d53cb0788ab504c14bc35659ca14438491a664,432,classification evidence
+03-gcs/round-4/42b/checkpoints.json,d5f10d84dde73b00f6dfd003da92e715c5583344,178,documentation or comparison
+03-gcs/round-4/42b/checks.json,86c761a30e98cab82b4cc257f6fca74b8f906994,371,documentation or comparison
+03-gcs/round-4/42b/comparison.csv,4d171c9ecabba6978364e27a8769df157cd4ce3c,192,documentation or comparison
+03-gcs/round-4/42b/initial.json,6891c118db00c84f8275ed8927092cf1d7d0f440,91,documentation or comparison
+03-gcs/round-4/42b/learning.csv,0db5b6459ca94cac5b304abc2452304aafa1ff5e,643,training history
+03-gcs/round-4/42b/selection.csv,07d7876d61048209d2651b8ef698381193871eff,314,documentation or comparison
+03-gcs/round-4/42b/settings.json,916385971df6d2204ee1863298e00c86ab07405e,2350,documentation or comparison
+03-gcs/round-4/43/A/best.pt,78888d8b8ed68f7efb33fcd8e22c146463c30fbe,6289263,clean CNN weights
+03-gcs/round-4/43/A/classes.csv,72f268715dab1efcb851177791b6ad9b3f91d032,717,classification evidence
+03-gcs/round-4/43/A/confusion.csv,dde50df33ea37ba782883a6faf608338587e1884,435,classification evidence
+03-gcs/round-4/43/A/test.json,699d6490eeb8eaf72eb6a40a0b2b4823e4c87da8,1789,classification evidence
+03-gcs/round-4/43/A/validation.json,ef387c48c217429130d615aaf882f5c4be1adaad,1726,documentation or comparison
+03-gcs/round-4/43/A/validation_classes.csv,0c266ea71e8c61ec3a20d53fb4a2ffc08e339c14,653,classification evidence
+03-gcs/round-4/43/A/validation_confusion.csv,8a5a5e7ff9cd16b40a20de7f53ffc0c0588e9d71,431,classification evidence
+03-gcs/round-4/43/checkpoints.json,e0914d4b2f7c8b2277516ee604326d8ee88a9d91,180,documentation or comparison
+03-gcs/round-4/43/checks.json,4849e5d00b5aa415d65e8b40a4949d9da81a9cb9,373,documentation or comparison
+03-gcs/round-4/43/comparison.csv,5dd963b9c45d038069832e963bdcf8910e66b5a4,194,documentation or comparison
+03-gcs/round-4/43/initial.json,7be90520f82bfc21443a878575a8da1e8226ab2a,91,documentation or comparison
+03-gcs/round-4/43/learning.csv,f2d3e2173c1dab8d2f96806b2257ef0dbe50b61f,999,training history
+03-gcs/round-4/43/selection.csv,da34ceeaac7eb38c8f650f6db3115e207d0287fc,315,documentation or comparison
+03-gcs/round-4/43/settings.json,88bd5d7589bd31451828b100f70a9a84284ab386,2350,documentation or comparison
+03-gcs/round-4/44/A/best.pt,003b69bfd65c9557908ba0ec63c0d027f1c88a03,6289263,clean CNN weights
+03-gcs/round-4/44/A/classes.csv,da275dbd1ce8b70d7d8bf7d576c0b62f760452a1,715,classification evidence
+03-gcs/round-4/44/A/confusion.csv,07f2d7ae94875c9c01a87b9fdb9c8eaeb6a04525,435,classification evidence
+03-gcs/round-4/44/A/test.json,7b0316b12576669146d3fe814e17134d1adc8f70,1787,classification evidence
+03-gcs/round-4/44/A/validation.json,2aec9ced2c0ba7ee4292e87af8a2e9de7346f7bf,1739,documentation or comparison
+03-gcs/round-4/44/A/validation_classes.csv,2a259c55ac9f745d4a4d7cdfc702194a923a18e1,665,classification evidence
+03-gcs/round-4/44/A/validation_confusion.csv,0336a16122a2cef28b54667fd81da0f8e6fd6a26,430,classification evidence
+03-gcs/round-4/44/checkpoints.json,9cdd58c3382a2ce7b016e070119322e821b396f1,179,documentation or comparison
+03-gcs/round-4/44/checks.json,2f62a3b1db989b84f637ece06a860ef72978439b,372,documentation or comparison
+03-gcs/round-4/44/comparison.csv,e71ad5c68e4e246379785feb6488296275d50397,194,documentation or comparison
+03-gcs/round-4/44/initial.json,728f846a0cf9a9ea2567c63e2c275febcb6060f1,91,documentation or comparison
+03-gcs/round-4/44/learning.csv,4c83eddefe223daa78e1834de5cf95344777d003,1244,training history
+03-gcs/round-4/44/selection.csv,01a21ade47fcb0003a6d6d57b4c291d8fc16e6d7,314,documentation or comparison
+03-gcs/round-4/44/settings.json,044a3b530a2dcd9277752db1fbcfec9c22a955c1,2350,documentation or comparison
+03-gcs/round-4/45/A/best.pt,190c3c085b51767d9fa1894d49ec37fbc4f15c51,6289263,clean CNN weights
+03-gcs/round-4/45/A/classes.csv,94f1a6fb92ac226a3a193d65bf20b416c7896884,625,classification evidence
+03-gcs/round-4/45/A/confusion.csv,a23427d0fbed7fd1dda093292be0c473d7a76147,437,classification evidence
+03-gcs/round-4/45/A/test.json,2e212b3f41cc219e8e04a0045eaf5b3b663f066b,1699,classification evidence
+03-gcs/round-4/45/A/validation.json,5143ba66a94d050d8902838c2455cb7f7a8991cb,1726,documentation or comparison
+03-gcs/round-4/45/A/validation_classes.csv,d4cf892879f8767a79845997fa9acf61c49f8da5,653,classification evidence
+03-gcs/round-4/45/A/validation_confusion.csv,9cc68aa68d98d84710d05adfa7394f55342be377,430,classification evidence
+03-gcs/round-4/45/checkpoints.json,b27fea5af8d54aeb93624578401984c51c28cedb,180,documentation or comparison
+03-gcs/round-4/45/checks.json,cbfff3c887140beb6f7192948a0f72739c5a36c0,373,documentation or comparison
+03-gcs/round-4/45/comparison.csv,6014e668d080c9bc62fb51045e3ed1eabcae24ad,194,documentation or comparison
+03-gcs/round-4/45/initial.json,bd6e907846803ef137f27038e710a3a6651c8df9,91,documentation or comparison
+03-gcs/round-4/45/learning.csv,40eed704b219b207410b0fd80ee5320a76ba88b0,998,training history
+03-gcs/round-4/45/selection.csv,210cf76a942494eb085b7554fb2028e1e403deb0,315,documentation or comparison
+03-gcs/round-4/45/settings.json,ca59925e51f56f869a3cc687682a4f6b4cb76ce9,2350,documentation or comparison
+03-gcs/round-4/GCS-Round-4.ipynb,ac8fc2af341d91b186a027caa72e92e8273f133c,33185,preparation or training
+03-gcs/round-4/README.md,a6d48da77d8ec0e95b75190c68831b6bb11a3936,2229,documentation or comparison
+03-gcs/round-4/across_seeds.csv,aba1a054a3b774b47d159ba301ac6147d4be71a2,456,documentation or comparison
+03-gcs/round-4/comparison.png,04fc54a4f33be479ac40f2ce01e0a07b56446a22,105479,documentation or comparison
+03-gcs/round-4/feature_names.json,9c6913095d9ae658e5607cf14a63cb56e8086a97,1179,documentation or comparison
+03-gcs/round-4/label_classes.json,55cf540ef78aa66e8ebe435a6b3f438d5dae3de9,150,classification evidence
+03-gcs/round-4/repeat_42.json,13ad641b8d20070003025bc1ddd42a88ac67bb07,288,documentation or comparison
+03-gcs/round-4/runs.csv,9d556780308300445fb9e4f3e1edc1ae9b37d89b,765,documentation or comparison
+03-gcs/round-4/source_headers.json,cae73198a87bbe7918c27a17038e96413373b4a0,2787,documentation or comparison
+03-gcs/round-4/stats.json,01d2cfbc1a25b7127297662419d47187ab29d465,4067,population and preprocessing
+03-gcs/round-4/test_rows.npy,d51e225dcf8f5605aae3aa38370ba02addf60b94,598360,partition identity
+03-gcs/round-4/train_rows.npy,79a8760c1ac9b889ca2152a4037908e363068d79,2094072,partition identity
+03-gcs/round-4/val_rows.npy,4f42a21245a81a736223595d0aaf1c152a65ed0f,299080,partition identity
+04-difs/01-access-point/AP-DIFS-1.ipynb,4355b003b2bd2958491612b5e27586d3286e907f,26958,attribution and feature selection
+04-difs/01-access-point/AP-DIFS-2.ipynb,d571c70c402c56345516f9e1c74f3f2d39edaceb,38320,attribution and feature selection
+04-difs/01-access-point/README.md,2696f27e44648bc46c3b0cf11c0aa9778370c539,4147,attribution and feature selection
+04-difs/01-access-point/colab/README.md,023e865badf31273733fec530c00ffc4785dcda3,1336,attribution and feature selection
+04-difs/01-access-point/colab/checks.json,763321ba578f97a82698c215d33baeb0bac40eca,493,attribution and feature selection
+04-difs/01-access-point/colab/comparison.csv,67b3a610ac9b1de604e694a45d8886192c62afbc,1738,attribution and feature selection
+04-difs/01-access-point/colab/excluded.csv,4199623626ed0ff0b2842c27dbed6db62304fb3f,367,attribution and feature selection
+04-difs/01-access-point/colab/lime.csv,b5c3f941d7fd19719b66b88fbfed55cec9869f39,25578,attribution and feature selection
+04-difs/01-access-point/colab/mpi.csv,7b838db743eafbcb6e803d27d3a15122fc058070,1082,attribution and feature selection
+04-difs/01-access-point/colab/mpi.png,a1906771a594378e9023ea0ed49b6a6635c1b43b,60299,attribution and feature selection
+04-difs/01-access-point/colab/sample.csv,3853da4a650f44ed5104a545b38dd7d75a444fc9,5806,attribution and feature selection
+04-difs/01-access-point/phase-2/README.md,95b7ba8827d2305afeda655ccd29473c67221d2b,2124,attribution and feature selection
+04-difs/01-access-point/phase-2/checks.json,57f5cdad7b4e2f5884090566fe4ce8190df49505,514,attribution and feature selection
+04-difs/01-access-point/phase-2/clusters.csv,6089b98d5ca9ca587f0e01eb80f99f006513e59a,413,attribution and feature selection
+04-difs/01-access-point/phase-2/excluded.csv,4199623626ed0ff0b2842c27dbed6db62304fb3f,367,attribution and feature selection
+04-difs/01-access-point/phase-2/mpi.csv,7b838db743eafbcb6e803d27d3a15122fc058070,1082,attribution and feature selection
+04-difs/01-access-point/phase-2/ranking.csv,ab253528fefd64d199f6637e81f68c6f88e80dcd,3735,attribution and feature selection
+04-difs/01-access-point/phase-2/ranking.png,9df306539e59d2c5b020a5f37d2a8a6706eee31a,63104,attribution and feature selection
+04-difs/01-access-point/phase-2/sample.csv,3853da4a650f44ed5104a545b38dd7d75a444fc9,5806,attribution and feature selection
+04-difs/01-access-point/phase-2/top10.csv,331e049f92d83fe9fa6cf376136384b59ac7c00b,1480,attribution and feature selection
+04-difs/01-access-point/preliminary/checks.json,4fe59ef0a6080b3c27ff1390838ee26ae252c417,490,attribution and feature selection
+04-difs/01-access-point/preliminary/mpi.csv,32cfcaf93bd4ab357811f629347e8ac2c1542ca8,1093,attribution and feature selection
+04-difs/01-access-point/prepare_inputs.py,fbaa407dfb47bd6b7249e1320840e8f6fb258dd1,1013,attribution and feature selection
+04-difs/01-access-point/results/checks.json,f674a18fab121fd318a80da047ecba1f3a59e369,493,attribution and feature selection
+04-difs/01-access-point/results/excluded.csv,4199623626ed0ff0b2842c27dbed6db62304fb3f,367,attribution and feature selection
+04-difs/01-access-point/results/lime.csv,7a5ece3d6c40554fcb8fd86a6bb12b30fc52cedb,26089,attribution and feature selection
+04-difs/01-access-point/results/mpi.csv,90e3edbf15627f5a0a71017f5e0a6296f850e222,1088,attribution and feature selection
+04-difs/01-access-point/results/mpi.png,f83eec72ea0d69a4be9a084b1398fb1c45cff593,60299,attribution and feature selection
+04-difs/01-access-point/results/sample.csv,3853da4a650f44ed5104a545b38dd7d75a444fc9,5806,attribution and feature selection
+04-difs/02-uav/README.md,d69ac0f714ad19461edb39273df70ab8eb104d87,1793,attribution and feature selection
+04-difs/02-uav/UAV-DIFS.ipynb,b5388d37ca57d8a6cb64c842d90ee6166398b2fe,36466,attribution and feature selection
+04-difs/02-uav/colab/README.md,44cffe5cd07e741b3ca64b419a7fe016997cf49f,2760,attribution and feature selection
+04-difs/02-uav/colab/checks.json,39fa758141bb52e7f4b5092016312fd230a588bc,1197,attribution and feature selection
+04-difs/02-uav/colab/clusters.csv,1e5efdcce49bb414c6b1b494cc83c20eb1f5867c,498,attribution and feature selection
+04-difs/02-uav/colab/comparison.csv,71cd4f15aaeb455967196f488a704ab03208b324,2133,attribution and feature selection
+04-difs/02-uav/colab/excluded.csv,2998463c15c3a81e79bc4a37c78ca3baa6be96b9,275,attribution and feature selection
+04-difs/02-uav/colab/lime.csv,d8897cb831e3417537203f0f249bf7fc9dc8a3ec,29786,attribution and feature selection
+04-difs/02-uav/colab/local-comparison.csv,8c97f4435920957f346dee81e696e81d9d03ef09,1170,attribution and feature selection
+04-difs/02-uav/colab/mpi.csv,92300e656230f43b510c19a1817ddc29ba4ae955,1033,attribution and feature selection
+04-difs/02-uav/colab/mpi.png,b35990ca181f2d9b0869a7d4200ef8c878860a64,61971,attribution and feature selection
+04-difs/02-uav/colab/ranking.csv,4cc9a8dc9fa9b7c8e56f941f7a1aad335ae947a3,3427,attribution and feature selection
+04-difs/02-uav/colab/ranking.png,27b368d72b32e5026bb43819290b4d69ecfff28a,65655,attribution and feature selection
+04-difs/02-uav/colab/sample.csv,d5483044b715d64233626b3a6818bd6065b4c3dd,6908,attribution and feature selection
+04-difs/02-uav/colab/top10.csv,371b0b8e3b3b36da674a879210763f1682ff2eb3,1468,attribution and feature selection
+04-difs/03-gcs/GCS-DIFS.ipynb,068008cf0788a782de616e8c91c807d84ef01650,33650,attribution and feature selection
+04-difs/03-gcs/README.md,7b3ba9c1e468060e1e99b61e47bf42349c2ee09e,1813,attribution and feature selection
+04-difs/03-gcs/colab/README.md,287998c9b7f77c8b38bd6050b4e1d5a537c5272e,2410,attribution and feature selection
+04-difs/03-gcs/colab/checks.json,b267c721173341b3d7d4ca0d876d1a0f630e2fb6,1305,attribution and feature selection
+04-difs/03-gcs/colab/clusters.csv,f73798044ca2483a339d7f0c7efdf5a2ea781210,376,attribution and feature selection
+04-difs/03-gcs/colab/comparison.csv,2d656ab654d2f0b049321a05a51223842fc7a9a4,6633,attribution and feature selection
+04-difs/03-gcs/colab/excluded.csv,2f60983ac8d1996bfbf378d2b775bb5832bac57c,89,attribution and feature selection
+04-difs/03-gcs/colab/lime.csv,3fc83c018b86e7b5bb79e8a380a6f0c40a849efe,60344,attribution and feature selection
+04-difs/03-gcs/colab/local-comparison.csv,9720c56150467cc1629778bd51615bb7306a1605,682,attribution and feature selection
+04-difs/03-gcs/colab/mpi.csv,4599eb4cd6dda73116d5e880ce53153f451ea02d,2409,attribution and feature selection
+04-difs/03-gcs/colab/mpi.png,85d3b2ebcda0029070efea2e2f12c9558b630615,40776,attribution and feature selection
+04-difs/03-gcs/colab/ranking.csv,0db22f79399c51e7ac81930f0691cd24d76f6e55,9833,attribution and feature selection
+04-difs/03-gcs/colab/ranking.png,c5176c6e7f8a4ae54bfae061cb0dc075891cd774,43601,attribution and feature selection
+04-difs/03-gcs/colab/sample.csv,3e5bdaa4491783c16b4264eff902ffbfe4294781,4089,attribution and feature selection
+04-difs/03-gcs/colab/top10.csv,0d5583f1f0a48529f60e860e3dfe178efda8f855,1402,attribution and feature selection
