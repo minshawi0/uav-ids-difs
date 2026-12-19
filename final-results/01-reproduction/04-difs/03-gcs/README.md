@@ -1,5 +1,7 @@
 # GCS · Combined DIFS notebook
 
+[Verified Colab results](colab/README.md) · All 76 ranks matched the reference run.
+
 [Open both phases in Colab](https://colab.research.google.com/github/minshawi0/uav-ids-difs/blob/main/final-results/01-reproduction/04-difs/03-gcs/GCS-DIFS.ipynb) · [Selected Round 4 model](../../03-gcs/round-4/README.md)
 
 Use a fresh CPU session. The [notebook](GCS-DIFS.ipynb) downloads the pinned 42a checkpoint and reads the GCS workbook from Figshare file 48745870. It requests just the needed archive ranges when supported. It also accepts the verified GCS-Round-4-inputs.zip if already present. No CNN training is involved.

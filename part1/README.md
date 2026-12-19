@@ -1,6 +1,6 @@
 # Part 1 · Clean CNN baseline
 
-[GCS DIFS · Run both phases in Colab](https://colab.research.google.com/github/minshawi0/uav-ids-difs/blob/main/final-results/01-reproduction/04-difs/03-gcs/GCS-DIFS.ipynb)
+[Verified GCS DIFS results](../final-results/01-reproduction/04-difs/03-gcs/colab/README.md) · [GCS DIFS · Run both phases in Colab](https://colab.research.google.com/github/minshawi0/uav-ids-difs/blob/main/final-results/01-reproduction/04-difs/03-gcs/GCS-DIFS.ipynb)
 
 [Verified UAV DIFS results](../final-results/01-reproduction/04-difs/02-uav/colab/README.md) using the Round 2 checkpoint.
 
