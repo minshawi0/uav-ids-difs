@@ -2,7 +2,7 @@
 
 ## UAV Round 1 · Clean CNN
 
-[Open UAV Round 1 in Colab](https://colab.research.google.com/github/minshawi0/uav-ids-difs/blob/fix/audited-uav-ap-splits/part1/UAV-Round-1.ipynb) · [Notebook file](UAV-Round-1.ipynb)
+[Open UAV Round 1 in Colab](https://colab.research.google.com/github/minshawi0/uav-ids-difs/blob/main/part1/UAV-Round-1.ipynb) · [Notebook file](UAV-Round-1.ipynb)
 
 Use a T4 GPU. Section 3 downloads and checks the UAV data automatically. The 70/15/15 split uses seed 42, 44 inputs including identifiers and 13 classes. All three partitions match the saved data exactly after filtering duplicates. Training starts in section 4 with Table 8 settings. Save the ZIP in section 5.
 
@@ -10,13 +10,13 @@ The test set has 126,548 rows. Table 9 reports 169,482. Round 1 follows the writ
 
 ## AP Round 3 · Repeatability
 
-[Open AP Round 3 in Colab](https://colab.research.google.com/github/minshawi0/uav-ids-difs/blob/fix/audited-uav-ap-splits/part1/AP-Round-3.ipynb) · [Notebook file](AP-Round-3.ipynb)
+[Open AP Round 3 in Colab](https://colab.research.google.com/github/minshawi0/uav-ids-difs/blob/main/part1/AP-Round-3.ipynb) · [Notebook file](AP-Round-3.ipynb)
 
 Use a GPU runtime. The notebook downloads AP data, verifies the exact Round 2 train, validation and test row indices, then trains three fresh CNNs using seeds 43, 44 and 45. Split seed 42 and the Table 8 settings stay fixed. Download one ZIP from section 5. Report all three scores, their mean and spread. Keep Round 2 separate. This checks training stability on one split. It does not establish the authors’ row assignments or complete the DIFS and robustness stages.
 
 ## AP Round 2 · 20% test
 
-[Open AP Round 2 in Colab](https://colab.research.google.com/github/minshawi0/uav-ids-difs/blob/fix/audited-uav-ap-splits/part1/AP-Round-2.ipynb) · [Notebook file](AP-Round-2.ipynb)
+[Open AP Round 2 in Colab](https://colab.research.google.com/github/minshawi0/uav-ids-difs/blob/main/part1/AP-Round-2.ipynb) · [Notebook file](AP-Round-2.ipynb)
 
 This separate notebook downloads the original AP CSV archive and verifies the CSV hash. No prior ZIP is required. Use a fresh runtime. It draws the 20% stratified test set first, then divides the remaining records into training and validation. Seed 42 and Table 8 settings are unchanged. The row assignments change, so this tests sensitivity to the split. It cannot confirm which records the authors used.
 
@@ -26,7 +26,7 @@ This separate notebook downloads the original AP CSV archive and verifies the CS
 
 ## Round 1 · 15% test
 
-[Open Part1.ipynb in Colab](https://colab.research.google.com/github/minshawi0/uav-ids-difs/blob/fix/audited-uav-ap-splits/part1/Part1.ipynb) · [Original study](https://doi.org/10.3390/drones10070503)
+[Open Part1.ipynb in Colab](https://colab.research.google.com/github/minshawi0/uav-ids-difs/blob/main/part1/Part1.ipynb) · [Original study](https://doi.org/10.3390/drones10070503)
 
 Use a browser and a Google account. If GitHub access is restricted, download Part1.ipynb from this folder and use File → Upload notebook in Colab. Get the unchanged UAV-NIDD-verified.zip from the project owner. Do not unzip it. A GPU is optional. Select Runtime → Change runtime type and choose a GPU if available.
 

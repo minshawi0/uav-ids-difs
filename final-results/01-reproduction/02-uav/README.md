@@ -2,7 +2,7 @@
 
 ## UAV Round 1 · Clean CNN
 
-[Open UAV Round 1 in Colab](https://colab.research.google.com/github/minshawi0/uav-ids-difs/blob/fix/audited-uav-ap-splits/part1/UAV-Round-1.ipynb) · [Notebook file](round-1/UAV-Round-1.ipynb)
+[Open UAV Round 1 in Colab](https://colab.research.google.com/github/minshawi0/uav-ids-difs/blob/main/part1/UAV-Round-1.ipynb) · [Notebook file](round-1/UAV-Round-1.ipynb)
 
 Use a T4 GPU. Section 3 downloads and checks the UAV data automatically. The 70/15/15 split uses seed 42, 44 inputs including identifiers and 13 classes. All three partitions match the saved data exactly after filtering duplicates. Training starts in section 4 with Table 8 settings. Save the ZIP in section 5.
 
