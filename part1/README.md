@@ -1,5 +1,17 @@
 # Part 1 · Clean CNN baseline
 
+## AP Round 2 · 20% test
+
+[Open AP Round 2 in Colab](https://colab.research.google.com/github/minshawi0/uav-ids-difs/blob/fix/audited-uav-ap-splits/part1/AP-Round-2.ipynb) · [Notebook file](AP-Round-2.ipynb)
+
+This separate notebook downloads the original AP CSV archive and verifies the CSV hash. No prior ZIP is required. Use a fresh runtime. It draws the 20% stratified test set first, then divides the remaining records into training and validation. Seed 42 and Table 8 settings are unchanged. The row assignments change, so this tests sensitivity to the split. It cannot confirm which records the authors used.
+
+| Training | Validation | Test |
+|---:|---:|---:|
+| 441,867 (70%) | 63,124 (10%) | 126,248 (20%) |
+
+## Round 1 · 15% test
+
 [Open Part1.ipynb in Colab](https://colab.research.google.com/github/minshawi0/uav-ids-difs/blob/fix/audited-uav-ap-splits/part1/Part1.ipynb) · [Original study](https://doi.org/10.3390/drones10070503)
 
 Use a browser and a Google account. If GitHub access is restricted, download Part1.ipynb from this folder and use File → Upload notebook in Colab. Get the unchanged UAV-NIDD-verified.zip from the project owner. Do not unzip it. A GPU is optional. Select Runtime → Change runtime type and choose a GPU if available.
@@ -7,7 +19,7 @@ Use a browser and a Google account. If GitHub access is restricted, download Par
 1. Start with **ap / keep-ids / table8**. Run the cells in order and upload the data ZIP at step 2.
 2. Record the training, validation and test counts. Expect 441,867 / 94,686 / 94,686 for AP or 594,339 / 126,678 / 126,548 for UAV on this profile.
 3. Save the output ZIP before ending your session. The notebook shows two charts and prints the comparison. Check classes.csv for rare classes and confusion.csv for errors. Rows represent true labels.
-4. Stay on AP for Round 2. The current notebook uses the original 15% test set. A new split must be prepared before training again.
+4. For AP Round 2, switch to the separate notebook above.
 5. Leave the reduced feature set and UAV runs for later.
 
 ## Decisions to keep in the research log
@@ -23,7 +35,8 @@ The source inputs remain unchanged. A new run checks the file hashes and split o
 - [x] Test the new batch size on AP and UAV for one epoch.
 - [x] [Experiment 1 · AP Table 8 with identifiers retained](runs/ap-keep-ids-table8-35be786e/README.md) — 96.85% accuracy and 0.9699 macro F1. Verified on 94,686 test rows.
 - [x] [Round 1 summary for presentation](runs/ap-keep-ids-table8-35be786e/AP-Round-1.pdf)
-- [ ] AP Round 2 · Rebuild the split with 20% for testing, refit preprocessing on training rows, and keep the CNN settings unchanged.
+- [x] AP Round 2 · Prepare and verify the 20% test split and refit preprocessing.
+- [ ] AP Round 2 · Run the Table 8 schedule in Colab and record the results.
 - [ ] Later · Save the UAV Table 8 run with identifiers retained.
 - [ ] Save the matching audited runs and compare per-class support and macro F1.
 - [ ] Resolve the discrepancies in settings, splits, shifted fields and GCS source.
