@@ -2,6 +2,14 @@
 
 Updated 2026-12-19. Repository [minshawi0/uav-ids-difs](https://github.com/minshawi0/uav-ids-difs), branch `main`. Source [Drones 2026, 10, 503](https://www.mdpi.com/2504-446X/10/7/503).
 
+## Latest milestone — Kaggle GPU results (supersedes earlier stopping point)
+
+AP FGSM GPU hardening completed 16 epochs (early stopping; epoch 11 selected on minimum weighted clean validation loss). Original and hardened clean held-out counts are 121,189 and 121,322 of 126,248, respectively. Both downloaded archives passed CRC; their checkpoint hash, ordered original clean CSV digest, paired coverage, flags and repository scorer agree. FGSM-trained model: FGSM conditional robustness 45.497931%, ASR 54.502069%; BIM cross-family conditional robustness 41.803630%, ASR 58.196370%. The prior initial CPU label policy is unverified. Do not mark the cross-family BIM evaluation as a BIM-trained condition; 3/36 family-matched independent results, one supplementary cross-family result. No claim of real-world functional validity. Evidence and exact executed GPU script saved in the robustness folder after authorization; binary checkpoints are retained in the user’s private archive.
+
+Next: use [Kaggle automation](../final-results/01-reproduction/independent/robustness/KAGGLE-AUTOMATION.md) with the pinned AP manifest for the BIM-only queue, skipping prior initial evaluation. Runner syntax checked, not yet run on GPU. Prepare and verify UAV/GCS cohorts before their full-input queues; DIFS-specific 24 conditions remain gated on an agreed offline protocol. Preserve the negative result and all prior evidence.
+
+Earlier milestones below are historical, not current stopping instructions.
+
 ## Permanent research decisions
 
 - Part A independently reproduces the paper's general methodology and scientific findings. Comparable results are the goal. Exact private implementation details, architectures, seeds and feature identities are unnecessary unless differences invalidate the comparison.
