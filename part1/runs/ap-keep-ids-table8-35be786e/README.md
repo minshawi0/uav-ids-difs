@@ -1,4 +1,10 @@
-# Experiment 1 · Access Point clean CNN
+# Round 1 · Access Point (UAV2-IDS)
+
+[One-page summary](AP-Round-1.pdf) · [Record counts](AP-support.csv)
+
+**Close match.** Our accuracy was slightly higher and macro F1 was almost identical. We used the same overall number of records. We followed the written instruction to test 15%, but the paper’s results table shows 20%.
+
+**Round 2 stays on Access Point.** A count check using a 20% stratified test split at seed 42 matched every class count in Table 10. This does not identify the authors’ exact records. No second model has been trained yet. The reduced-feature cleanup was not used in Round 1.
 
 **Completed 19 December 2026** · Table 8 settings · Original columns retained · Seed 42
 

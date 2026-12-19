@@ -7,8 +7,8 @@ Use a browser and a Google account. If GitHub access is restricted, download Par
 1. Start with **ap / keep-ids / table8**. Run the cells in order and upload the data ZIP at step 2.
 2. Record the training, validation and test counts. Expect 441,867 / 94,686 / 94,686 for AP or 594,339 / 126,678 / 126,548 for UAV on this profile.
 3. Save the output ZIP before ending your session. The notebook shows two charts and prints the comparison. Check classes.csv for rare classes and confusion.csv for errors. Rows represent true labels.
-4. Change the scenario to **uav**, execute the settings cell again, then repeat steps 5 and 6 in the notebook. No need to upload again in the same session.
-5. Repeat both with **audited** to measure sensitivity to preprocessing. These splits have different row populations and feature counts. Do not attribute a score difference solely to the model.
+4. Stay on AP for Round 2. The current notebook uses the original 15% test set. A new split must be prepared before training again.
+5. Leave the reduced feature set and UAV runs for later.
 
 ## Decisions to keep in the research log
 
@@ -22,7 +22,9 @@ The source inputs remain unchanged. A new run checks the file hashes and split o
 - [x] Preserve earlier one-epoch results and record published support and macro F1.
 - [x] Test the new batch size on AP and UAV for one epoch.
 - [x] [Experiment 1 · AP Table 8 with identifiers retained](runs/ap-keep-ids-table8-35be786e/README.md) — 96.85% accuracy and 0.9699 macro F1. Verified on 94,686 test rows.
-- [ ] Experiment 2 · Save the UAV Table 8 run with identifiers retained.
+- [x] [Round 1 summary for presentation](runs/ap-keep-ids-table8-35be786e/AP-Round-1.pdf)
+- [ ] AP Round 2 · Rebuild the split with 20% for testing, refit preprocessing on training rows, and keep the CNN settings unchanged.
+- [ ] Later · Save the UAV Table 8 run with identifiers retained.
 - [ ] Save the matching audited runs and compare per-class support and macro F1.
 - [ ] Resolve the discrepancies in settings, splits, shifted fields and GCS source.
 - [ ] Recompute DIFS on eligible finalized models and document remaining robustness evaluation separately.
