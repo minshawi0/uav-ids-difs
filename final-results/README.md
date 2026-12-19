@@ -4,7 +4,7 @@
 
 | Project part | Question | Status |
 |---|---|---|
-| [A · Reproduce the paper](01-reproduction/README.md) | Can we reproduce the authors’ results on the same datasets? | AP partially reproduced. [UAV Round 1 verified](01-reproduction/02-uav/round-1/README.md) on a smaller test set |
+| [A · Reproduce the paper](01-reproduction/README.md) | Can we reproduce the authors’ results on the same datasets? | AP partially reproduced. [UAV Round 2](01-reproduction/02-uav/round-2/README.md) matches both rounded scores with 31 extra test rows |
 | [B · Compare supervised models](02-supervised-learning/README.md) | Which classifier performs better with the same inputs? | Planned |
 | [C · Compare feature selection](03-feature-selection/README.md) | Which method identifies the most useful inputs? | Planned |
 

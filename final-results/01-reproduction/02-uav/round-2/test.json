@@ -1,0 +1,93 @@
+{
+  "Brute-Force": {
+    "precision": 1.0,
+    "recall": 0.9989529981040777,
+    "f1-score": 0.999476224855254,
+    "support": 35339.0
+  },
+  "DDoS": {
+    "precision": 0.9999742287967425,
+    "recall": 0.9999226903749516,
+    "f1-score": 0.9999484589217607,
+    "support": 38805.0
+  },
+  "De-authentication": {
+    "precision": 0.7361572535991141,
+    "recall": 0.9062713019768235,
+    "f1-score": 0.8124045218454018,
+    "support": 2934.0
+  },
+  "DoS": {
+    "precision": 0.8541666666666666,
+    "recall": 1.0,
+    "f1-score": 0.9213483146067416,
+    "support": 246.0
+  },
+  "Fake Landing": {
+    "precision": 0.49065800162469536,
+    "recall": 1.0,
+    "f1-score": 0.6583106267029972,
+    "support": 4832.0
+  },
+  "GPS Jamming": {
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1-score": 1.0,
+    "support": 8357.0
+  },
+  "ICMP Flooding": {
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1-score": 1.0,
+    "support": 9551.0
+  },
+  "MITM": {
+    "precision": 0.9994111412083383,
+    "recall": 0.8360591133004927,
+    "f1-score": 0.9104661767072582,
+    "support": 30450.0
+  },
+  "Normal": {
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1-score": 1.0,
+    "support": 1278.0
+  },
+  "Reconnaissance": {
+    "precision": 0.0,
+    "recall": 0.0,
+    "f1-score": 0.0,
+    "support": 1.0
+  },
+  "Replay": {
+    "precision": 0.9400617011899515,
+    "recall": 0.8173979689595708,
+    "f1-score": 0.8744491134570053,
+    "support": 5219.0
+  },
+  "Scanning": {
+    "precision": 0.9994487320837927,
+    "recall": 1.0,
+    "f1-score": 0.9997242900468707,
+    "support": 1813.0
+  },
+  "UDP Flooding": {
+    "precision": 1.0,
+    "recall": 0.9987291449426486,
+    "f1-score": 0.9993641684464516,
+    "support": 30688.0
+  },
+  "accuracy": 0.9628347088423896,
+  "macro avg": {
+    "precision": 0.8476829019360999,
+    "recall": 0.8890256321275819,
+    "f1-score": 0.8596532227376724,
+    "support": 169513.0
+  },
+  "weighted avg": {
+    "precision": 0.9787339119356042,
+    "recall": 0.9628347088423896,
+    "f1-score": 0.9667053647941047,
+    "support": 169513.0
+  }
+}

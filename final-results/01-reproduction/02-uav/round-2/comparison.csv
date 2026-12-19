@@ -1,0 +1,4 @@
+source,test_rows,accuracy,macro_f1
+"Paper (Table 9, different size)",169482,0.96,0.86
+UAV Round 1 (15% test),126548,0.9662815690488984,0.9526558586391332
+UAV Round 2 (best epoch 4),169513,0.9628347088423896,0.8596532227376724
