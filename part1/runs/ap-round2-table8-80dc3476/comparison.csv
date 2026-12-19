@@ -1,0 +1,4 @@
+source,test_rows,accuracy,macro_f1
+Paper (Table 10),126248,0.96,0.97
+AP Round 1 (15% test),94686,0.96851699300847,0.969900174548426
+AP Round 2 (best epoch 1),126248,0.9599280780685635,0.9463262531786014

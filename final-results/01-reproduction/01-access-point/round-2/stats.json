@@ -1,0 +1,479 @@
+{
+  "schema": 2,
+  "key": "ap",
+  "seed": 42,
+  "split": "random",
+  "keep_ids": true,
+  "round": 2,
+  "rows_saved": {
+    "train": 441867,
+    "val": 63124,
+    "test": 126248
+  },
+  "support": {
+    "train": {
+      "Brute-Force": 120756,
+      "De-authentication": 108841,
+      "Normal": 90679,
+      "Scanning": 49223,
+      "DDoS": 22114,
+      "Fake Landing": 17209,
+      "DoS": 16529,
+      "Evil Twin": 7024,
+      "Replay": 5967,
+      "MITM": 3511,
+      "Reconnaissance": 14
+    },
+    "val": {
+      "Brute-Force": 17251,
+      "De-authentication": 15549,
+      "Normal": 12954,
+      "Scanning": 7032,
+      "DDoS": 3159,
+      "Fake Landing": 2458,
+      "DoS": 2361,
+      "Evil Twin": 1003,
+      "Replay": 853,
+      "MITM": 502,
+      "Reconnaissance": 2
+    },
+    "test": {
+      "Brute-Force": 34502,
+      "De-authentication": 31098,
+      "Normal": 25908,
+      "Scanning": 14064,
+      "DDoS": 6318,
+      "Fake Landing": 4917,
+      "DoS": 4722,
+      "Evil Twin": 2007,
+      "Replay": 1705,
+      "MITM": 1003,
+      "Reconnaissance": 4
+    }
+  },
+  "input_sha256": "0bb302fc1aeea8b0087adfbd8b11f4d1a7b58ff32da1a9e0df6ca9b93f89f603",
+  "columns": {
+    "frame.encap_type": {
+      "parse_share": 1.0,
+      "junk": 0,
+      "missing": 0,
+      "near_threshold": false,
+      "consider_indicator": false,
+      "dropped": null
+    },
+    "frame.len": {
+      "parse_share": 1.0,
+      "junk": 0,
+      "missing": 0,
+      "near_threshold": false,
+      "consider_indicator": false,
+      "dropped": null
+    },
+    "frame.number": {
+      "parse_share": 1.0,
+      "junk": 0,
+      "missing": 0,
+      "near_threshold": false,
+      "consider_indicator": false,
+      "dropped": null
+    },
+    "frame.time_delta_displayed": {
+      "parse_share": 1.0,
+      "junk": 0,
+      "missing": 0,
+      "near_threshold": false,
+      "consider_indicator": false,
+      "dropped": null
+    },
+    "frame.time_epoch": {
+      "parse_share": 1.0,
+      "junk": 0,
+      "missing": 0,
+      "near_threshold": false,
+      "consider_indicator": false,
+      "dropped": null
+    },
+    "frame.time_relative": {
+      "parse_share": 1.0,
+      "junk": 0,
+      "missing": 0,
+      "near_threshold": false,
+      "consider_indicator": false,
+      "dropped": null
+    },
+    "radiotap.channel.flags.cck": {
+      "parse_share": 1.0,
+      "junk": 0,
+      "missing": 0,
+      "near_threshold": false,
+      "consider_indicator": false,
+      "dropped": null
+    },
+    "radiotap.channel.flags.ofdm": {
+      "parse_share": 1.0,
+      "junk": 0,
+      "missing": 0,
+      "near_threshold": false,
+      "consider_indicator": false,
+      "dropped": null
+    },
+    "radiotap.channel.freq": {
+      "parse_share": 1.0,
+      "junk": 0,
+      "missing": 0,
+      "near_threshold": false,
+      "consider_indicator": false,
+      "dropped": null
+    },
+    "radiotap.datarate": {
+      "parse_share": 1.0,
+      "junk": 0,
+      "missing": 0,
+      "near_threshold": false,
+      "consider_indicator": false,
+      "dropped": null
+    },
+    "radiotap.dbm_antsignal": {
+      "parse_share": 1.0,
+      "junk": 0,
+      "missing": 0,
+      "near_threshold": false,
+      "consider_indicator": false,
+      "dropped": null
+    },
+    "radiotap.length": {
+      "parse_share": 1.0,
+      "junk": 0,
+      "missing": 0,
+      "near_threshold": false,
+      "consider_indicator": false,
+      "dropped": null
+    },
+    "radiotap.mactime": {
+      "parse_share": 1.0,
+      "junk": 0,
+      "missing": 0,
+      "near_threshold": false,
+      "consider_indicator": false,
+      "dropped": null
+    },
+    "radiotap.present.tsft": {
+      "parse_share": 1.0,
+      "junk": 0,
+      "missing": 0,
+      "near_threshold": false,
+      "consider_indicator": false,
+      "dropped": null
+    },
+    "radiotap.rxflags": {
+      "parse_share": 1.0,
+      "junk": 0,
+      "missing": 0,
+      "near_threshold": false,
+      "consider_indicator": false,
+      "dropped": null
+    },
+    "radiotap.timestamp.ts": {
+      "parse_share": 1.0,
+      "junk": 0,
+      "missing": 0,
+      "near_threshold": false,
+      "consider_indicator": false,
+      "dropped": null
+    },
+    "radiotap.vendor_oui": {
+      "parse_share": 1.0,
+      "junk": 0,
+      "missing": 0,
+      "near_threshold": false,
+      "consider_indicator": false,
+      "dropped": null
+    },
+    "wlan.duration": {
+      "parse_share": 1.0,
+      "junk": 0,
+      "missing": 0,
+      "near_threshold": false,
+      "consider_indicator": false,
+      "dropped": null
+    },
+    "wlan.fc.moredata": {
+      "parse_share": 1.0,
+      "junk": 0,
+      "missing": 0,
+      "near_threshold": false,
+      "consider_indicator": false,
+      "dropped": null
+    },
+    "wlan.fc.protected": {
+      "parse_share": 1.0,
+      "junk": 0,
+      "missing": 0,
+      "near_threshold": false,
+      "consider_indicator": false,
+      "dropped": null
+    },
+    "wlan.fc.pwrmgt": {
+      "parse_share": 1.0,
+      "junk": 0,
+      "missing": 0,
+      "near_threshold": false,
+      "consider_indicator": false,
+      "dropped": null
+    },
+    "wlan.fc.type": {
+      "parse_share": 1.0,
+      "junk": 0,
+      "missing": 0,
+      "near_threshold": false,
+      "consider_indicator": false,
+      "dropped": null
+    },
+    "wlan.fc.retry": {
+      "parse_share": 1.0,
+      "junk": 0,
+      "missing": 0,
+      "near_threshold": false,
+      "consider_indicator": false,
+      "dropped": null
+    },
+    "wlan.fc.subtype": {
+      "parse_share": 1.0,
+      "junk": 0,
+      "missing": 0,
+      "near_threshold": false,
+      "consider_indicator": false,
+      "dropped": null
+    },
+    "wlan.fcs.bad_checksum": {
+      "parse_share": 1.0,
+      "junk": 0,
+      "missing": 0,
+      "near_threshold": false,
+      "consider_indicator": false,
+      "dropped": null
+    },
+    "wlan.seq": {
+      "parse_share": 0.8951288971673668,
+      "junk": 66211,
+      "missing": 0,
+      "near_threshold": true,
+      "consider_indicator": true,
+      "dropped": null
+    },
+    "wlan_radio.data_rate": {
+      "parse_share": 0.9999128859153948,
+      "junk": 55,
+      "missing": 0,
+      "near_threshold": false,
+      "consider_indicator": false,
+      "dropped": null
+    },
+    "wlan_radio.end_tsf": {
+      "parse_share": 0.9999128859153948,
+      "junk": 55,
+      "missing": 0,
+      "near_threshold": false,
+      "consider_indicator": false,
+      "dropped": null
+    },
+    "eapol.keydes.replay_counter": {
+      "parse_share": 1.0,
+      "junk": 0,
+      "missing": 0,
+      "near_threshold": false,
+      "consider_indicator": false,
+      "dropped": null
+    },
+    "arp": {
+      "parse_share": 1.0,
+      "junk": 0,
+      "missing": 0,
+      "near_threshold": false,
+      "consider_indicator": false,
+      "dropped": null
+    },
+    "ip.dst": {
+      "parse_share": 0.9144888145515367,
+      "junk": 53988,
+      "missing": 0,
+      "near_threshold": true,
+      "consider_indicator": true,
+      "dropped": null
+    },
+    "ip.proto": {
+      "parse_share": 0.4553991725745855,
+      "junk": 343837,
+      "missing": 0,
+      "near_threshold": false,
+      "consider_indicator": true,
+      "dropped": null
+    },
+    "ip.src": {
+      "parse_share": 0.9773804319591483,
+      "junk": 14281,
+      "missing": 0,
+      "near_threshold": false,
+      "consider_indicator": true,
+      "dropped": null
+    },
+    "ip.ttl": {
+      "parse_share": 0.4571034408479527,
+      "junk": 342761,
+      "missing": 0,
+      "near_threshold": false,
+      "consider_indicator": true,
+      "dropped": null
+    },
+    "data.len": {
+      "parse_share": 0.9445510932025671,
+      "junk": 35008,
+      "missing": 0,
+      "near_threshold": true,
+      "consider_indicator": true,
+      "dropped": null
+    },
+    "icmpv6.mldr.nb_mcast_records": {
+      "parse_share": 0.9999968322151053,
+      "junk": 2,
+      "missing": 0,
+      "near_threshold": false,
+      "consider_indicator": false,
+      "dropped": null
+    },
+    "udp.dstport": {
+      "parse_share": 1.0,
+      "junk": 0,
+      "missing": 0,
+      "near_threshold": false,
+      "consider_indicator": false,
+      "dropped": null
+    },
+    "udp.srcport": {
+      "parse_share": 1.0,
+      "junk": 0,
+      "missing": 0,
+      "near_threshold": false,
+      "consider_indicator": false,
+      "dropped": null
+    },
+    "udp.length": {
+      "parse_share": 1.0,
+      "junk": 0,
+      "missing": 0,
+      "near_threshold": false,
+      "consider_indicator": false,
+      "dropped": null
+    },
+    "nbns": {
+      "parse_share": 1.0,
+      "junk": 0,
+      "missing": 0,
+      "near_threshold": false,
+      "consider_indicator": false,
+      "dropped": null
+    },
+    "nbss.continuation_data": {
+      "parse_share": 0.9995565101147371,
+      "junk": 280,
+      "missing": 0,
+      "near_threshold": false,
+      "consider_indicator": false,
+      "dropped": null
+    },
+    "dns": {
+      "parse_share": 0.999719651036816,
+      "junk": 177,
+      "missing": 0,
+      "near_threshold": false,
+      "consider_indicator": false,
+      "dropped": null
+    },
+    "http.connection": {
+      "parse_share": 0.9996071946730529,
+      "junk": 248,
+      "missing": 0,
+      "near_threshold": false,
+      "consider_indicator": false,
+      "dropped": null
+    },
+    "http.content_length": {
+      "parse_share": 0.9999508993341316,
+      "junk": 31,
+      "missing": 0,
+      "near_threshold": false,
+      "consider_indicator": false,
+      "dropped": null
+    },
+    "http.content_type": {
+      "parse_share": 0.9999809932906316,
+      "junk": 12,
+      "missing": 0,
+      "near_threshold": false,
+      "consider_indicator": false,
+      "dropped": null
+    },
+    "http.date": {
+      "parse_share": 0.9999809932906316,
+      "junk": 12,
+      "missing": 0,
+      "near_threshold": false,
+      "consider_indicator": false,
+      "dropped": null
+    },
+    "http.file_data": {
+      "parse_share": 0.999965154366158,
+      "junk": 22,
+      "missing": 0,
+      "near_threshold": false,
+      "consider_indicator": false,
+      "dropped": null
+    },
+    "http.host": {
+      "parse_share": 0.9999667382586053,
+      "junk": 21,
+      "missing": 0,
+      "near_threshold": false,
+      "consider_indicator": false,
+      "dropped": null
+    },
+    "http.last_modified": {
+      "parse_share": 0.9995739329316582,
+      "junk": 269,
+      "missing": 0,
+      "near_threshold": false,
+      "consider_indicator": false,
+      "dropped": null
+    },
+    "http.location": {
+      "parse_share": 0.9999825771830789,
+      "junk": 11,
+      "missing": 0,
+      "near_threshold": false,
+      "consider_indicator": false,
+      "dropped": null
+    }
+  },
+  "categorical_columns": [
+    "wlan.seq",
+    "ip.proto",
+    "ip.ttl"
+  ],
+  "sha256": {
+    "train.parquet": "9107c63798acef9e7ddb5a0a1879d4bae23a8f4a47c65dd047a76c138d3070e0",
+    "test.parquet": "d59a6a275ce1ba60e689da4bb12e1d308367f87c4a4b6f2b797c35d66b4f1dd2",
+    "preprocessor.joblib": "2150d471c475bc9b86d4a715312c0897eb17520a28cd774c9bef90562cee8e90",
+    "val.parquet": "d9aca5094c9801823365cdbc8880b68f5f583736de875d72ea665308ba22f73d",
+    "test_rows.npy": "7326f385a6a6791401dd698cc84b716152ec24ee3afe63e398c5e8b7dcc14247",
+    "train_rows.npy": "b8513bc57dcf86d396252ba64f7257c1c7f6f4b40999eaec3d12e09f71de52ef",
+    "feature_names.json": "75e5dd4851f4dddfcf2af5d2936d2d41743e63da9c786049d166a88f1cdecba2",
+    "label_classes.json": "75091845e94ca8f1ad963ed2567951a25614a3478e0c53d9c7faef5aa4426b6b",
+    "val_rows.npy": "f747d56abd31a93c0f2da534f90728abaf1185f40c7d838a2af0762634c4bfe5"
+  },
+  "overlap": {
+    "same_xy": 0,
+    "different_label": 3681,
+    "different_label_share": 0.029156897535010457,
+    "test_ceiling": 0.9956197325898232
+  }
+}

@@ -1,0 +1,13 @@
+# UAV intrusion detection · Final results
+
+**Start with the [four-page Access Point report](01-reproduction/01-access-point/AP-Final-Report.pdf).** Round 2 is the primary comparison. It reached 95.99% accuracy against the paper’s 96.00%, but class-level performance was lower and repeated runs did not sustain that accuracy.
+
+| Project part | Question | Status |
+|---|---|---|
+| [A · Reproduce the paper](01-reproduction/README.md) | Can we reproduce the authors’ results on the same datasets? | Access Point clean baseline documented as a partial reproduction |
+| [B · Compare supervised models](02-supervised-learning/README.md) | Which classifier performs better with the same inputs? | Planned |
+| [C · Compare feature selection](03-feature-selection/README.md) | Which method identifies the most useful inputs? | Planned |
+
+The three scenarios inside each part are Access Point (UAV2), UAV (UAV1) and Ground Control Station (UAV3). The folder order follows the team’s experiment order.
+
+[Selected Round 2 code and evidence](01-reproduction/01-access-point/round-2/README.md) · [Verification and sources](01-reproduction/resources/README.md)

@@ -1,0 +1,17 @@
+# UAV · UAV1
+
+## UAV Round 1 · Clean CNN
+
+[Open UAV Round 1 in Colab](https://colab.research.google.com/github/minshawi0/uav-ids-difs/blob/fix/audited-uav-ap-splits/part1/UAV-Round-1.ipynb) · [Notebook file](round-1/UAV-Round-1.ipynb)
+
+Use a T4 GPU. Section 3 downloads and checks the UAV data automatically. The 70/15/15 split uses seed 42, 44 inputs including identifiers and 13 classes. All three partitions match the saved data exactly after filtering duplicates. Training starts in section 4 with Table 8 settings. Save the ZIP in section 5.
+
+The test set has 126,548 rows. Table 9 reports 169,482. Round 1 follows the written split. Training and results are pending.
+
+## Data checks
+
+The source CSV contains 44 inputs plus the label. Removing corrupted rows and testing deduplication variants explained the DoS discrepancy. The default reduced-feature variant yields 3,213 DoS records and 6,350 Normal records. The paper reports 7,923 Normal records. The profile retaining identifiers produces different counts.
+
+[Audit](../resources/reports/column_audit.txt) · [Preliminary counts and one-epoch checks](../resources/reports/preprocessing_report.md) · [Paper, Tables 6 and 9](https://doi.org/10.3390/drones10070503)
+
+Record each future round with its split, notebook, model, class scores, confusion matrix and chart. Select the primary comparison only after documenting the dataset differences.

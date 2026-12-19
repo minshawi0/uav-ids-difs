@@ -1,0 +1,12 @@
+actual,Brute-Force,DDoS,De-authentication,DoS,Evil Twin,Fake Landing,MITM,Normal,Reconnaissance,Replay,Scanning
+Brute-Force,25865,8,0,0,0,3,0,0,0,0,0
+DDoS,0,4725,10,1,0,0,0,0,0,3,0
+De-authentication,0,3502,19820,0,0,0,0,0,0,1,0
+DoS,0,1,0,3541,0,0,0,0,0,0,0
+Evil Twin,0,7,0,0,1497,1,0,0,0,0,0
+Fake Landing,1,5,0,0,1,3681,0,0,0,0,0
+MITM,0,0,0,0,0,2,750,0,0,0,0
+Normal,6,2,1,2,5,28,0,19386,0,1,0
+Reconnaissance,0,0,0,0,0,0,0,0,3,0,0
+Replay,0,1,0,0,0,0,0,0,0,1278,0
+Scanning,1,7,0,1,1,0,0,0,0,0,10538
