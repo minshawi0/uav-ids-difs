@@ -53,7 +53,7 @@ Each scenario has 12 cells: 2 attacks × 2 model states for all inputs, plus 2 a
 | [method/](method/) | What the paper specifies, how each cell is measured, and how the day unfolded |
 | [round-1-eps-0.1/](round-1-eps-0.1/) | Results, figures and per-cell evidence for ε = 0.1 |
 | [round-2-eps-0.03/](round-2-eps-0.03/) | The same for the paper's settings |
-| [tables-18-19/](tables-18-19/) | Tables 18 and 19, rebuilt from measured results |
+| [tables-18-19/](tables-18-19/) | Tables 18 and 19, rebuilt from measured results (round 1 now, round 2 when verified) |
 | [code/](code/) | Runners, notebooks, verification and report scripts for each round |
 
 Each cell folder holds `summary.json` (scores), `settings.json` (every setting and input hash), `history.csv` (training curve, Retrained only) and `paired.csv.gz` (per-row correctness). Checkpoints and input tensors stay private.
