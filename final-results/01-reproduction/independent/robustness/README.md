@@ -36,3 +36,12 @@ Following Table 7, the denominator is the number correct on clean inputs in the 
 ## Checks
 
 The [scorer](score.py) and [tests](test_score.py) were checked on CPU. To repeat unit tests, copy the parent tables-12-17.csv to reference.csv in this directory and run `python -m unittest -q test_score`. Fixtures test arithmetic only. The notebook was checked using local copies of the pinned downloads and the ZIP was validated. Live Colab networking and browser download have not been tested.
+
+
+## AP Round 2 clean records
+
+[Clean flags](AP-clean.json) · [Rebuild and export CSV in Colab](https://colab.research.google.com/github/minshawi0/uav-ids-difs/blob/main/final-results/01-reproduction/independent/robustness/AP-clean.ipynb) · [Ordered row IDs](../../01-access-point/round-2/test_rows.npy)
+
+CPU inference with frozen weights reproduced all 121 confusion matrix entries, 121,189 correct and 5,059 incorrect across 126,248 test examples. These are regenerated flags. Aggregate agreement cannot verify historical per-row predictions. For a paired evaluation, use this same model and cohort and check the clean flags before combining records. No independent adversarial outcomes are available yet.
+
+The JSON stores zero-based positions within the ordered test array. Each listed position has clean_correct = 0 and all others have 1. The corresponding value in test_rows.npy gives sample_id. The CSV digest covers the header sample_id,clean_correct and integer rows with LF endings. The reconstruction was verified against the exported digest. The notebook exports clean.csv and manifest.json without training or altering test inputs.
