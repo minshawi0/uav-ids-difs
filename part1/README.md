@@ -1,5 +1,11 @@
 # Part 1 · Clean CNN baseline
 
+## UAV Round 2 · 20% test
+
+[Open UAV Round 2 in Colab](https://colab.research.google.com/github/minshawi0/uav-ids-difs/blob/main/part1/UAV-Round-2.ipynb) · [Notebook](UAV-Round-2.ipynb)
+
+Round 2 keeps the 594,339 training rows and the Table 8 settings. After filtering duplicates, it moves 42,965 validation rows into testing by class, leaving 83,713 validation rows and 169,513 test rows. That is exactly 20% of the retained rows and 31 more than Table 9. Some test rows helped select the Round 1 checkpoint, so this comparison is exploratory. Training is pending.
+
 ## UAV Round 1 · Clean CNN
 
 [Open UAV Round 1 in Colab](https://colab.research.google.com/github/minshawi0/uav-ids-difs/blob/main/part1/UAV-Round-1.ipynb) · [Notebook file](UAV-Round-1.ipynb)
