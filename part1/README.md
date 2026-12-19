@@ -4,7 +4,7 @@
 
 Five fresh trials reuse the Round 2 partitions and Round 3 A settings. Trials 42a and 42b check same-seed repeatability in one runtime. Seeds 43, 44 and 45 provide a separate mean, sample standard deviation and range. The split seed stays 42. Report all runs, including DoS and De-authentication recall. Treat results as exploratory because the test set was reused.
 
-Section 3 checks a cached workbook or retrieves it from Figshare. If retrieval fails, supply the verified GCS-Round-4-inputs.zip privately or put the original workbook in the working directory as GCS.xlsx. Section 4 trains all five models. Section 5 exports one ZIP. Training is pending.
+Section 3 checks a cached workbook or retrieves it from Figshare. If retrieval fails, supply the verified GCS-Round-4-inputs.zip privately or put the original workbook in the working directory as GCS.xlsx. Section 4 trains all five models. Section 5 exports one ZIP. [Round 4 results](../final-results/01-reproduction/03-gcs/round-4/README.md) showed a 26.74-point accuracy gap with identical starting weights.
 
 ## GCS Round 3 · [Open in Colab](https://colab.research.google.com/github/minshawi0/uav-ids-difs/blob/main/part1/GCS-Round-3.ipynb)
 

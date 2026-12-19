@@ -1,0 +1,8 @@
+{
+  "A": {
+    "epoch": 8,
+    "metric": "weighted_loss",
+    "value": 0.3561529517173767,
+    "sha256": "334a402d7b59b2bb26282801934497b9e3c12d944d4389ac7e06c626a84dc21b"
+  }
+}

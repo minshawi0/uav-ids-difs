@@ -6,7 +6,7 @@ This branch audits the [UAV-NIDD CSV exports](https://github.com/CyberSaR-KAUST/
 
 [Column audit](reports/column_audit.txt) · [Counts, splits, one-epoch metrics and top tens](reports/preprocessing_report.md)
 
-**[GCS source audit](final-results/01-reproduction/03-gcs/README.md)** now covers the original Figshare workbook. The following warning applies to the smaller GitHub export only. The downloaded GCS-Case 3 archive contains 44 input fields, lacks De-authentication and includes Replay. Scanning and Reco each have 50,135 rows and exactly the same 1,152 unique feature vectors. The original Figshare workbook has 85 columns including Class. [GCS Round 1](final-results/01-reproduction/03-gcs/round-1/README.md) and [GCS Round 2](final-results/01-reproduction/03-gcs/round-2/README.md) used that original workbook. [GCS Round 3](final-results/01-reproduction/03-gcs/round-3/README.md) compared three checkpoint rules.
+**[GCS source audit](final-results/01-reproduction/03-gcs/README.md)** now covers the original Figshare workbook. The following warning applies to the smaller GitHub export only. The downloaded GCS-Case 3 archive contains 44 input fields, lacks De-authentication and includes Replay. Scanning and Reco each have 50,135 rows and exactly the same 1,152 unique feature vectors. The original Figshare workbook has 85 columns including Class. [GCS Round 1](final-results/01-reproduction/03-gcs/round-1/README.md) and [GCS Round 2](final-results/01-reproduction/03-gcs/round-2/README.md) used that original workbook. [GCS Round 3](final-results/01-reproduction/03-gcs/round-3/README.md) compared three checkpoint rules. [GCS final report](final-results/01-reproduction/03-gcs/GCS-Final-Report.pdf) covers all four rounds.
 
 ## Reproduce
 

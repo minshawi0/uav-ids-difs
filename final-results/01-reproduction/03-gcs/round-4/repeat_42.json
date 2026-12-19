@@ -1,0 +1,10 @@
+{
+  "accuracy": 0.26744139397424405,
+  "macro_f1": 0.058607475288206645,
+  "dos_recall": 0.4867068243946102,
+  "deauth_recall": 0.5606060606060607,
+  "initial.json_identical": true,
+  "learning.csv_identical": false,
+  "A/best.pt_identical": false,
+  "A/confusion.csv_identical": false
+}

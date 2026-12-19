@@ -1,0 +1,15 @@
+{
+  "verified_inputs": true,
+  "completed_epochs": 10,
+  "identical_x_across_splits": 0,
+  "round2_partitions_match": true,
+  "selected": {
+    "A": {
+      "epoch": 5,
+      "metric": "weighted_loss",
+      "value": 0.3587397336959839,
+      "sha256": "da6fab8e7d99de54a10606e1cf94a3ff22fed647aa6643179f398477935f5537"
+    }
+  },
+  "exact_reproduction_claimed": false
+}

@@ -6,6 +6,8 @@
 
 **[GCS Round 1](01-reproduction/03-gcs/round-1/README.md)** · 78.50% accuracy and 64.59% macro F1. [Round 2](01-reproduction/03-gcs/round-2/README.md) matched the published test counts and reached 68.40% accuracy and 64.49% macro F1. [Round 3](01-reproduction/03-gcs/round-3/README.md) reached 84.50% baseline accuracy and 85.31% with alternative checkpoint selection. The paper reports 94% accuracy and 62% macro F1.
 
+**[GCS final report](01-reproduction/03-gcs/GCS-Final-Report.pdf)** · Round 4 averaged 78.55% accuracy and 65.24% macro F1 over seeds 43–45. Two seed-42 trials differed by 26.74 accuracy points.
+
 | Project part | Question | Status |
 |---|---|---|
 | [A · Reproduce the paper](01-reproduction/README.md) | Can we reproduce the authors’ results on the same datasets? | AP partially reproduced. [UAV Round 2](01-reproduction/02-uav/round-2/README.md) matches both rounded scores with 31 extra test rows |
