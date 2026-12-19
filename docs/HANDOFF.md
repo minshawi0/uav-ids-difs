@@ -51,6 +51,8 @@ User-reported machine has 16 GB RAM and is accessed on the local network as `qle
 
 **Priority confirmed:** user chose to continue adversarial robustness before finishing the other Part A work. Review of the consolidated report, evidence inventory, Tables 12–17 reference, scoring code and AP Round 2 notebook confirmed that all 18 inventoried checkpoints are clean models; no paired condition has been measured. AP Round 2 is a sensible first pilot because its clean baseline is stable relative to GCS. Start with its full-input initial-model comparison before any hardened or DIFS comparisons. No new experiment has been run.
 
-**Next step:** on Linux, check whether torch, numpy, pandas, sklearn and joblib are already available in Python 3.14.4. Ask for the output before installing anything. CPU scoring can use the existing code once valid authorized paired evaluation outcomes exist. Do not substitute clean records or missing-data results for adversarial measurements.
+**Dependency check completed (user supplied terminal output):** torch, numpy, pandas, sklearn and joblib are all unavailable in the Linux Python 3.14.4 environment.
+
+**Next step:** create and activate an isolated virtual environment outside the repository (`python3 -m venv ~/uav-ids-venv && source ~/uav-ids-venv/bin/activate`), then verify the resulting Python executable. Package compatibility and installation are not yet verified. CPU scoring can use the existing code once valid authorized paired evaluation outcomes exist. Do not substitute clean records or missing-data results for adversarial measurements.
 
 After robustness is resolved, finish the presentation and remaining paper comparisons, retaining documented limitations. Do not start Parts B or C without explicit authorization.
