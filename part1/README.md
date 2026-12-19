@@ -1,5 +1,11 @@
 # Part 1 · Clean CNN baseline
 
+## AP Round 3 · Repeatability
+
+[Open AP Round 3 in Colab](https://colab.research.google.com/github/minshawi0/uav-ids-difs/blob/fix/audited-uav-ap-splits/part1/AP-Round-3.ipynb) · [Notebook file](AP-Round-3.ipynb)
+
+Use a GPU runtime. The notebook downloads AP data, verifies the exact Round 2 train, validation and test row indices, then trains three fresh CNNs using seeds 43, 44 and 45. Split seed 42 and the Table 8 settings stay fixed. Download one ZIP from section 5. Report all three scores, their mean and spread. Keep Round 2 separate. This checks training stability on one split. It does not establish the authors’ row assignments or complete the DIFS and robustness stages.
+
 ## AP Round 2 · 20% test
 
 [Open AP Round 2 in Colab](https://colab.research.google.com/github/minshawi0/uav-ids-difs/blob/fix/audited-uav-ap-splits/part1/AP-Round-2.ipynb) · [Notebook file](AP-Round-2.ipynb)
@@ -29,6 +35,8 @@ Table 8 lists 20 initial epochs, batch size 2,048 and patience 5. The training n
 The source inputs remain unchanged. A new run checks the file hashes and split overlap before training. It keeps the best checkpoint by validation loss and evaluates it on the test set. The prior one-epoch figures come from the matching saved manifest. The model uses the existing implementation's kernel size 3, padding 1, inverse-frequency loss, Adam and validation scheduler. These choices and preprocessing differences prevent a claim of exact reproduction. The test sets were already inspected during development. Keep further tuning on validation data and reserve an independent capture for any new generalization claim.
 
 ## Team checklist
+
+- [ ] AP Round 3 · Record three repeats and summarize the clean CNN baseline.
 
 - [x] Verify the AP and UAV inputs against the original manifests.
 - [x] Preserve earlier one-epoch results and record published support and macro F1.
