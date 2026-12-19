@@ -24,7 +24,7 @@ The test set has 126,548 rows. Table 9 reports 169,482. Round 1 follows the writ
 
 ## Data checks
 
-The source CSV contains 44 inputs plus the label. The selected Round 2 split contains 4,928 DoS, 6,358 Normal and 193,180 DDoS rows. All three differ from Table 6. The 3,213 DoS count in the earlier reduced-feature audit uses a different key. See the [reconciliation](../../../docs/REPRODUCTION-AUDIT.md).
+The source CSV contains 44 inputs plus the label. The selected Round 2 split contains 4,928 DoS, 6,358 Normal and 193,180 DDoS rows. All three differ from Table 6. The 3,213 DoS count in the earlier reduced-feature audit uses a different key. See the [reconciliation](../../../docs/archive/REPRODUCTION-AUDIT.md).
 
 [Audit](../resources/reports/column_audit.txt) · [Preliminary counts and one-epoch checks](../resources/reports/preprocessing_report.md) · [Paper, Tables 6 and 9](https://doi.org/10.3390/drones10070503)
 

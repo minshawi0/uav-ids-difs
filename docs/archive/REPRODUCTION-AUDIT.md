@@ -10,11 +10,11 @@
 
 | Paper case | Saved comparison | Test rows, ours / paper | Accuracy, ours / paper | Macro F1, ours / paper | Interpretation |
 |---|---|---:|---:|---:|---|
-| UAV1 · Table 9 | [UAV R2](../final-results/01-reproduction/02-uav/round-2/) | 169,513 / 169,482 | 96.28% / 96% | 85.97% / 86% | Aggregate agreement only at whole percentages. Only one class support matches. |
-| UAV2 · Table 10 | [AP R2](../final-results/01-reproduction/01-access-point/round-2/) | 126,248 / 126,248 | 95.99% / 96% | 94.63% / 97% | All 11 supports match. Macro F1 trails by 2.37 points. |
-| UAV3 · Table 11 | [GCS R4 42a](../final-results/01-reproduction/03-gcs/round-4/42a/A/) | 74,779 / 74,779 | 90.33% / 94% | 67.36% / 62% | All 10 supports match. Best observed after test review. Neither metric matches. |
+| UAV1 · Table 9 | [UAV R2](../../final-results/01-reproduction/02-uav/round-2/) | 169,513 / 169,482 | 96.28% / 96% | 85.97% / 86% | Aggregate agreement only at whole percentages. Only one class support matches. |
+| UAV2 · Table 10 | [AP R2](../../final-results/01-reproduction/01-access-point/round-2/) | 126,248 / 126,248 | 95.99% / 96% | 94.63% / 97% | All 11 supports match. Macro F1 trails by 2.37 points. |
+| UAV3 · Table 11 | [GCS R4 42a](../../final-results/01-reproduction/03-gcs/round-4/42a/A/) | 74,779 / 74,779 | 90.33% / 94% | 67.36% / 62% | All 10 supports match. Best observed after test review. Neither metric matches. |
 
-**UAV correction.** The final-results index linked Round 2 but displayed Round 1. The two [run records](../final-results/01-reproduction/02-uav/all-runs.csv), scenario PDF and round reports are consistent. The index now uses the correct Round 2 scores. Round 1 classified 122,281 of 126,548 correctly (96.63%, macro F1 95.27%). Round 2 classified 163,213 of 169,513 correctly (96.28%, macro F1 85.97%). These are separate trained checkpoints. The one Reconnaissance case went from correct to Scanning, accounting arithmetically for 7.69 of the 9.30 points lost in macro F1. This does not establish why training differed.
+**UAV correction.** The final-results index linked Round 2 but displayed Round 1. The two [run records](../../final-results/01-reproduction/02-uav/all-runs.csv), scenario PDF and round reports are consistent. The index now uses the correct Round 2 scores. Round 1 classified 122,281 of 126,548 correctly (96.63%, macro F1 95.27%). Round 2 classified 163,213 of 169,513 correctly (96.28%, macro F1 85.97%). These are separate trained checkpoints. The one Reconnaissance case went from correct to Scanning, accounting arithmetically for 7.69 of the 9.30 points lost in macro F1. This does not establish why training differed.
 
 **Coverage estimate.** An audit judgement, independent of model accuracy. Data and split provenance 11/15, clean CNN and repeated evaluation 12/20, DIFS 6/20, all-feature robustness 0/15, constrained evaluation and hardening 0/20, presentation and traceability 2/10. Credit reflects usable artifacts, with deductions for unconfirmed splits, selected runs, missing attribution branch, different evaluation populations and absent paper exhibits. Zero of 36 published robustness rows has a local counterpart. No credit for auxiliary work.
 
@@ -94,15 +94,15 @@ Figures 9–11 show green, orange and grey independent bars on a 0–1 scale. Th
 
 ## Data reconciliation
 
-- **UAV and AP.** The [UAV notebook](../part1/UAV-Round-2.ipynb) and [AP notebook](../part1/AP-Round-2.ipynb) use CyberSaR-KAUST labeled archives with content checks. Blank labels, aliases, hex conversion, a 90% parsing threshold and parsed feature-plus-label deduplication affect which rows survive. The retained-identifier path codes UAV arp.hw.type, ip.dst, ip.proto and ip.ttl and AP wlan.seq, ip.proto and ip.ttl. These choices and the default reduced script path are distinct. The paper does not specify these exceptions. GCS R4 settings list a Tesla T4.
+- **UAV and AP.** The [UAV notebook](../../part1/UAV-Round-2.ipynb) and [AP notebook](../../part1/AP-Round-2.ipynb) use CyberSaR-KAUST labeled archives with content checks. Blank labels, aliases, hex conversion, a 90% parsing threshold and parsed feature-plus-label deduplication affect which rows survive. The retained-identifier path codes UAV arp.hw.type, ip.dst, ip.proto and ip.ttl and AP wlan.seq, ip.proto and ip.ttl. These choices and the default reduced script path are distinct. The paper does not specify these exceptions. GCS R4 settings list a Tesla T4.
 - **UAV.** Table 6 totals 847,406. The retained-identifier pipeline has 849,061 before cross-partition filtering and 847,565 after. Saved DDoS 193,180 (+9), DoS 4,928 (+1,715), Normal 6,358 (−1,565). The earlier preprocessing report’s DoS 3,213 uses a different feature key. It does not describe the selected CNN. Round 1 used 594,339 / 126,678 / 126,548. Round 2 used 594,339 / 83,713 / 169,513. Row arrays confirm all earlier test rows plus 42,965 prior validation rows and the same training set. The 20% target is rounded. The historical UAV PDF uses “exactly” for this rounded proportion. The row counts and both runs’ scores in that PDF are correct.
-- **AP.** Table 6 totals 631,239. Recorded sizes changed from 441,867 / 94,686 / 94,686 to 441,867 / 63,124 / 126,248. R2 draws test first, so equal training sizes do not prove equal training rows. Its [manifest](../final-results/01-reproduction/01-access-point/round-2/stats.json) reports zero identical train/test feature-label pairs but 3,681 test rows with another label at the same training input. That share is not a mathematical accuracy ceiling.
-- **GCS.** [Source check](../final-results/01-reproduction/03-gcs/GCS-source-check.json) and [notebook](../part1/GCS-Round-4.ipynb) use Figshare archive 48745870, an XLSX payload under a CSV filename. The smaller alternate GCS export is excluded. From 823,632 source rows, 373,891 unique labeled records remain. Positions A and C use training codes, 25 entries in E require imputation. Header alignment remains unresolved. Identical groups stay together. R1 used 261,743 / 56,096 / 56,052. R2–4 used 261,743 / 37,369 / 74,779. The 18,727 transferred validation rows were chosen to reach the paper's class counts. This demonstrates feasibility only.
+- **AP.** Table 6 totals 631,239. Recorded sizes changed from 441,867 / 94,686 / 94,686 to 441,867 / 63,124 / 126,248. R2 draws test first, so equal training sizes do not prove equal training rows. Its [manifest](../../final-results/01-reproduction/01-access-point/round-2/stats.json) reports zero identical train/test feature-label pairs but 3,681 test rows with another label at the same training input. That share is not a mathematical accuracy ceiling.
+- **GCS.** [Source check](../../final-results/01-reproduction/03-gcs/GCS-source-check.json) and [notebook](../../part1/GCS-Round-4.ipynb) use Figshare archive 48745870, an XLSX payload under a CSV filename. The smaller alternate GCS export is excluded. From 823,632 source rows, 373,891 unique labeled records remain. Positions A and C use training codes, 25 entries in E require imputation. Header alignment remains unresolved. Identical groups stay together. R1 used 261,743 / 56,096 / 56,052. R2–4 used 261,743 / 37,369 / 74,779. The 18,727 transferred validation rows were chosen to reach the paper's class counts. This demonstrates feasibility only.
 - **Independence.** Previous validation cases entered subsequent tests, and results informed which rounds were highlighted. The files support retrospective comparisons. The exact author split and an independent prospective evaluation cannot be certified.
 
 ## Numerical ledger
 
-The [AP](../final-results/01-reproduction/01-access-point/all-runs.csv), [UAV](../final-results/01-reproduction/02-uav/all-runs.csv) and [GCS](../final-results/01-reproduction/03-gcs/all-runs.csv) summaries are indexed below. Values are percentages. Epochs show selected / completed. GCS R3 B and C selected identical weights from one history.
+The [AP](../../final-results/01-reproduction/01-access-point/all-runs.csv), [UAV](../../final-results/01-reproduction/02-uav/all-runs.csv) and [GCS](../../final-results/01-reproduction/03-gcs/all-runs.csv) summaries are indexed below. Values are percentages. Epochs show selected / completed. GCS R3 B and C selected identical weights from one history.
 
 | Case and run | Correct / tested | Accuracy | Macro F1 | Epochs |
 |---|---:|---:|---:|---:|
@@ -130,7 +130,7 @@ Seeds 43–45 give AP 94.13 ± 0.34 accuracy and 89.59 ± 3.45 macro F1, GCS 78.
 
 P, R and F1 are fractions. Differences are local minus the **printed** paper values in percentage points, rounded only for display. Support differences are counts. The publication rounds scores, so small differences cannot resolve equality of underlying predictions. The GCS comparison uses 42a.
 
-### Table 9 · [Saved report](../final-results/01-reproduction/02-uav/round-2/test.json)
+### Table 9 · [Saved report](../../final-results/01-reproduction/02-uav/round-2/test.json)
 
 | Class | Local P / R / F1 | Difference in points P / R / F1 | Local support | Δ rows |
 |---|---|---|---:|---:|
@@ -150,7 +150,7 @@ P, R and F1 are fractions. Differences are local minus the **printed** paper val
 | macro avg | 0.8477 / 0.8890 / 0.8597 | -0.23 / 0.90 / -0.03 | 169513 | 31 |
 | weighted avg | 0.9787 / 0.9628 / 0.9667 | -0.13 / 0.28 / 0.67 | 169513 | 31 |
 
-### Table 10 · [Saved report](../final-results/01-reproduction/01-access-point/round-2/test.json)
+### Table 10 · [Saved report](../../final-results/01-reproduction/01-access-point/round-2/test.json)
 
 | Class | Local P / R / F1 | Difference in points P / R / F1 | Local support | Δ rows |
 |---|---|---|---:|---:|
@@ -168,7 +168,7 @@ P, R and F1 are fractions. Differences are local minus the **printed** paper val
 | macro avg | 0.9268 / 0.9836 / 0.9463 | -3.32 / -0.64 / -2.37 | 126248 | 0 |
 | weighted avg | 0.9762 / 0.9599 / 0.9636 | -0.38 / -0.01 / -0.64 | 126248 | 0 |
 
-### Table 11 · [Saved report](../final-results/01-reproduction/03-gcs/round-4/42a/A/test.json)
+### Table 11 · [Saved report](../../final-results/01-reproduction/03-gcs/round-4/42a/A/test.json)
 
 | Class | Local P / R / F1 | Difference in points P / R / F1 | Local support | Δ rows |
 |---|---|---|---:|---:|
@@ -189,9 +189,9 @@ P, R and F1 are fractions. Differences are local minus the **printed** paper val
 
 | Case | Saved ranking | Validation rows | Ranked / model inputs | Sample macro F1 | Positive / unchanged / negative drops | Extra joint flag |
 |---|---|---:|---:|---:|---:|---:|
-| UAV | [IG ranking](../final-results/01-reproduction/04-difs/02-uav/colab/ranking.csv) | 769 | 25 / 44 | 96.4840% | 3 / 20 / 2 | 3 |
-| AP | [IG ranking](../final-results/01-reproduction/04-difs/01-access-point/phase-2/ranking.csv) | 642 | 27 / 50 | 97.5717% | 5 / 17 / 5 | 5 |
-| GCS | [IG ranking](../final-results/01-reproduction/04-difs/03-gcs/colab/ranking.csv) | 498 | 76 / 84 | 73.2205% | 20 / 44 / 12 | 4 |
+| UAV | [IG ranking](../../final-results/01-reproduction/04-difs/02-uav/colab/ranking.csv) | 769 | 25 / 44 | 96.4840% | 3 / 20 / 2 | 3 |
+| AP | [IG ranking](../../final-results/01-reproduction/04-difs/01-access-point/phase-2/ranking.csv) | 642 | 27 / 50 | 97.5717% | 5 / 17 / 5 | 5 |
+| GCS | [IG ranking](../../final-results/01-reproduction/04-difs/03-gcs/colab/ranking.csv) | 498 | 76 / 84 | 73.2205% | 20 / 44 / 12 | 4 |
 
 Each folder contains the exact exclusion list, sample IDs and scores. UAV/AP omit identifier, timing, categorical or suspect inputs from ranking. GCS omits positions 1–4 and constants 26–29. The authors do not specify these exclusions. The validation subsets weight rare classes differently from the full tests. Scores above cannot replace Tables 9–11. Weak local fits and one local example per class cannot establish global LIME agreement. No reduced-input CNN is required simply because the paper reports ten ranked features.
 
@@ -206,4 +206,4 @@ Each folder contains the exact exclusion list, sample IDs and scores. UAV/AP omi
 
 ## Excluded from Part A
 
-Preserve historical one-epoch smoke runs, alternate identifier profiles, block splits, extra checkpoint searches, the positive-drop intersection and random missing-data trials as supplementary records. They do not satisfy publication rows. The legacy [shell wrapper](../scripts/reproduce.sh) defaults to one epoch, includes supplementary work and omits the full three-scenario paper flow. The [legacy DIFS script](../scripts/difs.py) and the [notebook results](../final-results/01-reproduction/04-difs/) are different pipelines. Use the linked evidence, not the wrapper, to trace these results. No new classifier, alternative selector, auxiliary robustness trial or publication claim is authorized by this audit.
+Preserve historical one-epoch smoke runs, alternate identifier profiles, block splits, extra checkpoint searches, the positive-drop intersection and random missing-data trials as supplementary records. They do not satisfy publication rows. The legacy [shell wrapper](../../scripts/reproduce.sh) defaults to one epoch, includes supplementary work and omits the full three-scenario paper flow. The [legacy DIFS script](../../scripts/difs.py) and the [notebook results](../../final-results/01-reproduction/04-difs/) are different pipelines. Use the linked evidence, not the wrapper, to trace these results. No new classifier, alternative selector, auxiliary robustness trial or publication claim is authorized by this audit.

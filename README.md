@@ -141,7 +141,7 @@ Open [`uav-ids-robustness-v3.ipynb`](final-results/01-reproduction/06-robustness
 
 **[Part A · Independent reproduction](final-results/01-reproduction/independent/README.md)** · [Evidence map](final-results/01-reproduction/independent/EVIDENCE.md) · [Combined Colab](https://colab.research.google.com/github/minshawi0/uav-ids-difs/blob/main/final-results/01-reproduction/independent/Paired-DIFS.ipynb)
 
-The [strict audit](docs/REPRODUCTION-AUDIT.md) and its roadmap are historical. The independent comparison uses the selected CNNs and paired DIFS rankings. Supplementary experiments are archived.
+The [strict audit](docs/archive/REPRODUCTION-AUDIT.md) and its roadmap are historical. The independent comparison uses the selected CNNs and paired DIFS rankings. Supplementary experiments are archived.
 
 [Selected CNN results for AP, UAV and GCS](final-results/README.md) · [AP DIFS results](final-results/01-reproduction/04-difs/01-access-point/phase-2/README.md)
 

@@ -2,7 +2,7 @@
 
 **[Current independent comparison and paired Figures 9–11](../final-results/01-reproduction/independent/README.md)** · The earlier audit and roadmap are historical. Original results below are retained for provenance.
 
-[Audit](../docs/REPRODUCTION-AUDIT.md) · [Roadmap](../docs/REPRODUCTION-ROADMAP.md)
+[Audit](../docs/archive/REPRODUCTION-AUDIT.md) · [Roadmap](../docs/archive/REPRODUCTION-ROADMAP.md)
 
 These are historical comparisons. DIFS verification means local consistency only. Supplementary runs remain outside the paper reproduction.
 

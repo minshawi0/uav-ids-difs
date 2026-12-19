@@ -2,7 +2,7 @@
 
 **[Current independent comparison and paired Figures 9–11](independent/README.md)** · The earlier audit and roadmap are historical. Original results below are retained for provenance.
 
-[Audit](../../docs/REPRODUCTION-AUDIT.md) · [Roadmap](../../docs/REPRODUCTION-ROADMAP.md) · [Paper](https://doi.org/10.3390/drones10070503)
+[Audit](../../docs/archive/REPRODUCTION-AUDIT.md) · [Roadmap](../../docs/archive/REPRODUCTION-ROADMAP.md) · [Paper](https://doi.org/10.3390/drones10070503)
 
 > [!TIP]
 > **Part A is complete for one seed.** Start with the [📄 Part A report (PDF)](Part-A-Report.pdf) or the one-page [conclusions](CONCLUSIONS.md). All 36 robustness cells were measured with the paper's settings in [Phase 6](06-robustness/README.md) ([round 2](06-robustness/round-2-eps-0.03/README.md)); the earlier ε = 0.1 round is kept ([round 1](06-robustness/round-1-eps-0.1/README.md)).

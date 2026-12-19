@@ -2,7 +2,7 @@
 
 **[Current independent comparison and paired Figures 9–11](01-reproduction/independent/README.md)** · The earlier audit and roadmap are historical. Original results below are retained for provenance.
 
-[Reproduction audit](../docs/REPRODUCTION-AUDIT.md) · [Roadmap](../docs/REPRODUCTION-ROADMAP.md)
+[Reproduction audit](../docs/archive/REPRODUCTION-AUDIT.md) · [Roadmap](../docs/archive/REPRODUCTION-ROADMAP.md)
 
 ## Clean CNN comparisons · Partial reproduction
 

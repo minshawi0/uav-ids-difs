@@ -1,6 +1,6 @@
 # Independent reproduction · Evidence map
 
-The [paper](https://www.mdpi.com/2504-446X/10/7/503) defines the research questions. Comparable measurements with the same general methods are the objective. The stricter [historical audit](../../../docs/REPRODUCTION-AUDIT.md) documents previous decisions. Its progress estimate and the author-contact step are superseded.
+The [paper](https://www.mdpi.com/2504-446X/10/7/503) defines the research questions. Comparable measurements with the same general methods are the objective. The stricter [historical audit](../../../docs/archive/REPRODUCTION-AUDIT.md) documents previous decisions. Its progress estimate and the author-contact step are superseded.
 
 [Inventory of 345 existing files](inventory.csv) · [Immutable source snapshot](https://github.com/minshawi0/uav-ids-difs/tree/dabb8bcffd244dcd8d3af93a43df248b815bf6d6/final-results/01-reproduction)
 
