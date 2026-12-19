@@ -1,0 +1,61 @@
+# Research handoff — Part A
+
+Updated 2026-12-19. Repository [minshawi0/uav-ids-difs](https://github.com/minshawi0/uav-ids-difs), branch `main`. Source [Drones 2026, 10, 503](https://www.mdpi.com/2504-446X/10/7/503).
+
+## Permanent research decisions
+
+- Part A independently reproduces the paper's general methodology and scientific findings. Comparable results are the goal. Exact private implementation details, architectures, seeds and feature identities are unnecessary unless differences invalidate the comparison.
+- Keep the existing CNNs, preprocessing and compatible DIFS calculations. Redo work only for established material scientific errors. No routine retraining, forced numerical matching, fabricated measurements, unrelated experiments or author contact.
+- Preserve all historical runs, checkpoints and reports. Missing-data robustness is supplementary and excluded from the main reproduction.
+- Part B (improved supervised learning) and Part C (alternative feature selection) remain unauthorized. Complete Part A first.
+- Report published values independently of measured results, document assumptions, keep unavailable measurements blank, and report differences in percentage points. Use automatic downloads/exports and give the user one execution step at a time.
+- Commit completed work to `main`. The older strict reproduction audit is historical and its 31% evidence coverage does not measure practical completion.
+
+## Verified progress
+
+| Scenario | Selected model | Test records | Correct | Accuracy | Macro F1 |
+|---|---|---:|---:|---:|---:|
+| AP | R2 | 126,248 | 121,189 | 95.99% | 94.63% |
+| UAV | R2 | 169,513 | 163,213 | 96.28% | 85.97% |
+| GCS | R4 42a A | 74,779 | 67,550 | 90.33% | 67.36% |
+
+All three frozen models reproduced their saved confusion matrices entry for entry on CPU without retraining. GCS is unstable across repeated runs. The selected scores are retrospective comparisons and do not constitute exact reproduction.
+
+UAV DoS capture duplication was investigated. Distinct groups account for 3,213 records. Removing 103 overlapping or repeated test observations in a fixed-model sensitivity check leaves 96.28% accuracy and 85.59% macro F1. The original selected model and cohort remain preserved. Normal counts differ by source/deduplication convention. GCS header shifts remain a limitation; use positional interpretation where physical meanings are uncertain.
+
+Both IG+FPC and LIME+FPC top-ten figures (9–11) are consolidated. Top-ten overlap is UAV 8, AP 9, GCS 3. LIME surrogate fit is weak, the attribution samples are approximately class-balanced, and FPC is a model sensitivity proxy; functionality preservation is unverified.
+
+**Robustness is the active stage.** All 36 published conditions in Tables 12–17 are transcribed for comparison. Independent conditions measured: 0/36. Table 18 grades and Table 19 trade-offs cannot yet be claimed. The paired-outcome scorer passed five unit tests. No new model training or adversarial outcomes were produced. Historical missing-data ZIPs are preserved separately.
+
+## Relevant files
+
+Paths below are relative to the repository root.
+
+- `scripts/preprocess.py`, `scripts/preproc_lib.py` — preprocessing.
+- `final-results/01-reproduction/01-access-point/round-2/` — AP selected run.
+- `final-results/01-reproduction/02-uav/round-2/` — UAV selected run.
+- `final-results/01-reproduction/03-gcs/round-4/42a/A/` — GCS selected run.
+- `final-results/01-reproduction/04-difs/` — original attribution and ranking work.
+- `final-results/01-reproduction/05-robustness/` — supplementary missing-data work; excluded from main claims.
+- `final-results/01-reproduction/independent/` — current consolidated report (README.md), evidence map (EVIDENCE.md), inventory, paired ranking notebook (Paired-DIFS.ipynb), figures, material preprocessing investigations and tables-12-17.csv.
+- Within the independent directory, `robustness/` contains README.md, Clean-outcomes.ipynb, AP/UAV/GCS clean JSON flags, Robustness-Scores.ipynb, score.py, test_score.py, comparison.csv and paired-template.csv.
+- `docs/REPRODUCTION-AUDIT.md` and `docs/REPRODUCTION-ROADMAP.md` — historical strict audit and roadmap. Current decisions above supersede the exact-reproduction requirement.
+
+## Linux setup and exact stopping point
+
+User-reported machine has 16 GB RAM and is accessed on the local network as `qlex@192.168.1.13`. The user will execute commands manually; Codex installation was abandoned. GPU, Python version and dependencies have not been confirmed.
+
+**Last completed step (user confirmed):** transferred `Clean-outcomes.zip` using SCP and unzipped it on Linux. The uploaded ZIP from Colab was independently verified before transfer; all six files matched the reference and all three CSV digests matched. No remote Linux filesystem or execution was independently inspected.
+
+**Next step (already sent, awaiting output):** on the Linux terminal, clone the repository (or update an existing checkout) and check the environment.
+
+```bash
+git clone https://github.com/minshawi0/uav-ids-difs.git
+cd uav-ids-difs
+python3 --version
+nvidia-smi
+```
+
+Ask for the output. If no NVIDIA GPU is available, CPU scoring remains possible. The independent robustness blocker is missing authorized offline paired evaluation results and corresponding hardened checkpoints. Use the existing scorer to analyze externally obtained outcomes when available. Do not treat clean records or supplementary missing-data results as adversarial measurements. No attack-generation instructions are needed for the scoring workflow.
+
+After robustness is resolved, finish the presentation and remaining paper comparisons, retaining documented limitations. Do not start Parts B or C without explicit authorization.
