@@ -1,0 +1,49 @@
+# Part 1 · Clean CNN baseline
+
+[Open Part1.ipynb in Colab](https://colab.research.google.com/github/minshawi0/uav-ids-difs/blob/fix/audited-uav-ap-splits/part1/Part1.ipynb) · [Original study](https://doi.org/10.3390/drones10070503)
+
+Use a browser and a Google account. If GitHub access is restricted, download Part1.ipynb from this folder and use File → Upload notebook in Colab. Get the unchanged UAV-NIDD-verified.zip from the project owner. Do not unzip it. A GPU is optional. Select Runtime → Change runtime type and choose a GPU if available.
+
+1. Start with **ap / keep-ids / table8**. Run the cells in order and upload the data ZIP at step 2.
+2. Record the training, validation and test counts. Expect 441,867 / 94,686 / 94,686 for AP or 594,339 / 126,678 / 126,548 for UAV on this profile.
+3. Save the output ZIP before ending your session. The notebook shows two charts and prints the comparison. Check classes.csv for rare classes and confusion.csv for errors. Rows represent true labels.
+4. Change the scenario to **uav**, execute the settings cell again, then repeat steps 5 and 6 in the notebook. No need to upload again in the same session.
+5. Repeat both with **audited** to measure sensitivity to preprocessing. These splits have different row populations and feature counts. Do not attribute a score difference solely to the model.
+
+## Decisions to keep in the research log
+
+Table 8 lists 20 initial epochs, batch size 2,048 and patience 5. The training narrative mentions patience 10 and Figure 8 describes 25 epochs. We chose the table for the primary run. The old 25-epoch wrapper in the repository root is a separate experiment. The clean comparison uses the archived stratified partitions from the stated 70/15/15 procedure, including the post-transform overlap filter. Tables 9 and 10 report support closer to 20% of the Table 6 totals. Do not change splits to match a score. Ask the authors which split, training settings and GCS archive they used.
+
+The source inputs remain unchanged. A new run checks the file hashes and split overlap before training. It keeps the best checkpoint by validation loss and evaluates it on the test set. The prior one-epoch figures come from the matching saved manifest. The model uses the existing implementation's kernel size 3, padding 1, inverse-frequency loss, Adam and validation scheduler. These choices and preprocessing differences prevent a claim of exact reproduction. The test sets were already inspected during development. Keep further tuning on validation data and reserve an independent capture for any new generalization claim.
+
+## Team checklist
+
+- [x] Verify the AP and UAV inputs against the original manifests.
+- [x] Preserve earlier one-epoch results and record published support and macro F1.
+- [x] Test the new batch size on AP and UAV for one epoch.
+- [ ] Save complete Table 8 runs for AP and UAV with identifiers retained.
+- [ ] Save the matching audited runs and compare per-class support and macro F1.
+- [ ] Resolve the discrepancies in settings, splits, shifted fields and GCS source.
+- [ ] Recompute DIFS on eligible finalized models and document remaining robustness evaluation separately.
+
+## Local alternative
+
+Use Python 3.12 and install requirements.txt from the repository root. The notebook and CLI use the same training code. The command below reads the archive directly. Without --data, it reads an existing processed/ directory.
+
+```bash
+python part1/baseline.py --data UAV-NIDD-verified.zip --scenario ap --profile keep-ids --preset table8 --out runs/ap-table8
+python part1/baseline.py --data UAV-NIDD-verified.zip --scenario uav --profile keep-ids --preset table8 --out runs/uav-table8
+```
+
+Use a fresh output path for each run. The **check** preset tests one full epoch at batch 2,048. The **previous** preset uses one epoch at batch 512. Only the **table8** preset runs the primary schedule. The output includes settings, checkpoint, validation history, comparison, confusion matrix, class metrics and verification results. Save these in your team's shared research folder. Do not commit checkpoints or raw data.
+
+## First CPU checks
+
+Both use seed 42 and keep-ids. Each run used all training rows for one epoch. The earlier batch size was 512 and the new one is 2,048. The same test cases were used within each scenario. [Comparison CSV](comparison.csv)
+
+| Scenario | Test rows | Previous accuracy | New accuracy | Previous macro F1 | New macro F1 |
+|---|---:|---:|---:|---:|---:|
+| AP | 94,686 | 96.23% | 96.38% | 0.8829 | 0.9468 |
+| UAV | 126,548 | 94.58% | 95.81% | 0.7817 | 0.8267 |
+
+The AP test contains three Reconnaissance examples. UAV has one, which the model missed. Repeat training before interpreting differences. The AP check ran through the notebook cells in local IPython, and UAV through the Python runner. Colab hosting and GPU execution were not tested.

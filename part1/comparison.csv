@@ -1,0 +1,7 @@
+scenario,source,test_rows,accuracy,macro_f1
+ap,Paper (different support),126248,0.96,0.97
+ap,Previous one epoch,94686,0.9622753099719072,0.8828818699158819
+ap,check (best epoch 1),94686,0.963848932260313,0.9467785203320728
+uav,Paper (different support),169482,0.96,0.86
+uav,Previous one epoch,126548,0.945830830989032,0.78166389706206
+uav,check (best epoch 1),126548,0.9581344628125296,0.8266728194546556
