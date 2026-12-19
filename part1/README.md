@@ -88,6 +88,7 @@ The source inputs remain unchanged. A new run checks the file hashes and split o
 - [x] [AP Round 2 · Colab results](runs/ap-round2-table8-80dc3476/README.md) — 95.99% accuracy and 94.63% macro F1. [One-page comparison](runs/ap-round2-table8-80dc3476/AP-Round-2.pdf)
 - [x] [UAV Round 2 verified](../final-results/01-reproduction/02-uav/round-2/README.md) with identifiers retained.
 - [x] [GCS Rounds 1–4 verified](../final-results/01-reproduction/03-gcs/README.md).
+- [x] [AP combined ranking verified](../final-results/01-reproduction/04-difs/01-access-point/phase-2/README.md).
 - [x] [AP model importance and local checks](../final-results/01-reproduction/04-difs/01-access-point/README.md).
 - [ ] Save the matching audited runs and compare per-class support and macro F1.
 - [ ] Resolve the discrepancies in settings, splits, shifted fields and GCS source.

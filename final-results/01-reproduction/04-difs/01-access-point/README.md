@@ -1,5 +1,7 @@
 # Access Point · DIFS
 
+[Verified Phase 2 report](phase-2/README.md) · Five of 27 eligible features passed both checks. [Full combined ranking](phase-2/ranking.csv)
+
 ## Phase 2 · [Open the automatic Colab notebook](https://colab.research.google.com/github/minshawi0/uav-ids-difs/blob/main/final-results/01-reproduction/04-difs/01-access-point/AP-DIFS-2.ipynb)
 
 Use a CPU and run sections 1–5 in order. The notebook downloads the source and saved model and includes the verified Phase 1 scores and sample IDs. No uploads or CNN training. Save AP-DIFS-2.zip for review.

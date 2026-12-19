@@ -1,0 +1,19 @@
+{
+  "checkpoint": "7c1d4744e366c2020522d56178c0b0548c98d972835e13cba6b657b38e593a2b",
+  "validation_accuracy": 0.9596983714593499,
+  "validation_loss": 0.05338285490870476,
+  "phase1_commit": "187700578c1dd780e6f17b4b08fedd82e78a8705",
+  "seed": 42,
+  "alpha": 0.5,
+  "split": "validation",
+  "rows": 642,
+  "eligible": 27,
+  "positive_drops": 5,
+  "baseline_macro_f1": 0.9757173641531014,
+  "versions": {
+    "numpy": "2.4.6",
+    "pandas": "2.2.3",
+    "torch": "2.14.1+cu130",
+    "scikit-learn": "1.6.1"
+  }
+}

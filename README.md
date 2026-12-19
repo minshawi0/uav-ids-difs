@@ -1,6 +1,6 @@
 # UAV-NIDD preprocessing and DIFS checks
 
-[Selected CNN results for AP, UAV and GCS](final-results/README.md) · [AP feature importance](final-results/01-reproduction/04-difs/01-access-point/README.md)
+[Selected CNN results for AP, UAV and GCS](final-results/README.md) · [AP DIFS results](final-results/01-reproduction/04-difs/01-access-point/phase-2/README.md)
 
 **[Final results and presentation](final-results/README.md)** · [Selected AP Round 2 implementation](final-results/01-reproduction/01-access-point/round-2/README.md) · [UAV report](final-results/01-reproduction/02-uav/UAV-Final-Report.pdf) · [AP report](final-results/01-reproduction/01-access-point/AP-Final-Report.pdf)
 
