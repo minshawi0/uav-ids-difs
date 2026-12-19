@@ -45,3 +45,17 @@ The [scorer](score.py) and [tests](test_score.py) were checked on CPU. To repeat
 CPU inference with frozen weights reproduced all 121 confusion matrix entries, 121,189 correct and 5,059 incorrect across 126,248 test examples. These are regenerated flags. Aggregate agreement cannot verify historical per-row predictions. For a paired evaluation, use this same model and cohort and check the clean flags before combining records. No independent adversarial outcomes are available yet.
 
 The JSON stores zero-based positions within the ordered test array. Each listed position has clean_correct = 0 and all others have 1. The corresponding value in test_rows.npy gives sample_id. The CSV digest covers the header sample_id,clean_correct and integer rows with LF endings. The reconstruction was verified against the exported digest. The notebook exports clean.csv and manifest.json without training or altering test inputs.
+
+## All three clean cohorts
+
+[Export all clean records in Colab](https://colab.research.google.com/github/minshawi0/uav-ids-difs/blob/main/final-results/01-reproduction/independent/robustness/Clean-outcomes.ipynb) · [UAV flags](UAV-clean.json) · [GCS flags](GCS-clean.json)
+
+| Frozen model | Correct | Incorrect | Accuracy | Macro F1 | Matrix cells matching |
+|---|---:|---:|---:|---:|---:|
+| AP R2 | 121,189 | 5,059 | 95.99% | 94.63% | 121/121 |
+| UAV R2 | 163,213 | 6,300 | 96.28% | 85.97% | 169/169 |
+| GCS R4 42a A | 67,550 | 7,229 | 90.33% | 67.36% | 100/100 |
+
+CPU inference on the original saved test cohorts reproduced each aggregate matrix. We retained the original UAV cohort and one selected GCS run. The latter does not represent typical performance across seeds. All flags use the AP encoding described above. The export verifies file digests and reconstructs each CSV from its ordered test IDs. No individual historical predictions were available to check row-level equivalence.
+
+For Tables 12–17 these data establish only the clean side for the corresponding original models. An independent paired result requires evaluated outcomes for matching IDs and the same checkpoint under a documented protocol. A different model or subset needs its own clean results. Leave missing measurements blank.
