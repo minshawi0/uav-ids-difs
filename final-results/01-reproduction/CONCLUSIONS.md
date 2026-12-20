@@ -58,4 +58,4 @@ This page sums up what the independent reproduction of Alsaraireh, Al-Fayoumi an
 ## What's left
 
 - **Seeds 43 and 44** for the paper's three-seed mean ± std. A Colab notebook runs them in about two hours of T4 time: [`uav-ids-robustness-v3.ipynb`](06-robustness/code/round-2/uav-ids-robustness-v3.ipynb).
-- Parts B (other classifiers) and C (other feature selectors) are paused.
+- Parts B (other classifiers) and C (other feature selectors) are starting. See the [team handoff](../../docs/HANDOFF.md).

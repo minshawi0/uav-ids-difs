@@ -17,6 +17,9 @@ Alsaraireh, Al-Fayoumi & Alnabhan · *Drones* 2026, 10(7), 503 · [doi:10.3390/d
 
 > **The short version.** The paper builds a 1-D CNN intrusion detector for three drone network scenarios, ranks the features that matter most for both accuracy and attacks (DIFS), and shows that adversarial retraining makes the detector robust. We rebuilt every stage from the public UAV-NIDD data, without the authors' code, and compare our numbers with theirs table by table. Clean accuracy matches closely for UAV and AP. With the paper's attack settings, 34 of 36 robustness cells land within 5 points of the paper, and retrained models reach its 99%+ when scored its way. Hardened models are still easy to fool with attacks built against them directly, and GCS retraining is unstable.
 
+> [!IMPORTANT]
+> **Joining for Part B or Part C?** Start with the **[team handoff](docs/HANDOFF.md)**. If you use Claude, ChatGPT or another assistant, point it at that file and say *"follow the instructions for the assistant"*. It will ask who you are and set you up.
+
 ## Contents
 
 1. [The paper in one picture](#the-paper-in-one-picture)
@@ -54,7 +57,7 @@ The three scenarios are the paper's **UAV1-IDS (UAV)**, **UAV2-IDS (Access Point
 | 5 · Robustness, ε = 0.03 (paper settings) | Tables 12–17 | ✅ 12/12 | ✅ 12/12 | ✅ 12/12 | [round 2](final-results/01-reproduction/06-robustness/round-2-eps-0.03/README.md) |
 | 6 · Assessment and conclusions | Tables 18–19, §7–8 | ✅ | ✅ | ✅ | [Tables 18–19](final-results/01-reproduction/06-robustness/tables-18-19/README.md) · [conclusions](final-results/01-reproduction/CONCLUSIONS.md) |
 
-✅ done and verified. The paper averages three seeds; one seed is measured and two more are prepared. Parts B (other classifiers) and C (other feature selectors) are paused.
+✅ done and verified. The paper averages three seeds; one seed is measured and two more are prepared. Parts B (other classifiers) and C (other feature selectors) are starting; see the [team handoff](docs/HANDOFF.md).
 
 ## Headline results
 
@@ -95,9 +98,9 @@ final-results/
 │   ├── Part-A-Report.pdf       ⭐ illustrated report, plain English + technical
 │   ├── independent/            independent comparison, Figures 9–11, robustness evidence
 │   └── resources/              sources, scripts and verification
-├── 02-supervised-learning/     Part B (paused)
-└── 03-feature-selection/       Part C (paused)
-docs/                           handoff, CNN walkthrough, historical audit and roadmap
+├── 02-supervised-learning/     Part B · Omar, Yusuf, Ismail
+└── 03-feature-selection/       Part C · Farah, Maryam
+docs/                           ⭐ team handoff (start here for Parts B and C), CNN walkthrough, archive
 part1/                          Colab training notebooks and saved runs (fetched by the notebooks)
 legacy-processed/               old processed partitions, kept for provenance (do not use)
 scripts/ · tests/ · reports/    preprocessing pipeline and checks

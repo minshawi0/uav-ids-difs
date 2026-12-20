@@ -25,8 +25,8 @@ We chose these comparisons after reviewing test scores. GCS 42a is the best obse
 | Project part | Question | Status |
 |---|---|---|
 | [A · Reproduce the paper](01-reproduction/README.md) | Can we reproduce the authors’ results on the same datasets? | Complete for one seed. See the [conclusions](01-reproduction/CONCLUSIONS.md) and the [Part A report](01-reproduction/Part-A-Report.pdf). |
-| [B · Compare supervised models](02-supervised-learning/README.md) | Which classifier performs better with the same inputs? | Paused |
-| [C · Compare feature selection](03-feature-selection/README.md) | Which method identifies the most useful inputs? | Paused |
+| [B · Compare supervised models](02-supervised-learning/README.md) | Which classifier performs better with the same inputs? | Starting · [handoff](../docs/HANDOFF.md#-part-b--supervised-learning) |
+| [C · Compare feature selection](03-feature-selection/README.md) | Which method identifies the most useful inputs? | Starting · [handoff](../docs/HANDOFF.md#-part-c--feature-selection) |
 
 The three scenarios inside each part are Access Point (UAV2), UAV (UAV1) and Ground Control Station (UAV3). The folder order follows the team’s experiment order.
 

@@ -1,6 +1,6 @@
 # Part B · Supervised learning
 
-**Planned.** Compare the CNN with alternative classifiers on the same features and partitions. Keep training and validation separate from the final evaluation.
+**Starting · Omar, Yusuf and Ismail.** Plan, baseline and tests are in the [team handoff](../../docs/HANDOFF.md). Compare the CNN with alternative classifiers on the same features and partitions. Keep training and validation separate from the final evaluation.
 
 [Access Point](01-access-point/) · [UAV](02-uav/) · [Ground Control Station](03-gcs/)
 
