@@ -1,0 +1,4 @@
+scenario,accuracy,macro_precision,macro_recall,macro_f1,minutes,cnn_accuracy,cnn_macro_precision,cnn_macro_recall,cnn_macro_f1
+AP,97.45,96.95,98.41,97.53,18.01,95.99,92.68,98.36,94.63
+GCS,96.82,76.54,81.68,78.3,13.87,90.33,66.55,78.15,67.36
+UAV,100.0,92.3,92.31,92.31,22.12,96.28,84.77,88.9,85.97

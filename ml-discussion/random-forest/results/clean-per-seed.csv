@@ -1,0 +1,4 @@
+scenario,seed,accuracy,macro_precision,macro_recall,macro_f1
+UAV,42,100.0,92.3,92.31,92.31
+AP,42,97.45,96.95,98.41,97.53
+GCS,42,96.82,76.54,81.68,78.3

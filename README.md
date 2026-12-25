@@ -102,7 +102,7 @@ final-results/
 └── 03-feature-selection/       Part C · Farah, Maryam
 docs/                           ⭐ team handoff (start here for Parts B and C), CNN walkthrough, archive
 part1/                          Colab training notebooks and saved runs (fetched by the notebooks)
-legacy-processed/               old processed partitions, kept for provenance (do not use)
+ml-discussion/                  ⭐ CNN and Random Forest: code, reasons and explanation per device
 scripts/ · tests/ · reports/    preprocessing pipeline and checks
 ```
 
@@ -168,7 +168,7 @@ bash scripts/download_data.sh
 bash scripts/reproduce.sh
 ```
 
-The wrapper tests the code, audits all three exports, builds and verifies UAV/AP, fits CNNs, ranks features and regenerates the report. The default one epoch per run tests the pipeline on all training rows. Use `EPOCHS=25 bash scripts/reproduce.sh` for a longer experiment with early stopping. Results here do not establish convergence or reproduce the paper's reported scores. Run in a fresh output directory when changing the configuration. Historical tracked outputs are preserved under `legacy-processed/` on the GitHub branch. The scripts only consume newly generated `processed/` data.
+The wrapper tests the code, audits all three exports, builds and verifies UAV/AP, fits CNNs, ranks features and regenerates the report. The default one epoch per run tests the pipeline on all training rows. Use `EPOCHS=25 bash scripts/reproduce.sh` for a longer experiment with early stopping. Results here do not establish convergence or reproduce the paper's reported scores. Run in a fresh output directory when changing the configuration. The old processed partitions were removed from the tree and remain in the Git history. The scripts only consume newly generated `processed/` data.
 
 For preprocessing alone, run the following after download.
 
