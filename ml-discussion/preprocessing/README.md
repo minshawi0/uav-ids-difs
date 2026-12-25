@@ -16,8 +16,8 @@ flowchart LR
     G --> H["7. Encode<br/>categories"]
     H --> I["8. Scale"]
     I --> J["CNN and<br/>Random Forest"]
-    style F fill:#dbe7ff,stroke:#2a78d6
-    style J fill:#d7f2e8,stroke:#1a9e77
+    style F fill:#dbe7ff,stroke:#2a78d6,color:#0b0b0b
+    style J fill:#d7f2e8,stroke:#1a9e77,color:#0b0b0b
 ```
 
 ## The dataset: UAV-NIDD

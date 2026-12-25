@@ -27,13 +27,13 @@ flowchart LR
     Y --> A["5 Mariam<br/>Forest: UAV<br/>and GCS"]
     A --> H["6 Habiba<br/>DIFS for<br/>both models"]
     H --> F["7 Farah<br/>Attacks and<br/>final comparison"]
-    style M fill:#eeeeee,stroke:#898781
-    style O fill:#dbe7ff,stroke:#2a78d6
-    style E fill:#dbe7ff,stroke:#2a78d6
-    style Y fill:#ffe0d3,stroke:#eb6834
-    style A fill:#ffe0d3,stroke:#eb6834
-    style H fill:#d7f2e8,stroke:#1a9e77
-    style F fill:#d7f2e8,stroke:#1a9e77
+    style M fill:#eeeeee,stroke:#898781,color:#0b0b0b
+    style O fill:#dbe7ff,stroke:#2a78d6,color:#0b0b0b
+    style E fill:#dbe7ff,stroke:#2a78d6,color:#0b0b0b
+    style Y fill:#ffe0d3,stroke:#eb6834,color:#0b0b0b
+    style A fill:#ffe0d3,stroke:#eb6834,color:#0b0b0b
+    style H fill:#d7f2e8,stroke:#1a9e77,color:#0b0b0b
+    style F fill:#d7f2e8,stroke:#1a9e77,color:#0b0b0b
 ```
 
 **The report follows the same order.** Sections 1 to 3 (introduction, market survey, research survey) come before this part.

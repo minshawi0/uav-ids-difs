@@ -19,9 +19,9 @@ flowchart LR
     E --> F["FGSM and BIM<br/>attacks"]
     F --> G["Retrain on<br/>clean + attacked"]
     G --> H["Test again"]
-    style B fill:#ffe0d3,stroke:#eb6834
-    style D fill:#d7f2e8,stroke:#1a9e77
-    style H fill:#d7f2e8,stroke:#1a9e77
+    style B fill:#ffe0d3,stroke:#eb6834,color:#0b0b0b
+    style D fill:#d7f2e8,stroke:#1a9e77,color:#0b0b0b
+    style H fill:#d7f2e8,stroke:#1a9e77,color:#0b0b0b
 ```
 
 ## The idea of a Random Forest

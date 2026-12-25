@@ -25,9 +25,9 @@ flowchart TD
     D --> E
     E --> F["Score = 0.5 × MPI + 0.5 × FPC"]
     F --> G["Sort and keep the top 10"]
-    style C fill:#dbe7ff,stroke:#2a78d6
-    style D fill:#ffe0d3,stroke:#eb6834
-    style G fill:#d7f2e8,stroke:#1a9e77
+    style C fill:#dbe7ff,stroke:#2a78d6,color:#0b0b0b
+    style D fill:#ffe0d3,stroke:#eb6834,color:#0b0b0b
+    style G fill:#d7f2e8,stroke:#1a9e77,color:#0b0b0b
 ```
 
 ### Half 1 · MPI (Model Performance Impact)

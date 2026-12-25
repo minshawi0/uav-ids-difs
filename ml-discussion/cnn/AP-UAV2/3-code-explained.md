@@ -18,9 +18,9 @@ flowchart LR
     D --> E["Train the CNN<br/>up to 20 epochs"]
     E --> F["Keep the best epoch<br/>epoch 1"]
     F --> G["Test once<br/>95.99%"]
-    style C fill:#dbe7ff,stroke:#2a78d6
-    style E fill:#dbe7ff,stroke:#2a78d6
-    style G fill:#d7f2e8,stroke:#1a9e77
+    style C fill:#dbe7ff,stroke:#2a78d6,color:#0b0b0b
+    style E fill:#dbe7ff,stroke:#2a78d6,color:#0b0b0b
+    style G fill:#d7f2e8,stroke:#1a9e77,color:#0b0b0b
 ```
 
 ## Step 1 · Load and clean
@@ -133,11 +133,11 @@ flowchart LR
     F --> D1["Dense<br/>512"]
     D1 --> D2["Dense<br/>256"]
     D2 --> O["Output<br/>11 classes"]
-    style I fill:#eeeeee,stroke:#898781
-    style C1 fill:#dbe7ff,stroke:#2a78d6
-    style C2 fill:#dbe7ff,stroke:#2a78d6
-    style C3 fill:#dbe7ff,stroke:#2a78d6
-    style O fill:#d7f2e8,stroke:#1a9e77
+    style I fill:#eeeeee,stroke:#898781,color:#0b0b0b
+    style C1 fill:#dbe7ff,stroke:#2a78d6,color:#0b0b0b
+    style C2 fill:#dbe7ff,stroke:#2a78d6,color:#0b0b0b
+    style C3 fill:#dbe7ff,stroke:#2a78d6,color:#0b0b0b
+    style O fill:#d7f2e8,stroke:#1a9e77,color:#0b0b0b
 ```
 
 Each block is **Conv → ReLU → BatchNorm → MaxPool**.
@@ -275,8 +275,8 @@ flowchart TD
     I --> A
     J -- "No" --> A
     J -- "Yes" --> K["Stop"]
-    style I fill:#d7f2e8,stroke:#1a9e77
-    style K fill:#ffe0d3,stroke:#eb6834
+    style I fill:#d7f2e8,stroke:#1a9e77,color:#0b0b0b
+    style K fill:#ffe0d3,stroke:#eb6834,color:#0b0b0b
 ```
 
 *Training also stops after 20 epochs.*

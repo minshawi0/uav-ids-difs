@@ -16,9 +16,9 @@ flowchart LR
     B --> D["Retrain on<br/>clean + attacked rows"]
     D --> E["Test again:<br/>same attacks"]
     D --> F["Test again:<br/>new direct attacks"]
-    style C fill:#dbe7ff,stroke:#2a78d6
-    style E fill:#d7f2e8,stroke:#1a9e77
-    style F fill:#ffe0d3,stroke:#eb6834
+    style C fill:#dbe7ff,stroke:#2a78d6,color:#0b0b0b
+    style E fill:#d7f2e8,stroke:#1a9e77,color:#0b0b0b
+    style F fill:#ffe0d3,stroke:#eb6834,color:#0b0b0b
 ```
 
 ## The two attacks
