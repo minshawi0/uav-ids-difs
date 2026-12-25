@@ -7,17 +7,17 @@
 
 ## Speaking order
 
-| Turn | Speaker | Topic (open your file) | Time | Report sections |
-|---:|---|---|---|---|
-| 1 | **Mohamed** | [Opening, dataset and preprocessing](team/1-mohamed.md) | 0:00–3:00 | 4.1, 4.2.1, 4.2.2 |
-| 2 | **Omar** | [How the CNN works, and the CNN on UAV](team/2-omar.md) | 3:00–6:00 | 4.2.3, 4.2.4 |
-| 3 | **Esmail** | [The CNN on Access Point and GCS](team/3-esmail.md) | 6:00–9:00 | 4.3.1 (CNN rows) |
-| 4 | **Youssef** | [How Random Forest works, and the forest on Access Point](team/4-youssef.md) | 9:00–12:00 | 4.2.5, 4.2.6 |
-| 5 | **Mariam** | [The forest on UAV and GCS](team/5-mariam.md) | 12:00–15:00 | 4.3.1 (RF rows) |
-| 6 | **Habiba** | [DIFS: feature selection for both models](team/6-habiba.md) | 15:00–18:00 | 4.3.2, 4.3.3 |
-| 7 | **Farah** | [Attacks, retraining and the final comparison](team/7-farah.md) | 18:00–21:00 | 4.3.4, 4.3.5, 4.3.6 |
+| Turn | Speaker | Topic | What to say | Code to explain | Time | Report sections |
+|---:|---|---|---|---|---|---|
+| 1 | **Mohamed** | Opening, dataset and preprocessing | [What to say](team/1-mohamed/1-what-to-say.md) | [Code](team/1-mohamed/2-code.py) | 0:00–3:00 | 4.1, 4.2.1, 4.2.2 |
+| 2 | **Omar** | How the CNN works, and the CNN on UAV | [What to say](team/2-omar/1-what-to-say.md) | [Code](team/2-omar/2-code.py) | 3:00–6:00 | 4.2.3, 4.2.4 |
+| 3 | **Esmail** | The CNN on Access Point and GCS | [What to say](team/3-esmail/1-what-to-say.md) | [Code](team/3-esmail/2-code.py) | 6:00–9:00 | 4.3.1 (CNN rows) |
+| 4 | **Youssef** | How Random Forest works, and the forest on Access Point | [What to say](team/4-youssef/1-what-to-say.md) | [Code](team/4-youssef/2-code.py) | 9:00–12:00 | 4.2.5, 4.2.6 |
+| 5 | **Mariam** | The forest on UAV and GCS | [What to say](team/5-mariam/1-what-to-say.md) | [Code](team/5-mariam/2-code.py) | 12:00–15:00 | 4.3.1 (RF rows) |
+| 6 | **Habiba** | DIFS: feature selection for both models | [What to say](team/6-habiba/1-what-to-say.md) | [Code](team/6-habiba/2-code.py) | 15:00–18:00 | 4.3.2, 4.3.3 |
+| 7 | **Farah** | Attacks, retraining and the final comparison | [What to say](team/7-farah/1-what-to-say.md) | [Code](team/7-farah/2-code.py) | 18:00–21:00 | 4.3.4, 4.3.5, 4.3.6 |
 
-**Total: 21 minutes, 3 minutes each.** Your file has what to say, the numbers to know, the chart to show, likely questions and your hand-over line.
+**Total: 21 minutes, 3 minutes each.** Each person has a folder in [team](team/) with two files: what to say, and the code they explain.
 
 ```mermaid
 flowchart LR
