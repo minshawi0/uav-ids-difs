@@ -1,5 +1,7 @@
 # GCS (UAV3-IDS) · Random Forest
 
+[Overview](../../OVERVIEW.md) · [Code explained](3-code-explained.md)
+
 **Round used:** the only one, seed 42. The team ran the forest once per device, got a better clean score than the CNN, and kept it. There are no other rounds to compare.
 **Data:** exactly the CNN's selected split (261,743 training rows, 74,779 test rows, 84 features, 10 classes), so the comparison is fair.
 
@@ -15,6 +17,8 @@
 **The biggest gain of the three devices, with one serious gap: it never detects De-authentication (see the class table).** Accuracy is 6.5 points higher and macro F1 is 10.9 points higher than the best CNN run. It is also above the paper's CNN (94% and 62%).
 
 ## Scores by class (2,380 mistakes)
+
+![F1 for each class, both models](../../figures/gcs-class-f1.png)
 
 | Class | Precision | Recall | Forest F1 | CNN F1 | Test rows |
 |---|---:|---:|---:|---:|---:|

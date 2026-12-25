@@ -1,5 +1,7 @@
 # Access Point (UAV2-IDS) · Random Forest
 
+[Overview](../../OVERVIEW.md) · [Code explained](3-code-explained.md)
+
 **Round used:** the only one, seed 42. The team ran the forest once per device, got a better clean score than the CNN, and kept it. There are no other rounds to compare.
 **Data:** exactly the CNN's selected split (441,867 training rows, 126,248 test rows, 50 features, 11 classes), so the comparison is fair.
 
@@ -15,6 +17,8 @@
 **Better on every clean score.** It is also slightly above the paper's CNN (96% and 97%).
 
 ## Scores by class (3,218 mistakes)
+
+![F1 for each class, both models](../../figures/ap-class-f1.png)
 
 | Class | Precision | Recall | Forest F1 | CNN F1 | Test rows |
 |---|---:|---:|---:|---:|---:|

@@ -1,5 +1,7 @@
 # Access Point (UAV2-IDS) · Round 2
 
+[Overview](../../OVERVIEW.md) · [Code explained](3-code-explained.md)
+
 **Used model:** Round 2, seed 42, saved at **epoch 1**, stopped at epoch 6.
 **Test result:** 95.99% accuracy, 94.63% macro F1 on 126,248 rows. The paper reports 96% and 97% on the same number of rows.
 
@@ -45,6 +47,8 @@ Part of this comes from the data: 3,681 test rows (2.9%) have the same features 
 Reconnaissance has only 4 test rows. The model caught all four but raised 2 false alarms, giving 80% F1. That accounts for about 1.82 of the 2.37 points we are below the paper's macro F1.
 
 ## Scores by class
+
+![F1 for each class, both models](../../figures/ap-class-f1.png)
 
 | Class | Precision | Recall | F1 | Test rows |
 |---|---:|---:|---:|---:|

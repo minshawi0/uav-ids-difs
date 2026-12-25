@@ -1,5 +1,7 @@
 # UAV (UAV1-IDS) · Random Forest
 
+[Overview](../../OVERVIEW.md) · [Code explained](3-code-explained.md)
+
 **Round used:** the only one, seed 42. The team ran the forest once per device, got a better clean score than the CNN, and kept it. There are no other rounds to compare.
 **Data:** exactly the CNN's selected split (594,339 training rows, 169,513 test rows, 44 features, 13 classes), so the comparison is fair.
 
@@ -36,6 +38,8 @@ Without them, Fake Landing nearly disappears (F1 5.4%, mostly called MITM) and D
 The CNN also used these columns, so its 96.28% carries the same risk. We have not trained the CNN without them, so do not compare 95.86% with 96.28%.
 
 ## Scores by class (2 mistakes)
+
+![F1 for each class, both models](../../figures/uav-class-f1.png)
 
 | Class | Precision | Recall | Forest F1 | CNN F1 | Test rows |
 |---|---:|---:|---:|---:|---:|

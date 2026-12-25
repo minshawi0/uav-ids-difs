@@ -102,7 +102,7 @@ final-results/
 └── 03-feature-selection/       Part C · Farah, Maryam
 docs/                           ⭐ team handoff (start here for Parts B and C), CNN walkthrough, archive
 part1/                          Colab training notebooks and saved runs (fetched by the notebooks)
-ml-discussion/                  ⭐ CNN and Random Forest: code, reasons and explanation per device
+ml-discussion/                  ⭐ Start with OVERVIEW.md: speaking order, CNN, Random Forest, DIFS and attacks explained
 scripts/ · tests/ · reports/    preprocessing pipeline and checks
 ```
 

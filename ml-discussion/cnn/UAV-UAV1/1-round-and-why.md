@@ -1,5 +1,7 @@
 # UAV (UAV1-IDS) · Round 2
 
+[Overview](../../OVERVIEW.md) · [Code explained](3-code-explained.md)
+
 **Used model:** Round 2, seed 42, saved at **epoch 4**, stopped at epoch 9.
 **Test result:** 96.28% accuracy, 85.97% macro F1 on 169,513 rows. The paper reports 96% and 86% on 169,482 rows.
 
@@ -46,6 +48,8 @@ One example cannot show whether the model detects Reconnaissance. The match with
 Every real Fake Landing row was caught (recall 100%), but only 49% of Fake Landing alarms were correct.
 
 ## Scores by class
+
+![F1 for each class, both models](../../figures/uav-class-f1.png)
 
 | Class | Precision | Recall | F1 | Test rows |
 |---|---:|---:|---:|---:|

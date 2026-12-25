@@ -1,5 +1,7 @@
 # GCS (UAV3-IDS) · Round 4, trial 42a
 
+[Overview](../../OVERVIEW.md) · [Code explained](3-code-explained.md)
+
 **Used model:** Round 4, trial **42a** (training seed 42), saved at **epoch 8**, stopped at epoch 13.
 **Test result:** 90.33% accuracy, 67.36% macro F1 on 74,779 rows. The paper reports 94% and 62%.
 
@@ -51,6 +53,8 @@ One point against it: seed 45 had the lowest weighted validation loss (0.319, ag
 - Most of the 42a/42b gap is this one confusion: 2,704 DoS rows called De-authentication in 42a, 22,823 in 42b.
 
 ## Scores by class
+
+![F1 for each class, both models](../../figures/gcs-class-f1.png)
 
 | Class | Precision | Recall | F1 | Test rows |
 |---|---:|---:|---:|---:|

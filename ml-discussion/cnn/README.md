@@ -1,5 +1,9 @@
 # CNN part · which round we used for each device
 
+[Overview: who says what](../OVERVIEW.md) · [Preprocessing](../preprocessing/README.md) · [DIFS](../difs/README.md) · [Attacks and final comparison](../attacks/README.md)
+
+![Clean scores of both models](../figures/clean-scores.png)
+
 The Random Forest part is in [../random-forest](../random-forest/README.md).
 
 Everything needed for the machine learning discussion. Each folder has three files:
